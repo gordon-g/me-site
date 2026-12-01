@@ -98,11 +98,16 @@
   <div class="wrap">
     <div class="crumb"><a href="/">首页</a> / <span>AI 日报</span></div>
     <div class="sec-head">
-      <div class="kicker">ARCHIVE · 共 40 期</div>
+      <div class="kicker">ARCHIVE · 共 41 期</div>
       <h1>GitHub AI 日报</h1>
       <p class="sec-sub">每天 10:00 自动生成：AI Coding 与 Agent 基础设施、医学临床研究、健康管理与营养、模型底座四条线，跨期去重并附仓库地址。最新在上。</p>
     </div>
-    <div class="cards"><a class="card" href="/ai/2026-11-30/">
+    <div class="cards"><a class="card" href="/ai/2026-12-01/">
+      <div class="card-date">2026-12-01<span>周二</span></div>
+      <p class="card-sum">一、本期最强信号是「检查层从文档层下沉到控制流」。 上一期的精选里有三个项目把「判定权从模型手里拿走」，但都还在各自的执行层里。本期出现了跨领域同构的四个实现：ha-middagsro 让 AI 排完餐单后由规则引擎逐条打分、不合格打回重做…</p>
+      <ul class="card-picks"><li>五档小模型全量放出 1,707 个检查点：Ai2 把「可复现的小模型研究」做成了默认配置</li><li>把「模型说什么」和「仓库里有什么」分开：确定性 AST 解析画出代码库知识图谱，1,707 次提交里没有一次依赖 LLM</li><li>智能体不该只被信任，还要被复查：一份餐单生成后被规则引擎逐条打分，不合格就打回重做</li></ul>
+      <span class="card-more">阅读全文 →</span>
+    </a><a class="card" href="/ai/2026-11-30/">
       <div class="card-date">2026-11-30<span>周一</span></div>
       <p class="card-sum">一、本期最强信号是「判定权从模型手里被拿走」。 五条精选里有三条是同一件事的不同实现：blyte 把「完成」交给仓库自己的验收命令（模型调不了、跳不过、打不了自己的分）；Xenon 把「做完了」拆成 V0/V1/V2 三层可绑定的证据，并给…</p>
       <ul class="card-picks"><li>不是又一个框架：把「完成了没有」这个判断从模型手里拿走，交给仓库自己的检查命令</li><li>可验证的编码代理：把「模型说它做完了」和「账本证明它做完了」分成两件事</li><li>证据分级写进代码：48 条医学规则 + 本地确定性统计，Claude 只负责按证据强度措辞</li></ul>
