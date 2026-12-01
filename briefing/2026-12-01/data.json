@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-01",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年11月25日 — 12月1日（最近 7 天）",
+ "range_en": "Nov 25 – Dec 1, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "肠道菌源的两条代谢物被锁定：一条掐断神经酰胺，一条「招回」共生菌，双双缓解 MASH",
+     "title_en": "Two Gut Microbial Metabolites Pinned Down: One Cuts the Ceramide Axis, One Recruits a Commensal — Both Ease MASH",
+     "url": "https://www.163.com/dy/article/LD1E408U053296CT.html",
+     "source_zh": "网易 · 北京大学姜长涛团队",
+     "source_en": "NetEase · Peking University, Jiang Changtao lab",
+     "date": "2026-11-30",
+     "summary_zh": "11月30日《细胞》背靠背发表两项研究。团队建立可评估262种内源性生物转化的菌群酶活平台，从代谢功能障碍相关脂肪性肝炎患者微生物组中筛出天冬氨酸结合石胆酸（AspLCA）与粪胆素原：前者抑制肠道NEU3-神经酰胺轴，后者靶向微生物sigSBG选择性富集P. distasonis，并据此开发出工程化益生菌。",
+     "summary_en": "Two back-to-back Cell papers on Nov 30 describe a functional platform scoring microbial enzyme activity across 262 endogenous biotransformations. Screening MASH patients' microbiomes turned up aspartate-conjugated lithocholic acid (AspLCA) and stercobilinogen: the former suppresses the intestinal NEU3-ceramide axis, the latter targets microbial sigSBG to selectively enrich P. distasonis, and the team engineered a therapeutic probiotic on that basis."
+    },
+    {
+     "title_zh": "蘑菇里的「麦角硫因前体」护住肠道干细胞：中年补充可延长果蝇寿命",
+     "title_en": "A Mushroom Metabolite That Feeds Ergothioneine Synthesis Protects Gut Stem Cells and Extends Fly Lifespan",
+     "url": "https://dy.163.com/article/LD0INA0005525F0T.html",
+     "source_zh": "网易 · 医诺维 · 四川大学华西医院",
+     "source_en": "NetEase · MedSci · West China Hospital, Sichuan University",
+     "date": "2026-11-25",
+     "summary_zh": "四川大学华西医院11月25日在《Aging Cell》发表研究：杏鲍菇与双孢菇提取物中丰度最高的代谢物组氨酸甜菜碱（HER，麦角硫因合成前体）可加速损伤后肠上皮修复、恢复屏障功能。中年期补充能抑制衰老肠干细胞的异常扩增，改善肠道稳态并延长果蝇寿命；机制为抑制胰岛素受体信号，菌群重塑只是伴随现象。",
+     "summary_en": "Published in Aging Cell on Nov 25, the West China Hospital study found hercynine — the most abundant metabolite in king oyster and button mushroom extracts and a precursor of ergothioneine — accelerates epithelial repair and restores barrier function after injury. Supplementing in midlife curbed age-related stem-cell expansion, improved gut homeostasis and extended fly lifespan by inhibiting insulin receptor signalling; microbiome remodelling was only a bystander effect."
+    },
+    {
+     "title_zh": "环境污染物把色氨酸「带偏」：补一株共生菌能把血清素通路拉回来",
+     "title_en": "A Pollutant Derails Tryptophan Metabolism — Restoring One Commensal Brings the Serotonin Pathway Back",
+     "url": "https://news.qq.com/rain/a/20261130A0ERIV00",
+     "source_zh": "腾讯新闻 · 热心肠日报 · 西北农林科技大学",
+     "source_en": "Tencent News · ChinaGut · Northwest A&F University",
+     "date": "2026-11-30",
+     "summary_zh": "西北农林科技大学凌飞、戚晓舟团队用靶向代谢组学发现，氯硝柳胺会迫使色氨酸大量转向犬尿氨酸等支路，削弱外周血清素合成并升高焦虑样行为。补充Cetobacterium somerae后，肠道色氨酸羟化酶表达上调，代谢流被「纠偏」回5-HT通路；使用难以穿透血脑屏障的tph抑制剂后效果消失，证明作用发生在肠道而非大脑。",
+     "summary_en": "Using targeted metabolomics, a Northwest A&F University team showed that niclosamide pushes tryptophan down the kynurenine branch, cutting peripheral serotonin synthesis and raising anxiety-like behaviour. Supplementing Cetobacterium somerae up-regulated intestinal tryptophan hydroxylase and restored flux toward 5-HT; a tph inhibitor that cannot cross the blood-brain barrier abolished the benefit, locating the effect in the gut rather than the brain."
+    },
+    {
+     "title_zh": "两种「冷门」永久化学物：最高暴露组肝癌风险达 2–2.5 倍，脂肪肝基因型更敏感",
+     "title_en": "Two Overlooked Forever Chemicals: Highest Exposure Groups Show 2–2.5 Times the Odds of Liver Cancer",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm",
+     "source_zh": "ScienceDaily · 南加州大学凯克医学院",
+     "source_en": "ScienceDaily · Keck School of Medicine of USC",
+     "date": "2026-11-28",
+     "summary_zh": "南加州大学在《环境健康展望》分析多族裔队列223例肝细胞癌与223例配对对照，血样平均在确诊前7.8年采集。12种PFAS中仅PFHpA与PFNA与肝癌显著相关，最高四分位暴露者风险为最低组的2至2.5倍；PFHpA的关联在脂肪肝多基因风险高的人群中明显更强，低遗传风险者则无统计学意义。",
+     "summary_en": "Published in Environmental Health Perspectives, the USC analysis compared 223 hepatocellular carcinoma cases with 223 matched controls from the Multiethnic Cohort, using blood drawn a mean 7.8 years before diagnosis. Of 12 PFAS measured, only PFHpA and PFNA were significantly associated with liver cancer, with top-quartile exposure carrying 2 to 2.5 times the odds; the PFHpA link was far stronger in people with high polygenic risk for fatty liver and non-significant in those at low risk."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "A4M 长寿节议程透露风向：从「抗衰成分」转向八大系统方向",
+     "title_en": "A4M LongevityFest Agenda Signals a Shift From Anti-Aging Ingredients to Eight Systems Domains",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjA3MTc5Mw==&mid=2652456338&idx=1&sn=df929f8a4ca35ec595441b841faecae6&chksm=f2e1350fda51ed90c170773436f1f378ded214da2725abfd0a2c6b8583ac7a90c7e97f2a1131&scene=27",
+     "source_zh": "微信公众号 · 抗衰老医生网",
+     "source_en": "WeChat · Anti-Aging Doctors Network",
+     "date": "2026-11-30",
+     "summary_zh": "12月拉斯维加斯 LongevityFest 2026 议程显示，长寿医学焦点已从单一成分转向系统互作，八大方向为免疫年轻化、线粒体与肠道微生态、女性长寿、脑健康、肌肉与代谢、生物学年龄、AI 与精准医学。Jeff Bland 讲免疫代谢重编程，Brian Kennedy 讲如何把衰老时钟转成临床工具；GLP-1 时代的「减重保肌」也进入核心议题。",
+     "summary_en": "The agenda for December's LongevityFest 2026 in Las Vegas shows longevity medicine moving from single ingredients to systems interactions, across eight domains: immune rejuvenation, mitochondria and gut ecology, women's longevity, brain health, muscle and metabolism, biological age, and AI with precision medicine. Jeff Bland addresses immunometabolism reprogramming and Brian Kennedy the translation of aging clocks into clinical tools; muscle preservation during GLP-1-driven weight loss is now a core topic."
+    },
+    {
+     "title_zh": "记忆衰退之前，先丢掉的是「随机应变」：阿尔茨海默早期信号或被找错",
+     "title_en": "Before Memory Fails, Cognitive Flexibility Goes: Alzheimer's Earliest Warning May Be Misread",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+     "source_zh": "ScienceDaily · 德州农工大学",
+     "source_en": "ScienceDaily · Texas A&M University",
+     "date": "2026-11-29",
+     "summary_zh": "德州农工团队在《自然·通讯》报道，5xFAD阿尔茨海默病模型在空间记忆测试仍正常时，就已出现「反转学习」困难——规则一变却仍重复旧动作。机制指向内侧前额叶—纹状体通路过度活跃、胆碱能中间神经元活动下降；用类似「调光」的方式短暂压低该通路后，认知灵活性与脑活动模式改善、β-淀粉样蛋白沉积减少，且效果在干预结束后仍延续。",
+     "summary_en": "Reporting in Nature Communications, a Texas A&M team found that 5xFAD Alzheimer's models already fail at reversal learning — repeating a previously rewarded action after the rules change — while spatial memory tests remain normal. The mechanism involves an overactive medial prefrontal cortex-to-striatum pathway and reduced cholinergic interneuron activity; temporarily dimming that pathway improved cognitive flexibility, normalised brain activity and reduced amyloid-beta accumulation, with benefits persisting after the intervention ended."
+    },
+    {
+     "title_zh": "石胆酸为何能延寿：关键在受体蛋白 Ktub 的两个乳酸化位点",
+     "title_en": "How Lithocholic Acid Extends Lifespan: Two Lactylation Sites on the Receptor Ktub",
+     "url": "https://smkx.ahau.edu.cn/info/1044/30960.htm",
+     "source_zh": "安徽农业大学生命科学学院 · Aging Cell",
+     "source_en": "Anhui Agricultural University · Aging Cell",
+     "date": "2026-11-30",
+     "summary_zh": "安徽农业大学计山明团队在《Aging Cell》报道，热量限制相关的次级胆汁酸石胆酸需要 AlaRS 催化受体蛋白 Ktub 的 K235、K333 位点乳酸化，才能维持蛋白稳定性并激活 AMPK、延长果蝇寿命。敲低 AlaRS 或突变这两个位点后，石胆酸引发的 AMPK 激活、延寿作用与肠道屏障保护同时被阻断。",
+     "summary_en": "Anhui Agricultural University's Ji Shanming team reports in Aging Cell that the calorie-restriction-linked secondary bile acid lithocholic acid requires AlaRS-catalysed lactylation of Ktub at K235 and K333 to stay stable, activate AMPK and extend fly lifespan. Knocking down AlaRS or mutating either site simultaneously abolished lithocholic acid's AMPK activation, lifespan extension and gut barrier protection."
+    },
+    {
+     "title_zh": "乳源外泌体能口服进入循环：10 项衰老机制中 6 项已见改善",
+     "title_en": "Milk-Derived Exosomes Survive Oral Delivery: Six of Ten Aging Hallmarks Show Early Improvement",
+     "url": "https://news.ifeng.com/c/8yU0PH2hNq6",
+     "source_zh": "凤凰网 · 飞鹤",
+     "source_en": "ifeng.com · Feihe",
+     "date": "2026-11-30",
+     "summary_zh": "在2026世界生命科学大会上，飞鹤发布「精准定量口服乳源外泌体鲜萃纯化技术体系」，称乳源外泌体口服后可保持完整并进入人体循环。其与北京大学、暨南大学、深圳大学、南京医科大学合作的前瞻研究显示，在《细胞》衰老标志框架的10项机制中，基因组稳定、端粒长度、细胞衰老、线粒体功能、炎性衰老、细胞外基质6项已初步观察到显著改善。",
+     "summary_en": "At the 2026 World Life Science Conference, Feihe unveiled a precision-quantified purification system for orally delivered milk-derived exosomes, saying they remain intact and reach the circulation after ingestion. Prospective work with Peking University, Jinan University, Shenzhen University and Nanjing Medical University found that six of the ten hallmarks of aging in the Cell framework — genomic stability, telomere length, cellular senescence, mitochondrial function, inflammaging and extracellular matrix — already showed significant improvement."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "维生素 B12 不只是造血：缺乏会让骨骼肌线粒体「发电不足」",
+     "title_en": "Vitamin B12 Is More Than a Blood Nutrient: Deficiency Starves Skeletal Muscle Mitochondria",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+     "source_zh": "ScienceDaily · 康奈尔大学",
+     "source_en": "ScienceDaily · Cornell University",
+     "date": "2026-11-30",
+     "summary_zh": "康奈尔大学在《营养学杂志》报道，B12缺乏会抑制骨骼肌线粒体的能量生成，并可能与肌肉量、肌力下降相关；对老年小鼠补充B12后线粒体功能得到改善。研究者还找到可在典型缺乏症状出现前提示「营养应激」的生物标志物，并指出发达国家约四分之一老年人的B12水平并不理想，未来或需按代谢特征个体化推荐。",
+     "summary_en": "Reporting in the Journal of Nutrition, Cornell researchers found B12 deficiency suppresses mitochondrial energy production in skeletal muscle and may track with lower muscle mass and strength, while supplementation improved mitochondrial function in aged mice. They also identified biomarkers that flag nutritional stress before classic deficiency symptoms appear, noting that as many as one in four older adults in developed countries has suboptimal B12 status — pointing toward metabolism-based personalised recommendations."
+    },
+    {
+     "title_zh": "孕期营养素养调查：知识 26.1%、行为仅 4.2%，「知行断裂」最刺眼",
+     "title_en": "Maternal Nutrition Literacy Survey: Knowledge 26.1 Percent, Behaviour Just 4.2 Percent",
+     "url": "https://shipin.gmw.cn/2026-11/30/content_39127940.htm",
+     "source_zh": "光明网 · 第四届国民营养素养大会",
+     "source_en": "Guangming Online · 4th National Nutrition Literacy Conference",
+     "date": "2026-11-30",
+     "summary_zh": "第四届国民营养素养大会11月27日在北京发布《2026居民营养素养年度报告（孕期妇女）》：覆盖30余省区市、有效问卷2075份，总体具备率17.3%，知识维度26.1%、技能维度58.7%，行为维度仅4.2%；已掌握相关知识的孕妇中仍有86.5%不具备相应行为。大会同时公布2026十大营养热词，全谷物、低GI、超加工食品、抗性淀粉在列。",
+     "summary_en": "Released on Nov 27 at the 4th National Nutrition Literacy Conference in Beijing, the 2026 report on pregnant women drew on 2,075 valid questionnaires across more than 30 provinces. Overall literacy was 17.3 percent, with knowledge at 26.1 percent, skills at 58.7 percent and behaviour at just 4.2 percent; among women who already had the knowledge, 86.5 percent still lacked the corresponding behaviour. The conference also named ten nutrition buzzwords for 2026, including whole grains, low GI, ultra-processed food and resistant starch."
+    },
+    {
+     "title_zh": "861 人多族裔菌群图谱：主食习惯在肠道里留下「族群签名」",
+     "title_en": "An 861-Person Multi-Ethnic Microbiome Map: Staple Foods Leave an Ethnic Signature in the Gut",
+     "url": "https://www.nutraingredients.com/Article/2026/11/30/thosai-grain-based-staples-linked-with-higher-bifidobacterium-levels/",
+     "source_zh": "NutraIngredients · 南洋理工大学李光前医学院",
+     "source_en": "NutraIngredients · NTU Lee Kong Chian School of Medicine",
+     "date": "2026-11-30",
+     "summary_zh": "南洋理工大学团队基于新加坡HELIOS队列861人（华族79.3%、印度族12.7%、马来族8%）分析发现，印度族肠道多种双歧杆菌显著富集，与thosai、idli、chapati等发酵谷物主食的长期摄入正相关，Akkermansia也更丰富；但印度族菌群多样性最低，且当地印度族糖尿病患病率更高，提示菌群变化必须放回整体生活方式中解读。",
+     "summary_en": "Analysing 861 participants from Singapore's HELIOS cohort (79.3 percent Chinese, 12.7 percent Indian, 8 percent Malay), NTU researchers found several Bifidobacterium species enriched in ethnic Indians, positively associated with habitual intake of fermented grain staples such as thosai, idli and chapati, along with more Akkermansia. Yet Indians had the lowest microbial diversity and a higher diabetes prevalence locally — a reminder that microbiome shifts must be read within broader lifestyle context."
+    },
+    {
+     "title_zh": "22 项研究汇总结论：子宫肌瘤患者的维生素 D 平均低约 6 ng/mL",
+     "title_en": "Pooled Across 22 Studies: Women With Uterine Fibroids Average About 6 ng/mL Lower Vitamin D",
+     "url": "https://news.qq.com/rain/a/20261130A05J4E00",
+     "source_zh": "腾讯新闻 · 医学综述",
+     "source_en": "Tencent News · medical review",
+     "date": "2026-11-30",
+     "summary_zh": "一项纳入22项研究、3636名参与者的meta分析显示，子宫肌瘤患者25(OH)D水平显著低于对照，均值差−6.61 ng/mL，亚洲人群差异最大（−6.46）。29项观察性研究中26项方向一致；10项干预研究（2460人）约九成支持补充维生素D可缩小或稳定肌瘤，如每日1600 IU、持续3个月使肌瘤直径下降。作者强调关联不等于因果。",
+     "summary_en": "A meta-analysis of 22 studies and 3,636 participants found significantly lower 25(OH)D in women with uterine fibroids, with a mean difference of minus 6.61 ng/mL and the largest gap in Asian populations (minus 6.46). Twenty-six of 29 observational studies pointed the same way, and about nine of ten intervention studies (2,460 patients) supported vitamin D shrinking or stabilising fibroids — for example 1,600 IU daily for three months reduced fibroid diameter. The authors stress association is not causation."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "总局与中消协联合提示：记住「一查二选三投诉」，别把保健食品当药",
+     "title_en": "Chinese Regulator and Consumer Body Issue Buying Guide: Verify, Buy From Licensed Sellers, Complain",
+     "url": "http://amr.binzhou.gov.cn/art/2026/11/30/art_164869_10322178.html",
+     "source_zh": "滨州市市场监督管理局 · 市场监管总局、中国消费者协会",
+     "source_en": "Binzhou AMR · SAMR and China Consumers Association",
+     "date": "2026-11-30",
+     "summary_zh": "市场监管总局与中国消费者协会11月30日联合发布保健食品选购提示，点明三类套路：以免费讲座、体检、礼品获客再高价推销的「免费陷阱」，封闭场所里「专家」「老病友」轮番现身说法的「会销洗脑」，以及微信群、私域直播中冒充医务人员背书的「私域骗局」。提示要求认准「蓝帽子」与批准文号，在总局特殊食品信息查询平台核验。",
+     "summary_en": "Issued on Nov 30, the joint guidance names three recurring traps: free lectures, check-ups and gifts used to build trust before high-pressure sales; closed-door sales events where supposed experts and veteran patients testify in rotation; and private WeChat groups or livestreams where staff pose as medical professionals. Consumers are told to look for the blue-hat logo and approval number and to verify it on the regulator's special food information platform before buying."
+    },
+    {
+     "title_zh": "湖南盯住「一老一小」：社区团购、私域直播里的保健食品虚假宣传进专项整治",
+     "title_en": "Hunan Targets False Claims in Group Buying and Private Livestreams Under Four Special Food Campaigns",
+     "url": "https://amr.hunan.gov.cn/amr/xxx/mtzsx/202611/t20261130_34114649.html",
+     "source_zh": "湖南省市场监督管理局 · 红网",
+     "source_en": "Hunan Administration for Market Regulation · Rednet",
+     "date": "2026-11-30",
+     "summary_zh": "湖南省市场监管局部署特殊食品监管四大专项整治：网络食品销售虚假宣传、保健食品「护老提升」、婴幼儿辅助食品「守护成长」、婴配乳粉风险防控能力提升。重点查直播间、短视频、社区团购与私域直播中普通食品宣称保健功能、保健食品夸大功效、伪造资质等行为；会销场所、养生馆、体验店与旅游营销同为重点，并要求落实「保健食品不是药物」警示用语。",
+     "summary_en": "Hunan's market regulator has launched four special-food campaigns covering false online food claims, a senior-focused health-food clean-up, infant complementary foods and infant formula risk control. Inspections concentrate on livestreams, short videos, community group buying and private channels where ordinary foods claim health functions, health foods exaggerate effects or credentials are forged; sales-event venues, wellness parlours and travel-based marketing are equally targeted, with mandatory display of the warning that health foods are not medicines."
+    },
+    {
+     "title_zh": "赫力昂被曝洽谈收购印度 HealthKart：报价或达 12–14 亿美元",
+     "title_en": "Haleon Reportedly in Talks to Buy India's HealthKart in a Deal Valued at Up to US$1.4 Billion",
+     "url": "https://www.nutraingredients.com/Article/2026/11/30/haleon-healthkart-reportedly-in-acquisition-talks-reports/",
+     "source_zh": "NutraIngredients · Mint",
+     "source_en": "NutraIngredients · Mint",
+     "date": "2026-11-30",
+     "summary_zh": "印度媒体Mint 11月27日报道，善存、钙尔奇的母公司赫力昂正就收购HealthKart控股权进行早期谈判，交易估值或达12亿至14亿美元，双方均拒绝置评。HealthKart同时经营线上与线下门店，自有品牌为HK Vitals，并拥有印度领先运动营养品牌MuscleBlaze，同时代理GNC、NOW。赫力昂目标2030年前新增10亿消费者，印度是关键市场。",
+     "summary_en": "India's Mint reported on Nov 27 that Haleon, owner of Centrum and Caltrate, is in early talks to buy a controlling stake in HealthKart in a deal potentially worth US$1.2 billion to 1.4 billion; both companies declined to comment. HealthKart runs online and physical stores, sells its own HK Vitals line, owns India's leading sports nutrition brand MuscleBlaze and distributes GNC and NOW. Haleon aims to reach a billion more consumers by 2030, with India a key market."
+    },
+    {
+     "title_zh": "60 人 12 周试验：胶原＋姜黄素＋水解骨粉，让膝痛人群多做几组负重动作",
+     "title_en": "A 60-Person 12-Week Trial: Collagen, Curcumin and Bone Powder Formula Improved Knee Pain Tolerance",
+     "url": "https://www.nutraingredients.com/Article/2026/11/27/collagen-curcumin-and-low-cost-omega-3-in-new-scientific-findings-round-up/",
+     "source_zh": "NutraIngredients · Nutrients",
+     "source_en": "NutraIngredients · Nutrients",
+     "date": "2026-11-27",
+     "summary_zh": "《Nutrients》发表的12周预试验将60名有活动相关膝部不适的耐力训练者随机分为三组：非变性II型胶原＋姜黄素磷脂复合物＋酶解骨粉复方、盐酸氨基葡萄糖＋硫酸软骨素、安慰剂。复方组在负重动作的完成次数（运动耐受）上改善更明显。同期简报还提到澳洲南十字星大学正用精密发酵从破囊壶菌生产无鱼ω-3，以降低成本。",
+     "summary_en": "A 12-week pilot in Nutrients randomised 60 endurance-trained adults with activity-related knee discomfort into three arms: undenatured type II collagen plus curcumin phytosome and enzymatically hydrolysed bone powder; glucosamine hydrochloride with chondroitin sulfate; or placebo. The multi-ingredient group improved more on load-bearing repetitions, a marker of exercise tolerance. The same round-up noted Southern Cross University's precision-fermentation work producing fish-free omega-3 from thraustochytrids at lower cost."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "江西 16 条医保举措向基层倾斜：高血压糖尿病按人头打包，结余留用",
+     "title_en": "Jiangxi's 16 Insurance Measures Favour Primary Care: Capitated Payment for Hypertension and Diabetes",
+     "url": "https://www.jxnf.gov.cn/art/2026/11/30/art_1026_4495850.html",
+     "source_zh": "南丰县人民政府 · 江西省医保局",
+     "source_en": "Nanfeng County Government · Jiangxi Healthcare Security Bureau",
+     "date": "2026-11-30",
+     "summary_zh": "江西省医保局等三部门印发《关于医保支持基层医疗卫生服务发展的通知》，把国家14条细化成16条：2026年底前村卫生室「应纳尽纳」、定点比例要求98%以上；对高血压、糖尿病推进门诊按人头打包付费，基金包干到人、结余留用超支不补，2027年医共体全覆盖；遴选233个基层病种实行「同病同付」，慢病患者在基层可开最长12周长期处方。",
+     "summary_en": "Jiangxi's healthcare security, development and health commissions have issued a notice expanding 14 national measures into 16 local ones: village clinics must be brought into the insurance network by end-2026 with a designated-provider ratio above 98 percent; outpatient capitation for hypertension and diabetes pays a fixed sum per enrolled person with savings retained and overspend not reimbursed, covering all county medical communities by 2027; 233 primary-care conditions get equal payment, and chronic patients can receive prescriptions lasting up to 12 weeks."
+    },
+    {
+     "title_zh": "四川全民健身新五年计划：人均场地 4 平方米，经常锻炼人数比例 43%",
+     "title_en": "Sichuan's Five-Year Fitness Plan: 4 Square Metres of Venue Per Person, 43 Percent Exercising Regularly",
+     "url": "https://www.scwmw.cn/tt/202611/t20261130_1418748.htm",
+     "source_zh": "四川文明网 · 四川省人民政府",
+     "source_en": "Sichuan Civilization Net · Sichuan Provincial Government",
+     "date": "2026-11-30",
+     "summary_zh": "四川省政府11月29日印发《四川省全民健身实施计划（2026—2030年）》，提出到2030年人均体育场地面积达4平方米左右、经常参加体育锻炼人数比例43%左右、每千人拥有社会体育指导员4名、国民体质优良率33%左右。八大行动包括建设2000个以上「小而美」健身场地、每年300个以上场馆免费或低收费开放、推进社区10—15分钟健身圈。",
+     "summary_en": "Issued on Nov 29, Sichuan's 2026-2030 national fitness plan targets roughly 4 square metres of sports space per person, 43 percent of residents exercising regularly, four social sports instructors per 1,000 people and a 33 percent good-or-better fitness test rate by 2030. Eight actions include building more than 2,000 small neighbourhood venues, opening at least 300 facilities free or at low cost each year, and creating 10-to-15-minute exercise circles in communities."
+    },
+    {
+     "title_zh": "云南把「生活方式医学」写进健康管理：微量元素年会聚焦医企融合",
+     "title_en": "Yunnan Embeds Lifestyle Medicine in Health Management as Trace Element Meeting Focuses on Clinical-Industry Links",
+     "url": "https://yn.yunnan.cn/system/2026/11/30/034206941.shtml",
+     "source_zh": "云南网 · 云南省微量元素与健康研究会",
+     "source_en": "Yunnan Net · Yunnan Trace Element and Health Research Society",
+     "date": "2026-11-30",
+     "summary_zh": "11月28日，2026年云南健康产业发展行动推进会暨云南省微量元素与健康研究会学术年会在昆明举行。研究会下设生活方式医学健康管理、健康产业发展、医药健康教育、水健康、心理健康等专委会，会议围绕医企融合、健康科普落地与本土健康品牌培育展开；省人民医院专家就微营养素在肠外营养治疗中的临床价值与合理使用作报告。",
+     "summary_en": "On Nov 28, Kunming hosted the 2026 Yunnan health industry promotion meeting alongside the provincial trace element and health research society's annual conference. The society hosts committees on lifestyle medicine and health management, industry development, medical and health education, water and mental health; sessions covered clinical-industry collaboration, translating science communication into practice and building local health brands, with a provincial hospital expert presenting on micronutrients in parenteral nutrition."
+    },
+    {
+     "title_zh": "慢性病死亡占比超 80%：从「头疼医头」转向多病共防，主战场在基层",
+     "title_en": "Chronic Disease Now Accounts for Over 80 Percent of Deaths: From Single-Disease Care to Shared Prevention",
+     "url": "https://finance.sina.cn/2026-11-30/detail-inkamvpu8265791.d.html",
+     "source_zh": "新浪财经 · 新华社",
+     "source_en": "Sina Finance · Xinhua",
+     "date": "2026-11-30",
+     "summary_zh": "报道援引数据称，心脑血管疾病、癌症、糖尿病、慢性呼吸系统疾病导致的死亡占我国总死亡数逾80%，60岁及以上人群慢性病患病率超过78%，人均预期寿命已达79岁、60岁以上人口超3.2亿。重大慢性病过早死亡率已从2015年的18.5%降至2023年的15.0%；下一步以国家慢性病综合防控示范区为抓手，推进多病共防、医防融合与家庭医生签约。",
+     "summary_en": "Citing official figures, the report notes that cardiovascular disease, cancer, diabetes and chronic respiratory disease now account for more than 80 percent of deaths in China, with chronic conditions affecting over 78 percent of people aged 60 and above; life expectancy has reached 79 years and the over-60 population exceeds 320 million. Premature mortality from major chronic diseases fell from 18.5 percent in 2015 to 15.0 percent in 2023, with demonstration zones, integrated prevention and family doctor contracting as the next levers."
+    }
+   ]
+  }
+ ]
+}
