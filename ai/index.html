@@ -98,11 +98,16 @@
   <div class="wrap">
     <div class="crumb"><a href="/">首页</a> / <span>AI 日报</span></div>
     <div class="sec-head">
-      <div class="kicker">ARCHIVE · 共 41 期</div>
+      <div class="kicker">ARCHIVE · 共 42 期</div>
       <h1>GitHub AI 日报</h1>
       <p class="sec-sub">每天 10:00 自动生成：AI Coding 与 Agent 基础设施、医学临床研究、健康管理与营养、模型底座四条线，跨期去重并附仓库地址。最新在上。</p>
     </div>
-    <div class="cards"><a class="card" href="/ai/2026-12-01/">
+    <div class="cards"><a class="card" href="/ai/2026-12-02/">
+      <div class="card-date">2026-12-02<span>周三</span></div>
+      <p class="card-sum">「判定权在模型之外」这条主线，本期下沉到了闸门与版本号两个层面。 上一期这个信号出现在「检查层从文档层下沉到控制流」；本期更具体：Patient_QA_Agent 把五道校验做成不可绕过的闸门（相似度不够就不答、引用对不上就拦住），sour…</p>
+      <ul class="card-picks"><li>临床病历问答的五道闸门：PII 遮蔽、注入扫描、相似度弃权、引用核验、结构校验——答不出来就不该到人眼前</li><li>每一条医学证据都对过 PMID 或 DOI：12,249 个「证据架」与 40,117 张已核证据卡，且编号永不变</li><li>把 Apple Health 的 150+ 指标交给 AI：数据存在你自己拥有的 Supabase 里，App 不碰你的健康数据</li></ul>
+      <span class="card-more">阅读全文 →</span>
+    </a><a class="card" href="/ai/2026-12-01/">
       <div class="card-date">2026-12-01<span>周二</span></div>
       <p class="card-sum">一、本期最强信号是「检查层从文档层下沉到控制流」。 上一期的精选里有三个项目把「判定权从模型手里拿走」，但都还在各自的执行层里。本期出现了跨领域同构的四个实现：ha-middagsro 让 AI 排完餐单后由规则引擎逐条打分、不合格打回重做…</p>
       <ul class="card-picks"><li>五档小模型全量放出 1,707 个检查点：Ai2 把「可复现的小模型研究」做成了默认配置</li><li>把「模型说什么」和「仓库里有什么」分开：确定性 AST 解析画出代码库知识图谱，1,707 次提交里没有一次依赖 LLM</li><li>智能体不该只被信任，还要被复查：一份餐单生成后被规则引擎逐条打分，不合格就打回重做</li></ul>
