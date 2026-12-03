@@ -98,11 +98,16 @@
   <div class="wrap">
     <div class="crumb"><a href="/">首页</a> / <span>AI 日报</span></div>
     <div class="sec-head">
-      <div class="kicker">ARCHIVE · 共 42 期</div>
+      <div class="kicker">ARCHIVE · 共 43 期</div>
       <h1>GitHub AI 日报</h1>
       <p class="sec-sub">每天 10:00 自动生成：AI Coding 与 Agent 基础设施、医学临床研究、健康管理与营养、模型底座四条线，跨期去重并附仓库地址。最新在上。</p>
     </div>
-    <div class="cards"><a class="card" href="/ai/2026-12-02/">
+    <div class="cards"><a class="card" href="/ai/2026-12-03/">
+      <div class="card-date">2026-12-03<span>周四</span></div>
+      <p class="card-sum">「未验证」正在被写成协议，而不是免责声明。 今日最值得记的不是某个模型分数，而是三个仓库在同一个方向上收敛：Sage-Med-Harness 规定安装验证分四段且「没跑的阶段只报未验证、绝不报通过」；wigolo 遇到反爬挑战时返回 blo…</p>
+      <ul class="card-picks"><li>医疗 AI 智能体的组件生态：10 类组件统一登记、6 个质量维度打分、4 段安装验证，且「未跑的阶段」只报未验证、绝不报通过</li><li>食物识别的 VLM 评测里最诚实的一段话：v1 的结果「不应该用来判断 CoT 有没有用」，因为推理被结构化输出挡在了后面</li><li>125B 模型塞进 12GB 显卡跑出 45.5 tokens/s：把 MoE 专家按「用得勤 / 用得少 / 极少用」分三层放在显卡、内存和硬盘上</li></ul>
+      <span class="card-more">阅读全文 →</span>
+    </a><a class="card" href="/ai/2026-12-02/">
       <div class="card-date">2026-12-02<span>周三</span></div>
       <p class="card-sum">「判定权在模型之外」这条主线，本期下沉到了闸门与版本号两个层面。 上一期这个信号出现在「检查层从文档层下沉到控制流」；本期更具体：Patient_QA_Agent 把五道校验做成不可绕过的闸门（相似度不够就不答、引用对不上就拦住），sour…</p>
       <ul class="card-picks"><li>临床病历问答的五道闸门：PII 遮蔽、注入扫描、相似度弃权、引用核验、结构校验——答不出来就不该到人眼前</li><li>每一条医学证据都对过 PMID 或 DOI：12,249 个「证据架」与 40,117 张已核证据卡，且编号永不变</li><li>把 Apple Health 的 150+ 指标交给 AI：数据存在你自己拥有的 Supabase 里，App 不碰你的健康数据</li></ul>
