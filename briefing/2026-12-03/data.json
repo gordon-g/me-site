@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-03",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年11月27日 — 12月3日（最近 7 天）",
+ "range_en": "Nov 27 – Dec 3, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "肠道「变酸」才是降压开关：膳食纤维经 GPR65 让免疫细胞停火",
+     "title_en": "A sour gut is the blood-pressure switch: fermentable fiber acts through GPR65 to calm immune cells",
+     "url": "https://news.bioon.com/article/7fa696e7768c.html",
+     "source_zh": "生物谷／Nature Cardiovascular Research",
+     "source_en": "Bioon / Nature Cardiovascular Research",
+     "date": "2026-12-02",
+     "summary_zh": "莫纳什大学团队在《Nat Cardiovasc Res》报告：可发酵纤维经菌群产短链脂肪酸降低大肠 pH，CD8⁺ T 细胞的质子传感器 GPR65 感知酸度后升高 cAMP、减少促高血压炎症因子。缺失 GPR65 的小鼠自发高血压、心肾肥大与纤维化；过继转移缺失该受体的 T 细胞即可升压。",
+     "summary_en": "Monash University researchers report in Nature Cardiovascular Research that fermentable fiber lowers large-intestinal pH via microbial short-chain fatty acids; the proton sensor GPR65 on CD8+ T cells reads that acidity, raises cAMP and phosphorylates CREB, and cuts pro-hypertensive cytokines. Mice lacking GPR65 develop hypertension, heart and kidney hypertrophy and fibrosis, and lose most of the benefit of a high-fiber diet; transferring GPR65-deficient T cells alone raises blood pressure."
+    },
+    {
+     "title_zh": "六百万玩家「打游戏」打出菌群新发现：另枝菌属与 IBD 的争议被分支级解析厘清",
+     "title_en": "Six million gamers help resolve a microbiome dispute: clade-level analysis ties Alistipes to IBD",
+     "url": "https://news.bioon.com/article/f71496e77575.html",
+     "source_zh": "生物谷／iMeta",
+     "source_en": "Bioon / iMeta",
+     "date": "2026-12-02",
+     "summary_zh": "麦吉尔大学等团队在《iMeta》报告：借《无主之地 3》内置小游戏，600 万玩家累计产出近 2 亿条细菌 DNA 微比对；据此训练的 AI 系统结合新算法，在约 2 万人规模上做分支级菌群分析，识别出另枝菌属特定分支与炎症性疾病的关联，以及假瘤胃球菌属与 IBD 的关联。",
+     "summary_en": "McGill University and colleagues report in iMeta that Borderlands Science, a mini-game inside Borderlands 3, drew over six million players who produced nearly 200 million bacterial DNA micro-alignments. An AI system trained on those answers (BLSA), combined with the AHLD2 algorithm, enabled phylogeny-aware, clade-resolved analysis of about 20,000 gut microbiomes, linking specific Alistipes clades to inflammatory disease and Pseudoruminococcus to IBD."
+    },
+    {
+     "title_zh": "1.2 万份肠道宏基因组筛出 159 种「共排斥菌」：普氏栖粪杆菌用抗菌肽压制耐药病原",
+     "title_en": "12,238 gut metagenomes yield 159 commensals that exclude antibiotic-resistant pathogens",
+     "url": "https://news.bioon.com/article/8d1696683307.html",
+     "source_zh": "生物谷／Cell Host & Microbe",
+     "source_en": "Bioon / Cell Host & Microbe",
+     "date": "2026-12-02",
+     "summary_zh": "绍兴文理学院钱海丰团队在《Cell Host & Microbe》分析 12,238 份人类肠道宏基因组，筛出 159 种与携带耐药基因病原类群显著负相关的共生菌；对普氏栖粪杆菌用深度学习挖出 6,737 种候选抗菌肽。抗生素干扰小鼠中该菌降低耐药负荷，抗菌肽优先杀伤耐药大肠杆菌而不伤共生菌。",
+     "summary_en": "Qian Haifeng's team at Shaoxing University analysed 12,238 human gut metagenomes and identified 159 commensals significantly negatively correlated with antibiotic-resistance-gene-carrying pathogens. Deep-learning mining of 2,053 Faecalibacterium prausnitzii genomes yielded 6,737 candidate antimicrobial peptides. In antibiotic-disturbed mice the species lowered resistance load and restored ecological stability, with peptides preferentially killing resistant E. coli while sparing commensals."
+    },
+    {
+     "title_zh": "免疫耐受的「刹车片」：ZMYND8 为 Foxp3 增强子设表观阈值，防止调节性 T 细胞过度分化",
+     "title_en": "An epigenetic brake on immune tolerance: ZMYND8 sets a threshold at the Foxp3 enhancer",
+     "url": "https://news.bioon.com/article/d6c59668616b.html",
+     "source_zh": "生物谷／Immunity",
+     "source_en": "Bioon / Immunity",
+     "date": "2026-12-02",
+     "summary_zh": "清华大学徐墨团队在《Immunity》报告：CRISPR 筛选锁定 ZMYND8 为外周调节性 T 细胞分化的关键负调控因子。TGF-β 把 ZMYND8 与 NuRD、LSD1 组成的共抑制复合物招至 Foxp3 增强子设定表观阈值；缺失后 iTreg 谱系更稳定、控制移植物抗宿主病更强。",
+     "summary_en": "Xu Mo's lab at Tsinghua and Han Dali's group at the Beijing Institute of Genomics report in Immunity that a CRISPR screen identified ZMYND8 as a key negative regulator of peripheral regulatory T cell (pTreg) differentiation. TGF-beta-SMAD2/3 recruits a ZMYND8-NuRD-LSD1-KDM5 co-repressor complex to the Foxp3 super-enhancer, setting an epigenetic threshold; ZMYND8-deficient iTregs show greater lineage stability and better control of graft-versus-host disease."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "运动也有剂量上限：肌肉酸化经 EPDR1 让皮肤、肺、心同步「变老」",
+     "title_en": "Exercise has a dose ceiling: muscle acidification drives multi-organ ageing via EPDR1",
+     "url": "https://www.163.com/dy/article/LD794NB50532BT7X.html",
+     "source_zh": "网易／Cell Metabolism",
+     "source_en": "NetEase / Cell Metabolism",
+     "date": "2026-12-02",
+     "summary_zh": "中南大学湘雅医院黄燕团队联合中科院上海营养与健康所、海军军医大学在《Cell Metabolism》报告：人群数据显示过度运动与面部皱纹、多器官生物学年龄加速相关。肌肉酸化促使 YBX1 相分离、增强 EPDR1 翻译，循环 EPDR1 结合成纤维细胞 LRP1 致线粒体障碍；碳酸氢钠可缓解。",
+     "summary_en": "Huang Yan's team at Xiangya Hospital, with Wang Sijia (Shanghai Institute of Nutrition and Health) and Zheng Yongjun (Naval Medical University), report in Cell Metabolism that Fudan Phenome and UK Biobank data link excessive exercise to facial wrinkles, self-perceived ageing and accelerated biological age across organs. Muscle acidification drives YBX1 phase separation and EPDR1 translation; circulating EPDR1 binds fibroblast LRP1, impairing mitochondria. Buffering with sodium bicarbonate eased the phenotype."
+    },
+    {
+     "title_zh": "投资人嫌「野心太小」：长寿产业被预测为这十年最大投资机会之一",
+     "title_en": "Investors want bigger ambitions: longevity tipped as one of the decade's biggest opportunities",
+     "url": "https://www.nutraingredients.com/Article/2026/12/02/investors-call-for-bigger-ambitions-in-longevity-sector/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-02",
+     "summary_zh": "NutraIngredients 12 月 2 日报道：在长寿产业投资讨论中，多位投资人认为该赛道有望成为「这十年最大的投资机会之一」，但同时批评现有企业目标保守、证据链薄弱、商业化路径不清，呼吁把资金投向设有生物标志物终点与规模化临床证据的项目，而不是停留在成分叙事与营销概念上。",
+     "summary_en": "NutraIngredients reported on 2 December that investors see the longevity sector becoming one of the decade's biggest investment opportunities, while criticising companies for timid targets, thin evidence chains and unclear commercial paths. They called for capital to flow to programmes with biomarker endpoints and large-scale clinical evidence rather than ingredient narratives and marketing concepts."
+    },
+    {
+     "title_zh": "麦角硫因复合配方首个 IIT：40 人 60 天，甲基化年龄平均降 0.86 岁",
+     "title_en": "First human trial of an ergothioneine blend: 40 people, 60 days, biological age down 0.86 years",
+     "url": "https://china.qianlong.com/2026/1202/8758270.shtml",
+     "source_zh": "千龙网／华熙生物",
+     "source_en": "Qianlong / Bloomage Biotech",
+     "date": "2026-12-02",
+     "summary_zh": "华熙生物公布动能丸 PRO 的 IIT 结果：上海六院南院诸海英团队牵头，40 名 35—60 岁受试者连续服用 60 天，DNA 甲基化估算的生物学年龄平均降 0.86 岁、最大降 3.3 岁；疲劳评分降 50.23%，瞬时记忆升 34.34%，睡眠质量改善 35.48%。研究已注册，无对照组。",
+     "summary_en": "Bloomage Biotech presented investigator-initiated trial results for its Dangkang energy-capsule PRO at a longevity forum in Shanghai. Led by Zhu Haiying of Shanghai Sixth People's Hospital South Campus, 40 participants aged 35 to 60 took the ergothioneine-based blend for 60 days: DNA-methylation-estimated biological age fell 0.86 years on average and up to 3.3 years, fatigue scores dropped 50.23%, immediate memory rose 34.34% and sleep quality improved 35.48%. The trial is ChiCTR-registered but uncontrolled."
+    },
+    {
+     "title_zh": "首届健康长寿产业发展大会 12 月 18 日南京开幕，功能医学与 NAD⁺ 临床设专场",
+     "title_en": "First Health and Longevity Industry Conference opens in Nanjing on December 18",
+     "url": "https://www.chinanews.org/zx/shehui/30285.html",
+     "source_zh": "中华新闻网",
+     "source_en": "China News Service Network",
+     "date": "2026-11-30",
+     "summary_zh": "首届健康长寿产业发展大会暨创新技术与服务产品展将于 12 月 18—20 日在南京举行，设功能医学与健康长寿、微生态、中医药、生物科技四个平行论坛。功能医学专场聚焦功能医学检测、NAD⁺ 临床应用与慢病健康管理；大会还将组织赴南京大学附属国际医院抗衰老中心实地考察，试图打通学术、临床与产业落地。",
+     "summary_en": "The first Health and Longevity Industry Conference and technology exhibition runs in Nanjing from 18 to 20 December, with four parallel tracks covering functional medicine, microbiome, traditional Chinese medicine and biotech. The functional-medicine track focuses on testing, clinical use of NAD+ and chronic-disease management; delegates will also visit the anti-ageing centre at Nanjing University's affiliated international hospital to bridge research, clinic and industry."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "每天一把巴旦木：8 项 Meta 分析显示降 LDL-C、腰围与炎症，血糖无优势",
+     "title_en": "A daily handful of almonds: umbrella review shows lower LDL-C, waistline and inflammation, but no glycaemic benefit",
+     "url": "https://so.html5.qq.com/page/real/search_news?docid=70000021_4906b0fb74814252",
+     "source_zh": "腾讯新闻／Frontiers in Nutrition",
+     "source_en": "Tencent News / Frontiers in Nutrition",
+     "date": "2026-12-02",
+     "summary_zh": "《Frontiers in Nutrition》伞状评价汇总 8 项 Meta 分析：巴旦木显著降低 LDL-C、总胆固醇、非 HDL-C 与载脂蛋白 B，并优化血脂比值；体重平均降 0.45 kg、腰围减 0.66 cm，CRP、IL-6 与 8-OHdG 下降。空腹血糖与糖化血红蛋白无显著优势。",
+     "summary_en": "An umbrella review in Frontiers in Nutrition pooling eight systematic reviews and meta-analyses finds almond intake significantly lowers LDL-C, total cholesterol, non-HDL-C and apolipoprotein B and improves atherogenic lipid ratios, including in type 2 diabetes. Body weight fell 0.45 kg and waist circumference 0.66 cm on average; CRP, IL-6 and 8-OHdG also declined. Fasting glucose and HbA1c showed no significant advantage."
+    },
+    {
+     "title_zh": "抗炎饮食抗的不是感冒发烧：临床营养专家拆解「整体膳食结构」四原则",
+     "title_en": "Anti-inflammatory eating targets low-grade inflammation, not a cold: four principles from a clinical nutritionist",
+     "url": "https://news.qq.com/rain/a/20261203A05NK100",
+     "source_zh": "腾讯新闻／临床营养网",
+     "source_en": "Tencent News / Clinical Nutrition Network",
+     "date": "2026-12-03",
+     "summary_zh": "广东省人民医院临床营养科主任马文君指出，抗炎饮食针对慢性低度炎症而非感冒发烧这类急性炎症，决定抗炎潜力的是整体膳食结构而非单一「超级食物」。四原则：果蔬约占全天食物三分之二；Omega-3 海产品每周 2—3 次、每次约 100 克；橄榄油坚果适量；饮品首选白水。",
+     "summary_en": "Ma Wenjun, head of clinical nutrition at Guangdong Provincial People's Hospital, notes that anti-inflammatory eating targets chronic low-grade inflammation rather than acute inflammation such as a cold, and that overall dietary pattern, not any single superfood, determines anti-inflammatory potential. Her four principles: abundant plant foods with fruit and vegetables about two-thirds of intake; oily fish two to three times weekly at roughly 100 g; healthy fats such as olive oil and nuts in controlled amounts; water as the default drink."
+    },
+    {
+     "title_zh": "《成人肌少症食养指南（2026 年版）》：蛋白 1.2—1.5 g/kg，三餐各 20—30 g",
+     "title_en": "China's 2026 sarcopenia nutrition guideline: 1.2–1.5 g protein per kg, 20–30 g per meal",
+     "url": "https://dy.163.com/article/LD4UVNNC0514D6FO.html",
+     "source_zh": "网易／科普中国",
+     "source_en": "NetEase / China Science Communication",
+     "date": "2026-12-02",
+     "summary_zh": "国家卫健委发布《成人肌少症食养指南（2026 年版）》。我国 60 岁及以上人群患病率 5.7%—23.9%；肾功能正常者蛋白质按每天每公斤 1.2—1.5 克安排，65 岁以上推荐 1.17 克，优质蛋白占比宜超 60%，均衡分到三餐、每餐 20—30 克，并配合每周 2—3 次抗阻运动。",
+     "summary_en": "China's National Health Commission released the 2026 dietary guideline for adult sarcopenia. Prevalence among people aged 60 and over is 5.7% to 23.9%. With normal kidney function, protein intake can be set at 1.2 to 1.5 g per kg daily, with 1.17 g recommended above age 65; high-quality protein should exceed 60% and be spread across meals at 20 to 30 g each, alongside adequate energy, vitamin D and calcium plus resistance training two to three times weekly."
+    },
+    {
+     "title_zh": "被忽视的「血糖调节器」：餐后八成葡萄糖由骨骼肌处理",
+     "title_en": "The overlooked glucose regulator: skeletal muscle handles 80% of post-meal glucose",
+     "url": "https://news.qq.com/rain/a/20261202A08UB800",
+     "source_zh": "腾讯新闻／人民日报健康客户端",
+     "source_en": "Tencent News / People's Daily Health Client",
+     "date": "2026-12-02",
+     "summary_zh": "文章援引《综合生理学》2020 年综述指出，餐后约 80% 的葡萄糖由骨骼肌吸收处理；骨骼肌有胰岛素依赖与非依赖两条摄糖通路，肌肉收缩即可直接摄取血糖，这解释了饭后散步为何能压低餐后峰值。2026 年《BMC 老年医学》研究显示，肌肉量持续偏低者全因死亡风险升高，男性 42%、女性 31%。",
+     "summary_en": "Citing a 2020 review in Comprehensive Physiology, the article notes that roughly 80% of post-meal glucose is taken up by skeletal muscle. Muscle has both insulin-dependent and insulin-independent glucose pathways, the latter triggered simply by contraction, which explains why a post-meal walk blunts glucose peaks. A 2026 BMC Geriatrics study found persistently low muscle mass associated with 42% higher all-cause mortality in men and 31% in women."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "NMN 合法性再起波澜：Niagen 起诉 FDA，法院驳回政府撤诉动议",
+     "title_en": "NMN legality back in court: judge lets Niagen's challenge to FDA proceed",
+     "url": "https://www.nutraingredients.com/Article/2026/12/01/niagen-lawsuit-challenges-fdas-reversal-on-nmn-with-broader-dshea-implications/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-01",
+     "summary_zh": "联邦法官驳回撤诉动议，允许 Niagen 就 FDA 对 NMN 的立场变更继续诉讼。争议核心是 DSHEA「药品排除条款」下，此前营销是否须合法才能确立优先日期。FDA 2025 年 9 月反转立场允许其作补充剂，12 月又恢复 NDI 回函；若 Niagen 胜诉，NMN 或被再次排除。",
+     "summary_en": "A US federal judge denied the government's motion to dismiss, letting Niagen continue its challenge to the FDA's changed position on NMN. At issue is whether prior marketing must have been lawful to establish a priority date under DSHEA's drug preclusion provision. The FDA reversed course in September 2025 to allow NMN as a supplement, then reinstated NDI letters to SyncoZymes in December. A Niagen win could exclude NMN from the supplement definition again."
+    },
+    {
+     "title_zh": "比利时划红线：哪些健康声称会让食品补充剂被归为药品",
+     "title_en": "Belgium draws a line: which health claims turn a supplement into a medicine",
+     "url": "https://www.nutraingredients.com/Article/2026/12/01/belgium-outlines-prohibited-health-claims-for-food-supplements/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-01",
+     "summary_zh": "比利时联邦药品与健康产品局（FAMHP）发布指南，列明会使食品（含食品补充剂）被归类为药品的健康与治疗声称，覆盖疾病预防、疾病治疗及健康功效三类表述。指南为企业的标签与宣传文案提供判定依据，也意味着越界宣称可能直接触发药品级审评要求，业界关注其执行尺度与外溢至欧盟其他成员国的可能。",
+     "summary_en": "Belgium's Federal Agency for Medicines and Health Products published guidance listing the health and therapeutic claims that can reclassify foods, including food supplements, as medicinal products, covering disease prevention, disease treatment and health-benefit claims. The guidance gives companies a benchmark for labels and promotional copy, and implies overreach may trigger medicine-level review; industry is watching enforcement and possible spillover to other EU member states."
+    },
+    {
+     "title_zh": "印度 FSSAI 收紧执法：以卫生条件与未批准原料为由吊销营养品企业执照",
+     "title_en": "India's FSSAI tightens enforcement, suspending nutraceutical licences over hygiene and unapproved ingredients",
+     "url": "https://www.nutraingredients.com/Article/2026/12/02/fssais-crackdown-on-nutra-businesses-triggering-factors-and-more-to-come/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-02",
+     "summary_zh": "印度食品安全与标准局（FSSAI）近月加大对营养品企业的执法力度，以生产卫生条件不达标、使用未获批准原料等理由暂停多家企业执照。业内人士预计未来数月还会有更多监管动作，并提醒出口印度的品牌核查工厂合规、原料白名单与标签声称，避免因单一环节失守导致整批产品下架。",
+     "summary_en": "The Food Safety and Standards Authority of India has stepped up enforcement against nutraceutical firms in recent months, suspending licences over poor manufacturing hygiene and the use of unapproved ingredients. Industry veterans expect further action in coming months and advise brands exporting to India to verify plant compliance, ingredient whitelists and label claims so a single failure does not pull an entire batch from shelves."
+    },
+    {
+     "title_zh": "湖南消保委点名「八大骗局」：保健食品涉老消费如何三步核验",
+     "title_en": "Hunan consumer council flags eight scams targeting older adults over health supplements",
+     "url": "https://news.qq.com/rain/a/20261201A0CYSG00",
+     "source_zh": "腾讯新闻／湖南日报",
+     "source_en": "Tencent News / Hunan Daily",
+     "date": "2026-12-01",
+     "summary_zh": "湖南省消保委梳理围猎老年人的「八大骗局」，提示选购保健食品认准「蓝帽子」与批准文号，按标签的适宜人群、食用量使用。官方给出三步核验：进入特殊食品信息查询平台、选择保健食品栏目、输入产品名称或批准文号比对生产企业；并建议到正规商超药店购买、索要凭证。",
+     "summary_en": "Hunan's consumer council catalogued eight scam patterns targeting older adults and urged buyers to check for the blue-hat logo and approval number and to follow the labelled suitable population and dose. Registration or filing details can be verified on national or provincial regulator websites. Its three-step check: open the special-food query platform, select the health-food category, then enter the product name or approval number and compare the manufacturer; buy from licensed outlets and keep receipts."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "贵州统一门诊慢特病保障：40 个病种、基层报销 85%、三级省级 60%",
+     "title_en": "Guizhou unifies chronic and special-disease outpatient coverage: 40 conditions, 85% at primary care",
+     "url": "https://www.nhsa.gov.cn/art/2026/12/2/art_14_23564.html",
+     "source_zh": "国家医疗保障局",
+     "source_en": "National Healthcare Security Administration",
+     "date": "2026-12-02",
+     "summary_zh": "贵州省医保按「统一病种、统一待遇、统一经办」规范门诊慢特病保障：全省统一 40 个病种（特殊疾病 17 个、慢性病 23 个），2026 年新增儿童脑瘫康复、癫痫。居民医保政策范围内费用基层支付 85%、一级 80%、二级 75%、三级市州 65%、省级 60%，以差异化比例引导分级诊疗。",
+     "summary_en": "Guizhou's medical insurance authority is standardising outpatient coverage for chronic and special diseases around three pillars: a unified condition list, unified benefit standards and unified administration. The province now covers 40 conditions, 17 special and 23 chronic, adding paediatric cerebral palsy rehabilitation and epilepsy in 2026. Reimbursement for insured residents runs from 85% at primary care down to 80%, 75%, 65% and 60% at higher hospital tiers, steering patients to graded care."
+    },
+    {
+     "title_zh": "昌吉州 DRG 升级版落地：次均住院费降 967 元，基层就诊率 49.6%",
+     "title_en": "Changji's upgraded DRG payment cuts average inpatient cost by 967 yuan",
+     "url": "https://www.xj.chinanews.com.cn/dizhou/2026-12-02/detail-ihfnqrwy4023023.shtml",
+     "source_zh": "中新网新疆",
+     "source_en": "China News Service Xinjiang",
+     "date": "2026-12-02",
+     "summary_zh": "新疆昌吉州推进 DRG 付费升级版改革，参保患者次均住院费用较改革前下降 967 元、降幅 14.4%。全疆率先推行县域医共体总额打包付费，覆盖 8 家总医院、82 家基层机构；基层门诊报销 80%，二级三级依次下调 10 个百分点。上半年基层诊疗量 318.3 万人次，就诊率 49.6%。",
+     "summary_en": "Changji Prefecture in Xinjiang is rolling out an upgraded DRG payment scheme, cutting average inpatient spending per insured patient by 967 yuan, or 14.4%. It is the first in the region to adopt lump-sum payment for tight county medical communities, now covering eight lead hospitals and 82 primary facilities. Primary-care outpatient reimbursement is 80%, with second- and third-tier hospitals 10 points lower each. Primary visits reached 3.18 million in the first half, a 49.6% share."
+    },
+    {
+     "title_zh": "不抽血也能读出蛋白组：斯坦福 RABIT 让百万份电子病历获得「分子透视」",
+     "title_en": "No blood draw needed: Stanford's RABIT infers proteomes from a million medical records",
+     "url": "https://news.bioon.com/article/0c7d96e7813e.html",
+     "source_zh": "生物谷／Science Translational Medicine",
+     "source_en": "Bioon / Science Translational Medicine",
+     "date": "2026-12-02",
+     "summary_zh": "斯坦福团队在《Sci Transl Med》提出 RABIT：以病历与实测血浆蛋白训练，仅凭诊断、用药、常规检验即可推断 2,923 种蛋白。14 种疾病 5 年发病预测 AUPRC 在 44.9 万人中提升 33.7%，逾 103 万人外部队列提升 70.3%，11 个器官衰老时钟与实测高度相关。",
+     "summary_en": "Stanford researchers published RABIT in Science Translational Medicine, training on records and measured plasma proteins from 53,017 UK Biobank participants to infer 2,923 proteins from diagnoses, prescriptions, procedures and routine labs alone. For five-year prediction of 14 diseases, AUPRC rose 33.7% on average in 449,223 UK Biobank participants and 70.3% in an external Stanford cohort of over 1.03 million; 11 of 13 organ ageing clocks matched measured-protein clocks."
+    },
+    {
+     "title_zh": "金昌「15 分钟医保服务圈」：慢病申报线上办、异地直接结算 99.6%",
+     "title_en": "Jinchang's 15-minute medical-insurance service circle: online chronic-disease filing, 99.6% direct settlement",
+     "url": "https://gansu.gansudaily.com.cn/system/2026/12/02/031467639.shtml",
+     "source_zh": "每日甘肃网",
+     "source_en": "Gansu Daily",
+     "date": "2026-12-02",
+     "summary_zh": "甘肃金昌市医保局介绍：慢特病认定可经支付宝、微信小程序或甘肃医保 APP 线上提交、医院认定推送；推广医保码、移动支付与刷脸支付；医保钱包 2.0 将家庭共济扩至兄弟姐妹、祖孙；省内、跨省异地就医直接结算率分别达 99.6%、98.76%，并在乡村卫生机构布设标准化服务站点。",
+     "summary_en": "Jinchang's medical insurance bureau outlined four convenience measures: chronic and special-disease certification can be filed online via Alipay, WeChat mini-programs or the Gansu insurance app, with hospital review pushed back to the patient; wider use of insurance QR codes, mobile and facial-recognition payment; a 2.0 insurance wallet extending family mutual aid to siblings and grandchildren; and direct settlement rates of 99.6% within the province and 98.76% across provinces, supported by standardised service points in rural clinics."
+    }
+   ]
+  }
+ ]
+}
