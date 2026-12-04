@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-04",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年11月28日 — 12月4日（最近 7 天）",
+ "range_en": "Nov 28 – Dec 4, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "炎症细胞自带「刹车」：ACOD1-衣康酸让肠道单核细胞边促炎边限幅",
+     "title_en": "Inflammatory cells carry their own brake: the ACOD1-itaconate axis limits gut monocytes while they drive inflammation",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34611066",
+     "source_zh": "澎湃新闻／Science Immunology",
+     "source_en": "The Paper / Science Immunology",
+     "date": "2026-12-03",
+     "summary_zh": "研究整合 121 例受试者回肠末端活检、约 44 万个细胞的单细胞转录组，发现活动期克罗恩病黏膜中 CXCL9/10⁺CD319⁺CCRL2⁺ 单核细胞扩增 2.5–3 倍，其 Acod1 为上调最显著的基因之一。ACOD1 经衣康酸给这类细胞装上「自限开关」，敲除后小鼠结肠炎死亡率显著升高。",
+     "summary_en": "Single-cell transcriptomes of terminal ileum biopsies from 121 participants (50 active Crohn's disease, 71 healthy controls), about 440,000 cells in total, showed that a CXCL9/10+ CD319+ CCRL2+ monocyte population expands 2.5- to 3-fold (log2) in active disease and carries the highest Acod1 expression. ACOD1 acts through itaconate as a built-in self-limiting brake on these cells; knocking it out sharply raised colitis mortality in mice."
+    },
+    {
+     "title_zh": "人源「免疫活性肠屏障」造出来了：上皮 IL-18 指挥驻留 T 细胞开火",
+     "title_en": "An immunocompetent human gut barrier built in the lab: epithelial IL-18 commands resident T cells",
+     "url": "https://www.163.com/dy/article/LD8BD0J40532BT7X.html",
+     "source_zh": "BioArt／Nature",
+     "source_en": "BioArt / Nature",
+     "date": "2026-12-03",
+     "summary_zh": "罗氏人类生物学研究所与巴塞尔大学团队在《Nature》报告模块化人源小肠与结肠模型：微流控构建仿生隐窝、4 天形成区域特异性黏液层、并整合自体组织驻留记忆 T 细胞。沙门氏菌感染后约 10 小时上皮释放 IL-18，以不依赖 TCR 的旁观者方式激活 TRM；CRISPR 敲除 IL18 后炎症风暴大幅减弱。",
+     "summary_en": "Roche's Institute of Human Biology and the University of Basel reported in Nature a modular human small-intestine and colon model: microfluidic biomimetic crypts, a region-specific mucus layer formed within four days, and autologous tissue-resident memory T cells. About 10 hours after Salmonella infection the epithelium releases IL-18, activating TRM cells in a TCR-independent bystander manner; CRISPR knockout of IL18 largely abolished the cytokine storm."
+    },
+    {
+     "title_zh": "肠道「缺氧」才是稳态：氧梯度被提出为菌群—宿主互作枢纽",
+     "title_en": "A hypoxic gut is the steady state: oxygen gradients proposed as the hub of microbiome-host crosstalk",
+     "url": "https://news.qq.com/rain/a/20261204A05LUT00",
+     "source_zh": "中国猪业／npj Biofilms and Microbiomes",
+     "source_en": "China Pig Industry / npj Biofilms and Microbiomes",
+     "date": "2026-12-04",
+     "summary_zh": "华中农业大学彭健、魏宏逵团队在《npj Biofilms and Microbiomes》发表综述，提出肠道氧稳态是连接微生物生态、宿主代谢与免疫的枢纽：菌群产生的短链脂肪酸促进上皮耗氧、激活 HIF，形成「微生物—代谢—氧」正反馈，维持生理性低氧。早期断奶、抗生素与高脂饮食会破坏该低氧状态，导致菌群失衡与病原扩增。",
+     "summary_en": "Peng Jian and Wei Hongkui's team at Huazhong Agricultural University argue in npj Biofilms and Microbiomes that intestinal oxygen homeostasis is the hub linking microbial ecology, host metabolism and immunity: microbial short-chain fatty acids drive epithelial oxygen consumption and HIF activation, forming a microbe-metabolism-oxygen feedback loop that sustains physiological hypoxia. Early weaning, antibiotics and high-fat diets disrupt it, causing dysbiosis and pathogen expansion."
+    },
+    {
+     "title_zh": "色氨酸代谢物吲哚是「燃脂信号」：激活溶酶体促脂质分解",
+     "title_en": "The tryptophan metabolite indole is a fat-burning signal that switches on lysosomes",
+     "url": "http://www.ynusky.ynu.edu.cn/info/1006/2395.htm",
+     "source_zh": "云南大学生命科学学院／PLOS Biology",
+     "source_en": "Yunnan University School of Life Sciences / PLOS Biology",
+     "date": "2026-12-01",
+     "summary_zh": "云南大学张柯楠博士报告发表于《PLOS Biology》的成果：肠道菌群色氨酸代谢物吲哚作为信号分子，激活宿主溶酶体功能、促进脂质动员并增强线粒体氧化，从而推动脂质分解代谢，该轴从线虫到哺乳动物高度保守。同一场报告会上，张洁副研究员还揭示草酰乙酸代谢缺陷经 MICOS 复合物损伤线粒体。",
+     "summary_en": "Zhang Kenan of Yunnan University presented PLOS Biology work showing that the microbial tryptophan metabolite indole acts as a signal that activates host lysosomal function, mobilises lipids and enhances mitochondrial oxidation, thereby promoting lipid catabolism; the axis is conserved from C. elegans to mammals. In the same session, Zhang Jie reported that defective oxaloacetate metabolism damages mitochondria via the MICOS complex."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "80 岁血细胞「回到 20 岁」：表观年龄回拨 60 年并稳定逾百天",
+     "title_en": "Blood cells from an 80-year-old reset to 20: epigenetic age rolled back 60 years and stable for over 100 days",
+     "url": "https://news.qq.com/rain/a/20261203A08AR600",
+     "source_zh": "腾讯新闻／Aging Cell",
+     "source_en": "Tencent News / Aging Cell",
+     "date": "2026-12-03",
+     "summary_zh": "德国波恩大学团队在《Aging Cell》报告：用两种关键因子把 80 岁捐献者的血细胞直接转分化为神经干细胞，表观遗传年龄回落至 20 岁以内，相当于分子时钟倒拨约 60 年，且该年轻状态稳定维持 100 余天。因重编程过程长达百余天，研究者得以分阶段追踪年龄时钟回落，观察哪些变量影响逆龄进程。",
+     "summary_en": "A University of Bonn team reported in Aging Cell that two key factors directly transdifferentiated blood cells from an 80-year-old donor into neural stem cells, pushing epigenetic age back to under 20 — roughly 60 years rewound — with the youthful state stable for more than 100 days. Because reprogramming took over 100 days, the researchers could track the clock's descent stage by stage and see which variables shape it."
+    },
+    {
+     "title_zh": "T 细胞衰老的「负调控开关」：EI24 缺失加速全身衰老",
+     "title_en": "A negative switch for T-cell ageing: losing EI24 accelerates systemic decline",
+     "url": "https://www.163.com/dy/article/LD7DKCNU05329KGN.html",
+     "source_zh": "生物世界／Nature Communications",
+     "source_en": "BioWorld / Nature Communications",
+     "date": "2026-11-29",
+     "summary_zh": "中国科学技术大学团队在《Nature Communications》报告：老年人及衰弱老年人 T 细胞中 EI24 表达明显降低。EI24 减少使 IRE1α 异常上调、内质网应激与未折叠蛋白反应增强，进而线粒体功能障碍、ROS 堆积，驱动 CD8⁺ T 细胞衰老。T 细胞特异性敲除小鼠出现活动力下降、认知受损、Aβ1-42 升高与多组织衰老改变。",
+     "summary_en": "A University of Science and Technology of China team reported in Nature Communications that EI24 is markedly lower in T cells of older and frail adults. Reduced EI24 lets IRE1α rise unchecked, intensifying ER stress and the unfolded protein response, then mitochondrial dysfunction and ROS accumulation, driving CD8+ T-cell senescence. T-cell-specific knockout mice showed reduced activity, impaired cognition, higher Aβ1-42 and multi-tissue ageing."
+    },
+    {
+     "title_zh": "RNA 液滴「变老」从核心开始：内壳外壳仍在流动",
+     "title_en": "RNA droplets age from the core outward while shell layers stay fluid",
+     "url": "https://www.stdaily.com/web/gdxw/2026-12/04/content_623834.html",
+     "source_zh": "科技日报／PNAS",
+     "source_en": "Science and Technology Daily / PNAS",
+     "date": "2026-12-04",
+     "summary_zh": "美国布法罗大学主导的模拟研究发表于《PNAS》：含 CAG 重复序列的 RNA 液滴老化并非整体变硬，而是先从内部「芯」开始凝固，内壳与外壳仍保持流动性；序列被打乱的对照液滴始终柔软、不形成硬化核心。机制是中心 RNA 链逐渐伸展并相互缠绕成致密团块。该发现为亨廷顿病等神经退行性疾病提供可逆干预思路。",
+     "summary_en": "A simulation-led study from the University at Buffalo, published in PNAS, finds that RNA droplets carrying expanded CAG repeats do not stiffen uniformly as they age: the inner core solidifies first while the inner and outer shells remain fluid. Scrambled-sequence controls stay soft and never form a hardened core. Near the centre, RNA strands stretch and entangle into dense clumps. The work suggests a reversible angle for Huntington's and other neurodegenerative diseases."
+    },
+    {
+     "title_zh": "双歧杆菌胞外多糖抗衰老：岩藻糖基化决定效果，菌株间差异明显",
+     "title_en": "Bifidobacterial exopolysaccharides slow ageing, but only some strains: fucosylation matters",
+     "url": "https://m.163.com/dy/article/LD4SMG2V05345ZH3.html",
+     "source_zh": "网易／Food Bioscience",
+     "source_en": "NetEase / Food Bioscience",
+     "date": "2026-12-01",
+     "summary_zh": "江南大学裴章铭、陆文伟等在《Food Bioscience》报告：长双歧杆菌 FGZ6I2M3 来源的含岩藻糖胞外多糖（F₂M3）在衰老小鼠中改善步态、握力与衰弱指数，增强抗氧化防御、降低脂质过氧化与促炎因子，并减轻结肠与肝脏损伤；叠加免疫抑制模型仍有效，而另一菌株 F₃M6 效果明显减弱，提示作用具菌株特异性。",
+     "summary_en": "Pei Zhangming and Lu Wenwei of Jiangnan University reported in Food Bioscience that a fucose-containing exopolysaccharide (F2M3) from Bifidobacterium longum FGZ6I2M3 improved gait, grip strength and frailty index in aged mice, boosted antioxidant defence, lowered lipid peroxidation and pro-inflammatory cytokines, and reduced colon and liver injury. It also worked in an immunosuppression model, whereas another strain's F3M6 was markedly weaker, indicating strain specificity."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "76.4% 国人维 C 摄入不足：《2026 科学补充维生素 C 指南》发布",
+     "title_en": "76.4% of Chinese adults fall short on vitamin C: new 2026 supplementation guideline released",
+     "url": "https://news.qq.com/rain/a/20261203A0DB3B00",
+     "source_zh": "腾讯新闻／人民日报健康客户端",
+     "source_en": "Tencent News / People's Daily Health Client",
+     "date": "2026-12-03",
+     "summary_zh": "12 月 2 日，第十八届健康中国论坛维 C 主题交流会在京举行，人民日报健康客户端与全国卫生产业企业管理协会临床营养管理分会发布《2026 科学补充维生素 C 指南》。指南指出 76.4% 国人摄入不足且总体呈下降趋势，老年人、农村居民、孕哺期妇女与吸烟人群需重点关注；成人推荐量 100 mg/日，原则为膳食优先、补充为辅。",
+     "summary_en": "At the 18th Healthy China Forum's vitamin C session in Beijing on Dec 2, the People's Daily Health Client and the clinical nutrition branch of the National Health Industry Enterprise Management Association released the 2026 Guideline for Scientific Vitamin C Supplementation. It notes 76.4% of Chinese people fall short, with intake trending down, and flags older adults, rural residents, pregnant and lactating women and smokers; the adult recommendation is 100 mg/day, food first, supplements as a complement."
+    },
+    {
+     "title_zh": "两周超加工饮食就改变年轻大脑：18–21 岁奖赏区反应下降",
+     "title_en": "Two weeks of ultra-processed food reshapes young brains: reward response drops at ages 18-21",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
+     "source_zh": "ScienceDaily／弗吉尼亚理工／Obesity",
+     "source_en": "ScienceDaily / Virginia Tech / Obesity",
+     "date": "2026-12-02",
+     "summary_zh": "弗吉尼亚理工 22 名 18–25 岁成人交叉试验，两种饮食各两周，宏量营养素、纤维、添加糖、饱和脂肪、钠与能量密度全部匹配，超加工饮食占热量 81%。fMRI 显示 18–21 岁者眶额皮层对奶昔的奖赏反应下降，22–25 岁无显著变化；此前同一试验已发现年轻组在不饿时也吃得更多。",
+     "summary_en": "A Virginia Tech crossover trial in 22 adults aged 18-25 had each participant eat two diets for two weeks apiece, matched for macronutrients, fibre, added sugar, saturated fat, sodium and energy density, with ultra-processed foods supplying 81% of calories in one. fMRI showed reduced orbitofrontal reward response to a milkshake in the 18-21 group and no significant change at 22-25; the earlier phase found younger participants ate more even when not hungry."
+    },
+    {
+     "title_zh": "1.6 万份粪便宏基因组重画肠型：三种稳健结构 + 无需对照的失调评分",
+     "title_en": "16,000 faecal metagenomes redraw enterotypes: three robust clusters plus a control-free dysbiosis score",
+     "url": "https://news.qq.com/rain/a/20261203A0DX0100",
+     "source_zh": "热心肠日报／Microbiome",
+     "source_en": "China Gut Daily / Microbiome",
+     "date": "2026-12-03",
+     "summary_zh": "欧洲分子生物学实验室团队在《Microbiome》整合 38 国 16,772 份 5–70 岁粪便宏基因组，用模糊 K 均值聚类确认拟杆菌属/海豹栖菌属型（33.6%）、普雷沃氏菌属型（17.1%）与厚壁菌门型（49.3%）为全球稳健结构，并衍生出无需健康对照的肠型失调评分 EDS，可分层酒精性肝病与失代偿肝硬化的生存。",
+     "summary_en": "An EMBL team pooled 16,772 faecal metagenomes from 38 countries, ages 5-70, in Microbiome. Fuzzy k-means clustering confirmed three globally robust enterotypes: Bacteroides/Phocaeicola (33.6%), Prevotella (17.1%) and Firmicutes (49.3%). From cluster-assignment strength they derived a control-free enterotype dysbiosis score (EDS) that stratifies survival in alcoholic liver disease and decompensated cirrhosis and adds prognostic information independent of MELD."
+    },
+    {
+     "title_zh": "中老年精准营养落地：氨糖饮「7 合 1」与 1000 亿 CFU 益生菌粉同台",
+     "title_en": "Precision nutrition for older adults: a 7-in-1 joint drink and a 100-billion-CFU probiotic roll out together",
+     "url": "https://health.cnr.cn/jkgdxw/20261202/t20261202_527890521.shtml",
+     "source_zh": "央广网",
+     "source_en": "CNR",
+     "date": "2026-12-02",
+     "summary_zh": "2026 世界生命科学大会期间，蒙牛悠瑞承办中老年专属营养分论坛，发布氨糖饮系列与升级版 Antandon 益生菌粉。氨糖饮以有机钙源复配牛奶肽、酶解骨粉、NAG 氨糖与液体姜黄，并用自研水解乳清蛋白补肌肉，采用液体微米粒径剂型；益生菌粉以 Lc19 与 MN-Gup 为核心菌株，每袋 1000 亿 CFU，复配四种植物提取物。",
+     "summary_en": "At the 2026 World Life Science Conference, Mengniu Yourui hosted a forum on nutrition for older adults and launched a glucosamine drink line plus an upgraded Antandon probiotic powder. The drink pairs organic calcium with milk peptides, enzymatically hydrolysed bone powder, NAG glucosamine and liquid turmeric, adds proprietary hydrolysed whey protein for muscle, and uses a micronised liquid format; the probiotic supplies 100 billion CFU per sachet from strains Lc19 and MN-Gup plus four plant extracts."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "小林制药红曲事件：3400 余人就医，仅约三成一年半后肾功能恢复",
+     "title_en": "Kobayashi red yeast rice case: over 3,400 sought care, only about 30% recovered kidney function after 18 months",
+     "url": "https://news.qq.com/rain/a/20261203A0E6X500",
+     "source_zh": "中国新闻网",
+     "source_en": "China News Service",
+     "date": "2026-12-03",
+     "summary_zh": "据日本媒体 12 月 2 日报道，大阪大学团队分析 190 名 30 岁以上肾功能受损者：初诊后约两个月滤过功能快速改善，此后陷入停滞；一年半后仅约 30% 基本恢复正常，多数未能恢复，研究者预计难再大幅改善。小林制药数据显示，截至 11 月 29 日服用含红曲保健品后就医者已超 3400 人，原料中检出软毛青霉酸。",
+     "summary_en": "Japanese media reported on Dec 2 that an Osaka University team analysed 190 patients with kidney damage aged over 30: filtration improved rapidly for about two months after the first visit, then plateaued, and only around 30% had essentially normal function 18 months later. Kobayashi Pharmaceutical says more than 3,400 people have sought care after taking its red yeast rice products, in which puberulic acid was detected."
+    },
+    {
+     "title_zh": "复合维生素与更年期脑健康：单例 32 次 MRI 显示左杏仁核血流升 11%",
+     "title_en": "A multivitamin and menopausal brain health: 32 MRI scans in one woman show 11% more left amygdala blood flow",
+     "url": "https://www.nutraingredients.com/Article/2026/12/03/heights-multivitamin-linked-to-improved-brain-health-in-menopause/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-03",
+     "summary_zh": "Heights 与东英吉利大学合作的 N-of-1 神经影像研究：一名围绝经期受试者每日服用含 B 族维生素、DHA/EPA 的 Vitals 复合维生素，前后共做 32 次 MRI。尚未发表的初步结果显示 omega-3 指数升 35%、BDNF 升 13%、情绪评分改善 82%；全脑静息活动升近 7%，左杏仁核血流升约 11%、白质连接升近 10%。",
+     "summary_en": "An N-of-1 neuroimaging study by Heights with the University of East Anglia gave one perimenopausal participant a daily Vitals multivitamin with B vitamins and DHA/EPA, with 32 MRI scans before and after. Unpublished preliminary results showed a 35% rise in omega-3 index, 13% in BDNF and an 82% improvement in mood scores; whole-brain resting activity rose nearly 7%, left amygdala blood flow about 11% and its white-matter connectivity nearly 10%."
+    },
+    {
+     "title_zh": "益生菌口香糖 12 周：腰围未变，但内脏/皮下脂肪比与饥饿感下降",
+     "title_en": "Probiotic chewing gum for 12 weeks: waist unchanged, but visceral-to-subcutaneous fat ratio and hunger fall",
+     "url": "https://www.nutraingredients.com/Article/2026/12/03/probiotic-gum-may-help-improve-metabolic-health/",
+     "source_zh": "NutraIngredients／Frontiers in Nutrition",
+     "source_en": "NutraIngredients / Frontiers in Nutrition",
+     "date": "2026-12-03",
+     "summary_zh": "西班牙团队 113 名腹部肥胖成人、12 周三盲随机对照试验，每日非餐时嚼两片含动物双歧杆菌乳亚种 CECT 8145 的无糖口香糖。主要终点 MRI 腰围组间无显著差异，但益生菌组锥度指数与内脏/皮下脂肪比显著下降，饥饿评分及胆固醇、脂肪酸指标改善，男性亚组腹部肥胖指标降幅显著。研究由 ADM 子公司部分资助。",
+     "summary_en": "A 12-week triple-blind randomised trial in 113 Spanish adults with abdominal obesity had participants chew two sugar-free gum pieces daily away from meals, containing Bifidobacterium animalis subsp. lactis CECT 8145. The primary endpoint, MRI-measured waist circumference, did not differ significantly, but the probiotic group saw significant falls in conicity index and the VAT/SAT ratio, plus lower hunger scores and improved cholesterol and fatty acid markers; men improved more. An ADM subsidiary part-funded the work."
+    },
+    {
+     "title_zh": "藻油复合片标称 DHA、神经酸却「未检出」：虚假宣传被罚 16.61 万元",
+     "title_en": "Algal-oil tablets claimed DHA and nervonic acid but tested absent: 166,100 yuan penalty for false claims",
+     "url": "https://finance.sina.cn/2026-12-03/detail-inkavyuc2224290.d.html",
+     "source_zh": "中国质量新闻网／新浪财经",
+     "source_en": "China Quality News / Sina Finance",
+     "date": "2026-12-03",
+     "summary_zh": "上海金山区枫泾市场监管所披露典型案例：某贸易公司网店把藻油复合片（压片糖果）与固体饮料包装成「补脑产品」，宣称含高含量神经酸、DHA、唾液酸并可「修复大脑损伤、改善记忆」，抽检两款均未检出所标核心成分。因标签不实属首次违法且危害轻微不予处罚，虚假宣传被警告、罚款并没收违法所得合计 16.61 万元。",
+     "summary_en": "Fengjing market supervision in Shanghai's Jinshan district disclosed a typical case: an online store packaged algal-oil tablets (pressed candy) and a solid beverage as brain supplements, claiming high nervonic acid, DHA and sialic acid that could repair brain damage and improve memory. Testing found none of the claimed actives. The mislabelling drew no penalty as a first minor offence, but false advertising brought a warning, a fine and confiscation totalling 166,100 yuan."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "浙江三级公立综合医院全部开设体重管理门诊：一个号走完多学科",
+     "title_en": "Every tertiary public hospital in Zhejiang now runs a weight-management clinic on a single registration",
+     "url": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32064646.shtml",
+     "source_zh": "浙江在线",
+     "source_en": "Zhejiang Online",
+     "date": "2026-12-03",
+     "summary_zh": "2026 年全国卫生健康系统为民服务实事要求 11 月底前三级公立综合医院均提供健康体重管理门诊，浙江已全部落地，并在浙大邵逸夫医院设省健康体重指导中心，探索省、市、基层三级网络。邵逸夫医院把流程改为「一站式」：先做三测与体成分评估，再分诊至内分泌、营养、中医等 14 个诊间，最后由全科整合出「健康促进书」，全程只挂一个号。",
+     "summary_en": "A 2026 national health service commitment required tertiary public general hospitals to offer weight-management clinics by end-November; Zhejiang has completed the rollout and set up a provincial guidance centre at Sir Run Run Shaw Hospital to build a province-city-primary network. The hospital runs a one-stop pathway: three measurements plus body-composition assessment, triage to 14 rooms across endocrinology, nutrition and traditional Chinese medicine, then a general-practice team issues a single personalised health plan on one registration."
+    },
+    {
+     "title_zh": "113 个团队签下 13 万人：家庭医生要「关键时候找得到人」",
+     "title_en": "113 teams, 130,000 residents: family doctors aim to be reachable when it matters",
+     "url": "https://news.qq.com/rain/a/20261203A0CO1F00",
+     "source_zh": "长江日报／腾讯新闻",
+     "source_en": "Changjiang Daily / Tencent News",
+     "date": "2026-12-03",
+     "summary_zh": "武汉青山区以 113 个家庭医生团队签约 13 万人，重点打磨响应机制：居民夜间血压骤升，签约医生电话两分钟内接起并远程指导、微信追踪至血压稳定；疑似肿瘤者经医联体绿色通道直转中南医院。红钢城街社区卫生服务中心还推出以家庭为单位 365 元/年的定制服务包，基础包已签约 1200 余人，2026 年启动上门服务。",
+     "summary_en": "Wuhan's Qingshan district has 113 family-doctor teams covering 130,000 contracted residents and focuses on responsiveness: when one resident's blood pressure spiked at night, the contracted doctor answered within two minutes, guided treatment remotely and followed up by message until it stabilised; a suspected cancer case went straight to Zhongnan Hospital via a green channel. One community centre offers a 365-yuan-per-year household package, with over 1,200 basic contracts and home visits launched in 2026."
+    },
+    {
+     "title_zh": "新疆兵团推慢病「红黄绿」三色分级：按风险定随访频次",
+     "title_en": "Xinjiang corps adopts red-amber-green triage for chronic disease, setting follow-up by risk",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741788.shtml",
+     "source_zh": "中国新闻网",
+     "source_en": "China News Service",
+     "date": "2026-12-03",
+     "summary_zh": "新疆生产建设兵团卫健委在「十五五」系列发布会上介绍，按患病风险把高血压、糖尿病等慢病患者分为红黄绿三级：红色为有并发症、病情不稳定者，由家庭医生团队增加随访、重点监测并及时对接上级转诊；黄色定期面访调整用药；绿色以健康宣教与定期监测为主。该机制已在各师市、团场逐步推开，改变「一刀切」随访。",
+     "summary_en": "At a 15th Five-Year Plan briefing, the Xinjiang Production and Construction Corps health commission described grading hypertension and diabetes patients by risk: red for those with complications or unstable disease, who get more frequent follow-up, closer monitoring and prompt referral upward; amber for periodic in-person visits and medication adjustment; green for education and routine monitoring. The scheme is spreading across divisions and regimental farms, replacing one-size-fits-all follow-up."
+    },
+    {
+     "title_zh": "肠道菌群移植进江苏医保：自费最多降三成，常州已有 8 人用上",
+     "title_en": "Faecal microbiota transplant enters Jiangsu insurance: out-of-pocket costs down up to 30%, eight patients treated in Changzhou",
+     "url": "https://www.cz001.com.cn/article/406491",
+     "source_zh": "常州日报",
+     "source_en": "Changzhou Daily",
+     "date": "2026-12-04",
+     "summary_zh": "11 月 20 日起「肠道菌群移植费」纳入江苏省医保乙类，患者自费部分最多降约 30%，仅常州二院已有 8 人受益。32 岁患者赵先生空腹血糖与糖化血红蛋白均超正常值两倍，伴三年稀便，经鼻空肠管置管移植后停用胰岛素、仅口服二甲双胍即可稳糖，一个月复诊减重 4 公斤、大便成形，随后续上第二疗程。",
+     "summary_en": "Since Nov 20 the faecal microbiota transplantation fee has been covered as Jiangsu's class-B insurance item, cutting patients' out-of-pocket share by up to 30%; eight patients have benefited at Changzhou No.2 Hospital alone. A 32-year-old man whose fasting glucose and HbA1c were more than double normal, with three years of loose stools, came off insulin after transplant via nasojejunal tube and now holds glucose on metformin alone, losing 4 kg in a month."
+    }
+   ]
+  }
+ ]
+}
