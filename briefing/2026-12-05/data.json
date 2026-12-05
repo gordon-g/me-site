@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-05",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年11月29日 — 12月5日（最近 7 天）",
+ "range_en": "Nov 29 – Dec 5, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "早期认知衰退的推手可能藏在肠道：不是血氨，是肠腔里的氨",
+     "title_en": "The driver of early cognitive decline may sit in the gut: not blood ammonia, but ammonia inside the colon",
+     "url": "https://jcyxy.csu.edu.cn/info/1075/7588.htm",
+     "source_zh": "中南大学湘雅基础医学院／PNAS",
+     "source_en": "Xiangya School of Basic Medical Sciences, Central South University / PNAS",
+     "date": "2026-12-04",
+     "summary_zh": "团队在 PNAS 发文：轻度认知障碍患者肠道脲酶活性与氨水平升高，且与认知受损程度正相关；小鼠在血氨尚未变化时肠道氨已升高。肠道氨使结肠 SMAD7 下降、脑内 JAK2 升高，恢复 SMAD7 可改善认知；筛选出的黏膜黏液乳杆菌能同化氨并改善学习记忆。",
+     "summary_en": "Published in PNAS: patients with mild cognitive impairment show higher gut urease activity and ammonia, correlating with cognitive severity; in mice, gut ammonia rose before blood ammonia changed. Gut ammonia lowered colonic SMAD7 and raised brain JAK2, and restoring SMAD7 improved cognition. A Limosilactobacillus mucosae strain that assimilates ammonia reduced gut ammonia and improved learning and memory."
+    },
+    {
+     "title_zh": "会「感知尿酸、识别低氧」的工程益生菌：降尿酸的同时护住肾脏",
+     "title_en": "An engineered probiotic that senses urate and responds to low oxygen lowers uric acid while protecting the kidney",
+     "url": "https://www.im.ac.cn/xwtz/kyjz/202612/t20261204_8320517.html",
+     "source_zh": "中国科学院微生物研究所",
+     "source_en": "Institute of Microbiology, Chinese Academy of Sciences",
+     "date": "2026-12-04",
+     "summary_zh": "杨怀义、刘宏伟团队用益生菌天然隐蔽质粒搭双质粒平台，把尿酸响应型降解模块与低氧响应型降解及氧利用模块分工整合，构建工程菌 M12U，并去掉抗生素抗性标记。动物实验中血清肌酐、尿素氮改善，促炎因子下降，肾脏病理减轻，肠道约氏乳杆菌与产酸拟杆菌富集。",
+     "summary_en": "Yang Huaiyi and Liu Hongwei's team used a probiotic's native cryptic plasmids to build a two-plasmid platform, splitting a urate-responsive degradation module from an oxygen-limited degradation and oxygen-utilization module. The resulting strain M12U, free of antibiotic-resistance markers, improved serum creatinine and urea nitrogen, lowered pro-inflammatory cytokines and eased kidney pathology in animals, while enriching Lactobacillus johnsonii and Bacteroides acidifaciens."
+    },
+    {
+     "title_zh": "芒果苷不直接降糖：先养产丁酸菌，再由丁酸远程「改写」肝脏代谢",
+     "title_en": "Mangiferin does not lower glucose directly: it feeds butyrate producers, and butyrate rewrites liver metabolism from afar",
+     "url": "https://news.qq.com/rain/a/20261204A0A50B00",
+     "source_zh": "热心肠日报／四川省人民医院王轶团队",
+     "source_en": "Rumor has it / Wang Yi's team, Sichuan Provincial People's Hospital",
+     "date": "2026-12-04",
+     "summary_zh": "高脂加链脲佐菌素糖尿病小鼠给芒果苷 8 周：血糖与胰岛素抵抗改善、肝糖原回升。广谱抗生素清除菌群后疗效几乎消失，直接补丁酸或移植处理组粪菌又能复现。机制为丁酸经门静脉激活肝细胞 GPR43—ERK—CREB—PPARGC1B，抑制糖异生并提升线粒体呼吸。",
+     "summary_en": "In diabetic mice fed a high-fat diet plus streptozotocin, eight weeks of mangiferin improved glycemia and insulin resistance and restored liver glycogen. Wiping out the microbiota with broad-spectrum antibiotics abolished the benefit, while direct butyrate supplementation or faecal transfer from treated donors reproduced it. Butyrate acts via hepatic GPR43-ERK-CREB-PPARGC1B to suppress gluconeogenesis and raise mitochondrial respiration."
+    },
+    {
+     "title_zh": "人参皂苷 Rg1 的靶点不是「抗氧化」：它掐住 Dbi，让衰老小胶质细胞清掉脂滴",
+     "title_en": "Ginsenoside Rg1 does not work by antioxidation: it blocks Dbi so aged microglia can clear their lipid droplets",
+     "url": "https://www.ebiotrade.com/newsf/2026-12/20261204001131093.htm",
+     "source_zh": "生物通",
+     "source_en": "Bioon / ebiotrade",
+     "date": "2026-12-04",
+     "summary_zh": "研究以自然衰老雄性小鼠结合活体双光子成像发现，衰老小胶质细胞的脂滴堆积（LDAM）与监视功能下降同步；Rg1 不改变 Dbi 的表达量或分布，而是占据其酰基辅酶 A 结合口袋（Kd 约 20 μM），同时抑制甘油三酯合成、重启脂自噬。年轻小鼠无变化，呈年龄特异性。",
+     "summary_en": "Combining naturally aged male mice with in vivo two-photon imaging, the study found that lipid-droplet accumulation in aged microglia (LDAM) tracks with loss of surveillance function. Rg1 leaves Dbi expression and localization unchanged but occupies its acyl-CoA binding pocket (Kd about 20 micromolar), suppressing triglyceride synthesis while restarting lipophagy. Young mice were unaffected, indicating age specificity."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "18 只退役警犬同试三种抗衰干预：106 个基因同向变化，炎症指标齐降",
+     "title_en": "Three anti-aging interventions in 18 retired police dogs converge on 106 genes and lower inflammation",
+     "url": "https://www.bioscience.com.pk/en/subject/biology/scientists-found-anti-aging-therapies-alter-106-shared-genes-in-aged-dogs-but-their-cellular-pathways-diverge-significantly",
+     "source_zh": "BioScience／Aging Cell",
+     "source_en": "BioScience / Aging Cell",
+     "date": "2026-12-01",
+     "summary_zh": "昆明动物所曾鸣团队给平均 9 岁的 18 只退役警犬分别用静脉间充质干细胞、口服 NMN 或口服雷帕霉素。三者通路各异——干细胞富集细胞周期与 Wnt，NMN 抑制氧化磷酸化并激活干扰素信号，雷帕霉素触发细胞周期阻滞——但都降低 IL-6 与 TNF-α，并共享 106 个同向变化基因，CCRL2 上调、TOX 下调。",
+     "summary_en": "Ming Zeng's group at the Kunming Institute of Zoology gave 18 retired police dogs (mean age 9 years) intravenous mesenchymal stem cells, oral NMN or oral rapamycin. Pathways diverged - stem cells enriched cell-cycle and Wnt programs, NMN suppressed oxidative phosphorylation and activated interferon signaling, rapamycin triggered cell-cycle arrest - yet all three lowered IL-6 and TNF-alpha and shared 106 consistently changed genes, with CCRL2 up and TOX down."
+    },
+    {
+     "title_zh": "外用「清除」而非「压制」衰老细胞：停药一个月，皮肤表观年龄仍低 11.7 岁",
+     "title_en": "Topical senolysis rather than suppression: skin epigenetic age still 11.7 years lower a month after stopping",
+     "url": "https://news.qq.com/rain/a/20261204A0665400",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-04",
+     "summary_zh": "Rubedo Life Sciences 公布 GPX4 调节剂 RLS-1496 的特应性皮炎试验：皮损区外用 4 周，11 组配对样本皮肤表观遗传年龄平均降 2.1 岁；一名受试者停药一个月后较干预前降 11.7 岁。公司解释为清除衰老细胞后局部炎症微环境持续改善，而非停药反弹。样本量小、无对照，尚待 Ⅱa 期验证。",
+     "summary_en": "Rubedo Life Sciences reported data for its GPX4 modulator RLS-1496 in atopic dermatitis: four weeks of topical use on lesions lowered skin epigenetic age by 2.1 years on average across 11 paired samples, and one participant measured 11.7 years lower a month after stopping. The company attributes this to senescent-cell clearance improving the local inflammatory niche rather than rebound. The sample is small and uncontrolled, pending phase IIa."
+    },
+    {
+     "title_zh": "APOE2 护脑、APOE4 伤脑：差别在老年白质的髓鞘能不能守住",
+     "title_en": "APOE2 protects and APOE4 harms the aging brain: the difference is whether myelin holds up in white matter",
+     "url": "https://news.qq.com/rain/a/20261204A07QRY00",
+     "source_zh": "腾讯新闻／Nature Aging",
+     "source_en": "Tencent News / Nature Aging",
+     "date": "2026-12-04",
+     "summary_zh": "中美联合团队比较三种 APOE 基因型的老年小鼠：E3、E4 组白质髓鞘碱性蛋白覆盖面积随年龄增大，但电镜下髓鞘相对轴突变薄；E2 组相对厚度保持稳定。三组胼胝体与小脑白质都随年龄积聚 CD8⁺ T 细胞，且无基因型差异。研究把 APOE 差异与胶质反应、髓鞘稳态联系起来。",
+     "summary_en": "A China-US team compared aged mice carrying three APOE genotypes: in E3 and E4 animals the area covered by myelin basic protein grew with age, yet electron microscopy showed myelin thinning relative to axons, while E2 mice kept stable relative thickness. All three groups accumulated CD8+ T cells in the corpus callosum and cerebellar white matter with age, with no genotype difference, linking APOE to glial responses and myelin homeostasis."
+    },
+    {
+     "title_zh": "把 NAD⁺ 从「盲补」拉回「精准调控」：一篇综述列出的反面证据",
+     "title_en": "Moving NAD+ from blind supplementation to precision modulation: the counter-evidence in one review",
+     "url": "https://m2.mtmt.hu/api/publication/37058919?labelLang=hun",
+     "source_zh": "Mechanisms of Ageing and Development",
+     "source_en": "Mechanisms of Ageing and Development",
+     "date": "2026-12-04",
+     "summary_zh": "综述把 NAD⁺ 定位为串联 14 项衰老标志的中心代谢枢纽，梳理其随年龄下降如何沿基因组、表观遗传、线粒体、蛋白稳态与细胞间通讯扩散。作者同时指出悖论：在肿瘤中 NAD⁺ 可维持促炎 SASP、为既有肿瘤供能。因此主张放弃一刀切补充，转向按组织平衡合成与消耗的精准调控。",
+     "summary_en": "The review frames NAD+ as the central metabolic hub coordinating the 14 interconnected hallmarks of aging, tracing how its age-related decline propagates through genomic, epigenetic, mitochondrial, proteostatic and communication pathways. The authors also flag a paradox: in cancer, NAD+ can sustain the pro-inflammatory SASP and fuel established tumors. They argue for abandoning indiscriminate supplementation in favor of tissue-specific precision NAD+ modulation."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "2026 十大营养热词出炉：全谷物占比不足 1%，「抗性淀粉」首次入榜",
+     "title_en": "China's top 10 nutrition buzzwords for 2026: whole grains under 1% of intake, resistant starch makes the list",
+     "url": "https://news.qq.com/rain/a/20261204A0BPV600",
+     "source_zh": "腾讯新闻／第四届国民营养素养大会",
+     "source_en": "Tencent News / Fourth National Nutrition Literacy Conference",
+     "date": "2026-12-04",
+     "summary_zh": "第四届国民营养素养大会揭晓年度十大热词，含儿童五健、全谷物、超加工食品、东方膳食模式、配料表干净、低 GI、抗性淀粉等。专家指出我国全谷物消费占谷物总量不足 1%，发达国家为 20%—35%；并澄清「配料表短不等于更健康」「低 GI 不等于低热量」，2027 年 3 月起「零添加」标示将被禁用。",
+     "summary_en": "The fourth National Nutrition Literacy Conference unveiled the year's top 10 buzzwords, including child 'five health' targets, whole grains, ultra-processed foods, the Eastern dietary pattern, clean labels, low GI and resistant starch. Experts noted whole grains make up under 1% of China's grain consumption versus 20-35% in some developed markets, and clarified that short ingredient lists do not equal healthier products and low GI does not mean low calorie; 'zero additive' claims will be banned from March 2027."
+    },
+    {
+     "title_zh": "3.5 万人筛查数据：维生素 D 高的人脂肪肝更少，但近四成关联来自代谢本身",
+     "title_en": "35,468-person screening cohort: higher vitamin D tracks with less fatty liver, but nearly 40% of the link is metabolic",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1922441/full",
+     "source_zh": "Frontiers in Nutrition",
+     "source_en": "Frontiers in Nutrition",
+     "date": "2026-12-04",
+     "summary_zh": "这项回顾性横断面研究纳入 35 468 名体检成人（平均 46.3 岁），平均 25(OH)D 为 65.4 nmol/L，脂肪肝患病率 36.1%。仅校正年龄性别时，维生素 D 水平每升高一档，MASLD 比值比 0.90；再校正代谢因素后仍为 0.93。中介分析显示 37.6% 的关联由代谢因素解释，其中甘油三酯占 39.2%、HDL 14.7%、BMI 13.0%，余下部分无法用现有指标解释。",
+     "summary_en": "The study included 35,468 adults undergoing routine health screening (mean age 46.3), with mean 25(OH)D of 65.4 nmol/L and a MASLD prevalence of 36.1%. Adjusted for age and sex only, each higher unit of vitamin D gave an odds ratio of 0.90 for MASLD; after further adjustment for metabolic factors it remained 0.93. Mediation analysis attributed 37.6% of the association to metabolic factors, chiefly triglycerides (39.2%), HDL cholesterol (14.7%) and BMI (13.0%)."
+    },
+    {
+     "title_zh": "维生素 K2 的三条新证据线：脑内鞘脂、卒中后肌力、皮肤线粒体",
+     "title_en": "Three new evidence lines for vitamin K2: brain sphingolipids, post-stroke muscle strength, skin mitochondria",
+     "url": "https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/snl9a7/stories/WS6b111c14e4b0e14252fcf263.html",
+     "source_zh": "中国日报网／第九届南澳科学家论坛",
+     "source_en": "China Daily / 9th South Australia Scientists Forum",
+     "date": "2026-12-04",
+     "summary_zh": "论坛上多项报告聚焦维生素 K2：成都三院梳理其参与鞘脂合成、拮抗 β 淀粉样蛋白毒性的证据；哈医大团队发现 K2 可抑制过度炎症、减少骨骼肌蛋白降解，正开展卒中后肌力与认知的多中心双盲试验；大连医大报告称 K2 经激活成骨细胞 SXR、上调 MATN2 与 TSK 促胶原合成。",
+     "summary_en": "Several talks at the forum focused on vitamin K2. Chengdu Third People's Hospital reviewed evidence that K2 participates in sphingolipid synthesis and counters amyloid-beta toxicity; a Harbin Medical University team found K2 suppresses excessive inflammation and limits skeletal-muscle protein breakdown, and is running a multicenter double-blind trial in post-stroke patients; Dalian Medical University reported that K2 activates osteoblast SXR and upregulates MATN2 and TSK to promote collagen synthesis."
+    },
+    {
+     "title_zh": "肌肉不是只靠「举铁」：三餐里的碳水、蛋白与维生素 D 才是原料",
+     "title_en": "Muscle is not built by lifting alone: the raw material is carbohydrate, protein and vitamin D on the plate",
+     "url": "https://health.youth.cn/yw/202612/t20261204_16998748.htm",
+     "source_zh": "中国青年网",
+     "source_en": "China Youth Net",
+     "date": "2026-12-04",
+     "summary_zh": "文章指出主食过少会让训练乏力、恢复缺能量，全谷物、杂豆、薯类等优质碳水更利于代谢；坚果、深海鱼、橄榄油中的不饱和脂肪酸可减轻慢性炎症与运动后疲劳。维生素 D 支持肌肉收缩与力量，钙镁参与神经传导，缺乏易乏力抽筋。老年肌少症「一半是衰老、一半是营养不良」，靠节食减重会先丢肌肉。",
+     "summary_en": "The piece notes that too little staple food leaves training underpowered and recovery short of fuel, while whole grains, legumes and tubers offer better-quality carbohydrate; unsaturated fats from nuts, oily fish and olive oil ease chronic inflammation and post-exercise fatigue. Vitamin D supports muscle contraction and strength, and calcium and magnesium drive nerve conduction, with deficiency showing up as weakness and cramps. Sarcopenia in older adults is half aging, half malnutrition, and dieting for weight loss costs muscle first."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "常用关节补剂的新警报：氨基葡萄糖使用者从轻度认知障碍走向痴呆的风险高 25%",
+     "title_en": "A new warning for a common joint supplement: glucosamine users are 25% more likely to progress from MCI to dementia",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+     "source_zh": "ScienceDaily／佛罗里达大学",
+     "source_en": "ScienceDaily / University of Florida",
+     "date": "2026-12-04",
+     "summary_zh": "佛大团队用 AI 分析 2012—2024 年健康记录：1 896 名痴呆与 2 750 名轻度认知障碍患者中各约 8% 用过氨基葡萄糖；校正年龄性别后，用药者进展为痴呆的风险高 25%，已患痴呆者死亡风险也高 25%。机制指向脑内蛋白糖基化过度活跃，小鼠补充后社交记忆变差，抑制糖基化可改善。",
+     "summary_en": "Using AI on 2012-2024 health records, University of Florida researchers found about 8% of 1,896 patients with dementia and 2,750 with mild cognitive impairment had used glucosamine. After adjusting for age and sex, users with MCI were 25% more likely to progress to dementia, and dementia patients had a 25% higher mortality risk. The proposed mechanism is overactive protein glycosylation in the brain; supplemented mice showed worse social memory, which improved when glycosylation was suppressed."
+    },
+    {
+     "title_zh": "左旋肉碱不只是「燃脂」：在炎症背景下它会踩响免疫警报",
+     "title_en": "L-carnitine is not just a fat burner: in an inflammatory setting it trips an immune alarm",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130004239.htm",
+     "source_zh": "ScienceDaily／耶鲁医学院",
+     "source_en": "ScienceDaily / Yale School of Medicine",
+     "date": "2026-12-03",
+     "summary_zh": "耶鲁团队在脓毒症样炎症小鼠中发现，造模后循环左旋肉碱下降本是适应性反应；把它补回去反而病情更重、死亡增加。机制为左旋肉碱激活吡啶炎症小体，经 IL-17 放大炎症；横纹肌溶解模型中同样成立。作者强调实验用的是纯化左旋肉碱，不能推及红肉或补剂的日常摄入。",
+     "summary_en": "In mice with sepsis-like inflammation, Yale researchers found the post-insult drop in circulating L-carnitine was adaptive; restoring it worsened outcomes and raised mortality. L-carnitine activates the pyrin inflammasome, amplifying inflammation through IL-17, and the same pathway operated in a rhabdomyolysis model. The authors stress the experiments used isolated L-carnitine and do not show that eating red meat or taking supplements causes inflammation."
+    },
+    {
+     "title_zh": "总局 67 批次通报里的一款「双铁+维 C」特膳饮：实测维 C 只有 13.3 mg/日",
+     "title_en": "In the regulator's 67-batch notice, a dual-iron plus vitamin C drink tested at just 13.3 mg of vitamin C per day",
+     "url": "https://finance.sina.cn/2026-12-05/detail-inkazwav4831918.d.html",
+     "source_zh": "新浪财经／市场监管总局通报",
+     "source_en": "Sina Finance / SAMR notification",
+     "date": "2026-12-05",
+     "summary_zh": "市场监管总局 12 月 4 日公布 67 批次不合格食品。其中江西沃宝生产、广州广济堂总经销的「嬰合堂」双铁+维生素 C 特膳饮（360 mL/罐，2025-07-03 生产）维生素 C 实测 13.3 mg/日，低于 15—100 mg/日且不得低于标示值 80% 的国标要求；样品抽自三亚一家母婴店，由深圳海关技术中心检验。",
+     "summary_en": "China's State Administration for Market Regulation published 67 non-compliant food batches on December 4. Among them, a dual-iron plus vitamin C special dietary drink made by Jiangxi Wobao and distributed by Guangzhou Guangjitang (360 mL per can, produced July 3, 2025) measured 13.3 mg of vitamin C per day, below the national standard of 15-100 mg and the rule that actual content must reach 80% of the label claim. The sample was taken from a Sanya mother-and-baby store and tested by Shenzhen Customs."
+    },
+    {
+     "title_zh": "美国草药补充剂卖到 141 亿美元：复方首次超过单方，锯棕榈一年涨 42%",
+     "title_en": "US herbal supplements hit $14.1 billion: combinations outsell single herbs for the first time, saw palmetto jumps 42%",
+     "url": "https://www.nutraingredients.com/Article/2026/12/04/us-herbal-supplements-sales-hit-a-record-141-billion-in-2025/",
+     "source_zh": "NutraIngredients／美国植物药委员会",
+     "source_en": "NutraIngredients / American Botanical Council",
+     "date": "2026-12-04",
+     "summary_zh": "美国植物药委员会报告显示，2025 年美国草药补充剂销售增长 7% 至 140.89 亿美元，为 2021 年以来最强增速。主流渠道车前子 3.159 亿美元居首，南非醉茄 1.73 亿（增 20%）、甜菜根 1.54 亿（增 32%）紧随；锯棕榈增 42.2% 至 3700 万。复方 71.1 亿美元首次超过单方 69.8 亿美元。",
+     "summary_en": "The American Botanical Council reports US herbal supplement sales rose 7% in 2025 to a record $14.089 billion, the strongest gain since 2021. In the mainstream channel psyllium led with $315.9 million, followed by ashwagandha at $173 million (up 20%) and beet root at $154 million (up 32%); saw palmetto jumped 42.2% to $37 million. Combination formulas reached $7.11 billion, overtaking single-herb products at $6.98 billion for the first time."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "卫健委回应「家门口看病开药」：基层可开 12 周长处方，上级医院到基层设慢病门诊",
+     "title_en": "Health commission answers patients on local care: 12-week prescriptions at primary level, hospital-run chronic disease clinics in the community",
+     "url": "https://www.qdnsb.gov.cn/zmhd/rdhy/202612/t20261204_91175942.html",
+     "source_zh": "施秉县人民政府／国家卫生健康委答复",
+     "source_en": "Shibing County Government / National Health Commission reply",
+     "date": "2026-12-04",
+     "summary_zh": "针对网民反映的基层诊疗能力、慢病开药与家庭医生「签而不约」，国家卫健委答复：紧密型医联体内上级医院要在基层开设常见病、慢性病门诊，专家团队普通门诊向基层延伸，力争每个乡镇卫生院和社区卫生服务中心都有中高级职称人员长期派驻；诊断明确、病情平稳者单次可开不超过 12 周用药。",
+     "summary_en": "Responding to complaints about weak primary-care capacity, cumbersome repeat prescriptions and family doctors who sign but do not deliver, the National Health Commission said hospitals in tight medical alliances must open common and chronic disease clinics at primary sites and extend specialist outpatient services downward, aiming for long-term mid- and senior-level staffing at every township health center and community clinic. Stable patients with clear diagnoses may receive up to 12 weeks of medication per prescription."
+    },
+    {
+     "title_zh": "铁力「10 个 1」把家医钉进网格：重点人群签约率 98.2%，档案覆盖率超省标 22 个百分点",
+     "title_en": "Tieli's '10 ones' anchors family doctors in the grid: 98.2% of priority groups signed up, records 22 points above the provincial bar",
+     "url": "https://news.qq.com/rain/a/20261204A0BI3900",
+     "source_zh": "腾讯新闻／铁力市委宣传部",
+     "source_en": "Tencent News / Tieli Municipal Publicity Department",
+     "date": "2026-12-04",
+     "summary_zh": "黑龙江铁力市构建「中心+社区+网格」三级公卫网络，出台家庭医生签约「10 个 1」措施，在益康社区推行「1+1+X」团队（1 名全科医生、1 名护士加若干公卫医技人员）。重点人群签约率 98.2%，慢病患者可开 4—12 周长处方；居民电子健康档案建档率 96.22%，规范化覆盖率超省定标准 22 个百分点。",
+     "summary_en": "Heilongjiang's Tieli built a three-tier public health network of center, community and grid, issued a '10 ones' package of family doctor contracting measures and runs a '1+1+X' team model at Yikang community (one general practitioner, one nurse plus public health and technician staff). Priority-group contracting reached 98.2%, chronic disease patients can receive 4-12 week prescriptions, and electronic health records cover 96.22% of residents, with standardized coverage 22 percentage points above the provincial standard."
+    },
+    {
+     "title_zh": "崇阳把慢病管理收成「一张网」：84 天长处方，3254 人次线上购药即到即取",
+     "title_en": "Chongyang folds chronic care into one network: 84-day prescriptions and 3,254 same-visit online refills",
+     "url": "http://www.chongyang.gov.cn/xwzx/bmxz/202612/t20261204_9317024.shtml",
+     "source_zh": "崇阳县人民政府",
+     "source_en": "Chongyang County Government",
+     "date": "2026-12-04",
+     "summary_zh": "湖北崇阳把慢病问诊、续方签约从普通门诊剥离、专区专管，最长可开 84 天长期处方；窗口紧邻诊区，线上预约购药 3 254 人次实现即到即取，高龄失能者免费送药上门，今年 6 753 人次享受一站式服务。全县定点医药机构智能监管事前提醒接入率 100%，940 个排查问题全部整改。",
+     "summary_en": "Hubei's Chongyang separated chronic disease consultation and prescription renewal from general outpatient care into a dedicated unit, issuing prescriptions of up to 84 days. The counter sits next to the clinic, 3,254 online refill orders were collected on arrival, free home delivery serves frail elderly patients, and 6,753 visits used the one-stop service this year. All designated providers are connected to pre-emptive smart supervision, and all 940 issues found in inspections have been rectified."
+    },
+    {
+     "title_zh": "海门首家省级基层慢病筛防中心：1.5 万人筛查，「3+N」把并发症筛查沉到区镇",
+     "title_en": "Haimen's first provincial chronic disease screening center: 15,000 people screened as complication checks move down to towns",
+     "url": "https://www.nantong.gov.cn/ntsrmzf/sxcz/content/2efdf938-7cad-4f3c-a533-c2af36c7787d.html",
+     "source_zh": "南通市人民政府",
+     "source_en": "Nantong Municipal Government",
+     "date": "2026-12-04",
+     "summary_zh": "四甲镇卫生院入选 2026 年江苏省基层慢病筛防中心，配备颈动脉超声、眼底照相等设备与运动处方师，聚焦「三高共管」并向脑卒中、慢阻肺、骨质疏松扩展。已筛查 15 320 人、建档 9 060 份、规范管理 4 243 人、并发症筛查 1 337 人次；按风险分层开运动处方与饮食指导，异常者由家医跟进转诊。",
+     "summary_en": "Sijia Township Health Center was named a 2026 Jiangsu provincial primary-care chronic disease screening center, equipped with carotid ultrasound, fundus photography and exercise prescribers, focused on joint management of hypertension, diabetes and dyslipidemia and extending to stroke, COPD and osteoporosis. It has screened 15,320 people, created 9,060 records, managed 4,243 patients and run 1,337 complication screens, stratifying risk and issuing exercise and diet prescriptions with family doctor follow-up and referral."
+    }
+   ]
+  }
+ ]
+}
