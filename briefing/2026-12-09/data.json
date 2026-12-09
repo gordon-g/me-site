@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-09",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月3日 — 12月9日（最近 7 天）",
+ "range_en": "Dec 3 – Dec 9, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "牛奶三肽不直接抗炎：先养出纽约杜博斯氏菌，再经 AHR 抑制铁死亡缓解结肠炎",
+     "title_en": "A milk tripeptide curbs colitis indirectly: it feeds Dubosiella newyorkensis, then activates AHR to block ferroptosis",
+     "url": "https://news.qq.com/rain/a/20261208A0EKXX00",
+     "source_zh": "腾讯新闻 · 热心肠日报",
+     "source_en": "Tencent News · Gut Microbiota Daily",
+     "date": "2026-12-08",
+     "summary_zh": "华中农大许庆彪团队在 iMeta 发表：牛奶三肽 VPP 不直接抗炎，而是促进纽约杜博斯氏菌生长，产生 5-甲氧基-2-甲基吲哚-3-乙酸（MMIA）；MMIA 结合 AHR，与 HIF-2α 竞争 ARNT，下调 DMT1、DCYTB 减少游离铁，从而抑制铁死亡、缓解 DSS 结肠炎。菌群清除后保护消失，粪菌移植可复制效果。",
+     "summary_en": "A Huazhong Agricultural University team reports in iMeta that the milk tripeptide VPP does not fight inflammation directly. It promotes Dubosiella newyorkensis, which produces MMIA; MMIA binds AHR and competes with HIF-2α for ARNT, downregulating DMT1 and DCYTB to lower free iron and suppress ferroptosis in DSS colitis. The protection disappears after microbiota depletion and transfers via fecal transplant."
+    },
+    {
+     "title_zh": "肠菌代谢物尿囊素经 ECH1–AMPK 轴降低高血压脑出血易感性，且与血压无关",
+     "title_en": "Gut metabolite allantoin lowers susceptibility to hypertensive brain hemorrhage via an ECH1–AMPK axis, independent of blood pressure",
+     "url": "https://news.qq.com/rain/a/20261208A0ENHK00",
+     "source_zh": "腾讯新闻 · 热心肠日报",
+     "source_en": "Tencent News · Gut Microbiota Daily",
+     "date": "2026-12-08",
+     "summary_zh": "阜外医院陈敬洲、徐昊辰团队整合 333 人两队列多组学、粪菌移植与小鼠实验：脑出血患者的产气柯林斯氏菌与尿囊素均降低；移植患者菌群可使小鼠脑出血发生率达 80%，而两组血压无显著差异。补充该菌或尿囊素减少出血与血肿，尿囊素结合 ECH1 并提高其热稳定性 2.97℃，经 ECH1–CaMKK2–AMPK–RUNX1 保护脑血管。",
+     "summary_en": "A Fuwai Hospital team combined two cohorts totaling 333 people, fecal transplant and mouse work. Patients with intracerebral hemorrhage had less Collinsella aerofaciens and allantoin; transplanting their microbiota raised hemorrhage incidence in mice to 80% without changing blood pressure. Supplementing the bacterium or allantoin reduced bleeding, and allantoin bound ECH1 (raising thermal stability by 2.97°C) to activate the ECH1–CaMKK2–AMPK–RUNX1 axis."
+    },
+    {
+     "title_zh": "肠乳杆菌把苯丙氨酸转成苯乳酸：一条可独立减轻动脉粥样硬化的菌—代谢物链",
+     "title_en": "Lactobacillus intestinalis converts phenylalanine to phenyllactic acid, an independent gut-metabolite brake on atherosclerosis",
+     "url": "https://www.sohu.com/a/1112062328_185627",
+     "source_zh": "搜狐 · 热心肠日报",
+     "source_en": "Sohu · Gut Microbiota Daily",
+     "date": "2026-12-08",
+     "summary_zh": "西苑医院徐浩、王安璐团队在 Microbiome 整合 80 例临床多组学、ApoE−/− 小鼠及巨噬细胞实验：患者苯丙氨酸蓄积、苯乳酸与肠乳杆菌减少，苯乳酸与斑块面积负相关（r=−0.62）。补苯丙氨酸可缩小斑块、降低 IL-1β 等且血脂不变；定植肠乳杆菌或饮水补苯乳酸同样减轻斑块，机制涉及 MAPK 与 ERK1/2 选择性去磷酸化。",
+     "summary_en": "Xiyuan Hospital researchers combined 80-patient multi-omics, ApoE−/− mice and macrophage work in Microbiome. Patients showed phenylalanine accumulation and lower phenyllactic acid and Lactobacillus intestinalis; phenyllactic acid correlated negatively with plaque area (r=−0.62). Phenylalanine supplementation shrank plaques and cut IL-1β without changing lipids, while colonizing the bacterium or adding phenyllactic acid reproduced the benefit via MAPK/ERK1/2 signaling."
+    },
+    {
+     "title_zh": "营养精神医学蓝皮书：抑郁是「低度炎症＋能量代谢紊乱」，肠脑轴成为上游干预靶点",
+     "title_en": "Nutritional psychiatry blueprint recasts depression as low-grade inflammation plus metabolic dysregulation, with the gut-brain axis as an upstream target",
+     "url": "https://china.qianlong.com/2026/1207/8760212.shtml",
+     "source_zh": "千龙网",
+     "source_en": "Qianlong.com",
+     "date": "2026-12-07",
+     "summary_zh": "蓝皮书援引 meta 分析：约 27% 抑郁患者 CRP 达 3 mg/L 的低度炎症标准，按 CRP>1 mg/L 计则达 58%；90%–95% 的 5-羟色胺由肠道嗜铬细胞合成，外周 5-HT 不能过血脑屏障，主要经迷走神经间接影响中枢。Omega-3、维生素 D、B 族、铁与 BH4 分别介入炎症、一碳代谢与神经递质合成，干预逻辑从单靶点转向多通路。",
+     "summary_en": "The blueprint cites meta-analyses showing about 27% of depressed patients meet the 3 mg/L CRP threshold for low-grade inflammation, rising to 58% at CRP>1 mg/L. It notes 90–95% of serotonin is made by gut enterochromaffin cells and cannot cross the blood-brain barrier, acting mainly via the vagus nerve. Omega-3, vitamin D, B vitamins, iron and BH4 act on inflammation, one-carbon metabolism and neurotransmitter synthesis, shifting interventions from single targets to multiple pathways."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "「僵尸细胞」的新弱点：酸性神经酰胺酶让衰老细胞更易铁死亡，还会把脆弱性传给邻居",
+     "title_en": "A hidden weakness in zombie cells: acid ceramidase makes senescent cells prone to ferroptosis and spreads that vulnerability to neighbors",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261207182508.htm",
+     "source_zh": "ScienceDaily · 索尔克研究所",
+     "source_en": "ScienceDaily · Salk Institute",
+     "date": "2026-12-08",
+     "summary_zh": "索尔克研究所发现，衰老的人肺细胞因酸性神经酰胺酶（acid ceramidase）升高而对铁死亡格外敏感；去除该酶后，衰老与年轻细胞都更耐受。更意外的是，衰老细胞能把这种脆弱性传给周围细胞，可解释少量衰老细胞如何拖垮大片组织。该通路不改变铁与谷胱甘肽水平，而是调节脂质代谢；已有实验性药物可靶向此酶（Cell Death and Disease）。",
+     "summary_en": "Salk Institute scientists found that senescent human lung cells are far more vulnerable to ferroptosis because of elevated acid ceramidase; removing the enzyme made both senescent and young cells more resistant. Unexpectedly, senescent cells passed this vulnerability to neighboring cells, explaining how a small population can damage wider tissue. The pathway works through lipid metabolism rather than iron or glutathione, and existing experimental drugs target the enzyme (Cell Death and Disease)."
+    },
+    {
+     "title_zh": "牛磺酸不是「逆转衰老药」：耶鲁团队证明它随年龄升高，靠压制 NLRP3 延长健康寿命",
+     "title_en": "Taurine is no rejuvenation drug: Yale shows it rises with age and extends healthspan by restraining NLRP3",
+     "url": "https://so.html5.qq.com/page/real/search_news?docid=70000021_1336b17f2a377352",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-08",
+     "summary_zh": "耶鲁 Vishwa Deep Dixit 团队在 Cell 发表：人与小鼠血清及组织中的牛磺酸随年龄升高，而非此前认为的下降。老年小鼠长期口服补充后，晚年健康状态改善。机制上牛磺酸抑制 NLRP3 炎症小体组装，减少 IL-1β、IL-18 释放与细胞焦亡，在 NLRP3 过度激活的自身炎症模型中也见效。团队还分析 CALERIE-II 热量限制数据，将其定位为「炎症衰老灭火器」。",
+     "summary_en": "Yale's Vishwa Deep Dixit team reports in Cell that taurine rises with age in human and mouse serum and tissues, contrary to earlier claims of decline. Long-term oral supplementation improved late-life health in aged mice. Mechanistically, taurine restrains NLRP3 inflammasome assembly, reducing IL-1β, IL-18 and pyroptosis, and also helped in a model of NLRP3-driven autoinflammation. CALERIE-II calorie-restriction data were analyzed, framing taurine as an inflammaging extinguisher rather than a rejuvenator."
+    },
+    {
+     "title_zh": "NAD⁺ 补充改善衰老心脏舒张功能，却只在雄性有效：NR 与 NRH 的性别差异",
+     "title_en": "NAD⁺ repletion improves diastolic function in the aged heart, but only in males: sex differences with NR and NRH",
+     "url": "https://m2.mtmt.hu/api/publication/37825216?&labelLang=eng",
+     "source_zh": "Cardiovascular Research（MTMT 文献记录）",
+     "source_en": "Cardiovascular Research (MTMT record)",
+     "date": "2026-12-09",
+     "summary_zh": "老年雄性小鼠心脏 NAD⁺ 因合成受损、线粒体动员受限与消耗增加而下降，SIRT1/SIRT6 活性受抑、衰老心肌细胞堆积，伴舒张功能障碍、心肌肥厚与纤维化。补充 NR 或 NRH 两个月可抑制衰老标志、改善舒张功能；NRH 激活 SIRT1 更强，并通过去乙酰化 SIRT6 增强 DNA 损伤修复。老年雌性小鼠同样有舒张功能障碍，但心肌 NAD⁺ 未显著下降，对 NR/NRH 无反应。",
+     "summary_en": "Aged male mouse hearts showed reduced NAD⁺ from impaired synthesis, limited mitochondrial mobilization and higher consumption, suppressing SIRT1/SIRT6, accumulating senescent cardiomyocytes and causing diastolic dysfunction, hypertrophy and fibrosis. Two months of NR or NRH suppressed senescence markers and improved diastolic function; NRH activated SIRT1 more strongly and deacetylated SIRT6 to enhance DNA repair. Aged females had diastolic dysfunction without cardiac NAD⁺ decline and did not respond."
+    },
+    {
+     "title_zh": "核桃的「长寿代谢物」：尿石素A 让线虫中位寿命延长约 35%，但离不开活菌环境",
+     "title_en": "Walnut-derived urolithin A extends median lifespan in worms by about 35%, but only with live bacteria present",
+     "url": "https://news.qq.com/rain/a/20261208A0E2JN00",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-08",
+     "summary_zh": "一项 Aging Cell 研究把二甲双胍、尿石素A、白藜芦醇、雷帕霉素等 16 种候选物放在统一条件下比较：活菌 OP50 喂养时 11 种显著延长线虫中位寿命，尿石素A 约延长 35%；换成紫外灭活菌后其延寿效果消失，说明并非靠抑菌，而依赖活菌参与的代谢环境。核桃经菌群代谢生成尿石素A，观察性数据还显示每周吃核桃与死亡风险降 14% 相关。",
+     "summary_en": "An Aging Cell study compared 16 candidate compounds including metformin, urolithin A, resveratrol and rapamycin under identical conditions. With live OP50 bacteria, 11 significantly extended median worm lifespan, urolithin A by about 35%; the benefit vanished with UV-killed bacteria, showing it depends on a live-microbe metabolic environment rather than antibacterial action. Walnuts are converted by gut bacteria into urolithin A, and observational data link weekly walnut intake to 14% lower mortality."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "三氯蔗糖与甜菊糖：小鼠两代追踪显示菌群与血糖调控改变可跨代传递",
+     "title_en": "Sucralose and stevia: a two-generation mouse study finds microbiome and glucose-control changes that persist across generations",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
+     "source_zh": "ScienceDaily · Frontiers in Nutrition",
+     "source_en": "ScienceDaily · Frontiers in Nutrition",
+     "date": "2026-12-07",
+     "summary_zh": "智利大学团队把 47 只小鼠分三组，饮水加三氯蔗糖或甜菊糖（剂量相当于人群常规摄入），再繁育两代且子代不再接触甜味剂。两种甜味剂都改变粪便菌群并降低短链脂肪酸，后代同样偏低；三氯蔗糖影响更强更持久，子代炎症基因表达升高、代谢基因降低。第一代仅三氯蔗糖组雄性子代糖耐量受损，第二代两组空腹血糖升高。无小鼠患糖尿病，作者强调不能直接外推人类。",
+     "summary_en": "University of Chile researchers gave 47 mice plain water or water with sucralose or stevia at human-relevant doses, then bred two generations that were never exposed. Both sweeteners altered fecal bacteria and lowered short-chain fatty acids, including in descendants; sucralose effects were stronger and more persistent, raising inflammatory gene expression and lowering metabolic gene activity. First-generation glucose intolerance appeared only in male descendants of the sucralose group, while second-generation fasting glucose rose in both groups. No mouse developed diabetes, and the authors caution against extrapolating to humans."
+    },
+    {
+     "title_zh": "富铁珍珠粟九个月试验：223 名幼儿肠道防御增强，且没有铁剂常见的菌群扰动",
+     "title_en": "Iron-rich pearl millet for nine months strengthened gut defenses in 223 toddlers without the microbiome disruption seen with iron supplements",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200735.htm",
+     "source_zh": "ScienceDaily · 康奈尔大学",
+     "source_en": "ScienceDaily · Cornell University",
+     "date": "2026-12-07",
+     "summary_zh": "康奈尔大学精准营养与健康中心与印度、加州大学圣地亚哥分校合作，在孟买城市贫民区招募 223 名 12–18 月龄幼儿，随机食用生物强化珍珠粟（铁 8.7 mg/100 g）或普通珍珠粟（3 mg/100 g）九个月。强化组肠道菌群出现更强的病原防御与抗氧化代谢信号，有害菌标志更低，未出现铁剂常见的菌群紊乱。研究者认为食物强化比大剂量补铁更少把多余铁送进结肠（Nature Communications）。",
+     "summary_en": "Cornell's Jacobs Center for Precision Nutrition and Health, with partners in India and UC San Diego, randomized 223 children aged 12–18 months in Mumbai slums to biofortified pearl millet (8.7 mg iron/100 g) or conventional millet (3 mg/100 g) for nine months. The fortified group showed stronger microbial pathogen-defense and antioxidant signatures and fewer harmful-bacteria markers, without the dysbiosis typical of iron supplements. The authors argue food-based fortification keeps excess iron out of the colon (Nature Communications)."
+    },
+    {
+     "title_zh": "月均 400 元的「AI 营养管家」：精准营养开始打大众市场，但边界要说清",
+     "title_en": "A 400-yuan-a-month AI nutrition concierge brings precision nutrition to the mass market, boundaries included",
+     "url": "https://so.html5.qq.com/page/real/search_news?docid=70000021_1186b17df2933752",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-08",
+     "summary_zh": "DoctorX 营养管家以自营小程序、AI 健康管家与 7D BioRadar 七维机能评估（代谢、慢性炎症等）承接初筛，营养师只做深度解读，月均约 400 元。其逻辑是砍掉人力与渠道而非原料：麦角硫因原料价因合成生物发酵从每公斤 30 万元跌至不足 1 万元。报道也提示，不抽血、不做影像的「精准」有边界，补剂只补膳食缺口，不能替代生活方式与治疗。",
+     "summary_en": "DoctorX's nutrition concierge uses a self-operated mini-program, an AI health assistant and a seven-dimension BioRadar assessment covering metabolism and chronic inflammation, with dietitians handling deeper interpretation, at roughly 400 yuan a month. The model cuts labor and channel costs rather than ingredients: ergothioneine raw material fell from 300,000 to under 10,000 yuan per kilogram thanks to synthetic-biology fermentation. The report also notes limits: precision without blood tests or imaging has boundaries, and supplements only fill dietary gaps."
+    },
+    {
+     "title_zh": "第四届医学营养与食药用菌论坛：精准营养的下一步是临床证据，不是概念",
+     "title_en": "Fourth medical nutrition and edible fungi forum: precision nutrition's next step is clinical evidence, not slogans",
+     "url": "https://www.nfnews.com/content/5385vg8Q6B.html",
+     "source_zh": "南方+",
+     "source_en": "Nanfang Plus",
+     "date": "2026-12-08",
+     "summary_zh": "12 月 5 日广州论坛以「科学循证、精准营养」为主题，近 300 位临床与产业代表参会。议题覆盖南方大豆优质植物蛋白、ERAS 围手术期营养不良与特医营养精准干预、灵芝等食药用菌从原料到临床。与会者强调厘清食疗与药物边界、把功效机制、适宜人群与安全剂量研究透彻；全球膳食补充剂市场约 2000 亿美元，食药用菌提取物增速居植物原料首位，但掺伪、标准不一、临床证据不足仍是痛点。",
+     "summary_en": "The December 5 Guangzhou forum, themed evidence-based precision nutrition, drew nearly 300 clinical and industry delegates. Topics ranged from southern soy as high-quality plant protein to perioperative malnutrition under ERAS and precision medical nutrition, and from raw materials to clinical use of Ganoderma and other edible fungi. Speakers stressed separating food from drug claims and nailing down mechanisms, target populations and safe doses. The global supplement market is about $200 billion, with mushroom extracts the fastest-growing botanical category, yet adulteration, inconsistent standards and thin clinical evidence remain barriers."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "韩国禁掉「AI 假专家」：用生成式形象为健康功能食品代言属违法广告",
+     "title_en": "South Korea bans AI-generated fake experts in health functional food advertising",
+     "url": "https://www.nutraingredients.com/Article/2026/12/08/south-korea-bans-ads-using-ai-generated-fake-experts-for-health-functional-foods/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-08",
+     "summary_zh": "韩国食品医药品安全处（MFDS）修订执法规则，配合四项法律修订，禁止在包括健康功能食品在内的多类产品广告中使用 AI 生成的「专家」形象。监管指向虚假与不正当广告：由生成式 AI 伪造医生、营养师等身份为产品功效背书，将被认定为违法。此举把「AI 代言人」纳入广告合规审查，对跨境保健食品营销与内容投放提出新的身份核验要求。",
+     "summary_en": "South Korea's Ministry of Food and Drug Safety revised its enforcement rules alongside amendments to four laws, banning advertisements that use AI-generated expert figures for products including health functional foods. The move targets false and unfair advertising: fabricated doctors or dietitians generated by AI to endorse efficacy will be treated as illegal. It brings AI spokespeople into advertising compliance review and adds identity-verification duties for cross-border supplement marketing."
+    },
+    {
+     "title_zh": "咀嚼型乳化鱼油：EPA+DHA 吸收量高约 25%，峰值提前 80 分钟",
+     "title_en": "Chewable emulsified fish oil lifts EPA+DHA uptake by about 25% and advances the peak by 80 minutes",
+     "url": "https://www.nutraingredients.com/Article/2026/12/08/chewable-emulsion-fish-oil-supplement-shows-higher-omega-3-uptake-study/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-08",
+     "summary_zh": "荷兰与挪威团队在 12 名 22–34 岁健康成人做随机交叉试验，单剂 1.1 g EPA+DHA，比较预乳化咀嚼片与常规软胶囊。咀嚼乳化剂型总 EPA+DHA 曲线下增量面积高约 25%，峰值高近 1.5 倍、平均提前 80 分钟；EPA 差异显著（p=0.02），DHA 未达显著（p=0.09）。机制是预乳化扩大油滴界面面积、绕过脂肪消化限速步骤，并改善吞咽困难人群的依从性。",
+     "summary_en": "Dutch and Norwegian researchers ran a randomized crossover trial in 12 healthy adults aged 22–34, comparing a single 1.1 g EPA+DHA dose as a pre-emulsified chewable tablet versus a standard soft gel. Total EPA+DHA incremental AUC was about 25% higher, the peak nearly 1.5-fold higher and reached 80 minutes sooner; EPA differed significantly (p=0.02) while DHA did not (p=0.09). Pre-emulsification enlarges oil droplet surface area, bypassing a rate-limiting step in fat digestion, and may help people who struggle to swallow capsules."
+    },
+    {
+     "title_zh": "全康牌维生素A维生素D软胶囊抽检不合格：维生素A不符明示标准，生产企业被罚",
+     "title_en": "Quankang vitamin A and D softgels fail label claim for vitamin A, manufacturer penalized",
+     "url": "https://news.qq.com/rain/a/20261208A08MVD00",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-08",
+     "summary_zh": "安徽省市场监管局通报不合格食品核查处置（202616）：安徽济生元药业生产、安徽如益医疗器械经营的全康牌维生素A维生素D软胶囊（生产日期 2025-10-08），每粒维生素A（以视黄醇计）不符合产品明示质量标准，违反食品安全法第七十八条，阜阳市颍东区市场监管局已作出行政处罚。经营企业因履行进货查验、能如实说明来源，被免予处罚。提示「标示值」也是合规红线。",
+     "summary_en": "Anhui's market regulator published enforcement notice 202616: Quankang vitamin A and D softgels made by Anhui Jishengyuan Pharmaceutical and sold by Anhui Ruyi Medical Devices, produced October 8, 2025, failed the label claim for vitamin A (as retinol) per capsule. This violates Article 78 of the Food Safety Law, and Fuyang's Yingdong district regulator imposed a penalty. The retailer was exempted after documenting incoming inspection and supply source. The case shows label values are themselves a compliance red line."
+    },
+    {
+     "title_zh": "美国补充剂行业给 2027 年定调：要现代化监管，不要各州各搞一套",
+     "title_en": "US supplement industry sets its 2027 agenda: modernize federal regulation, avoid a state-by-state patchwork",
+     "url": "https://www.nutraingredients.com/Article/2026/12/08/getting-supplement-regulation-right-in-2027/",
+     "source_zh": "NutraIngredients · CHPA",
+     "source_en": "NutraIngredients · CHPA",
+     "date": "2026-12-08",
+     "summary_zh": "美国消费者保健产品协会（CHPA）援引数据：2025 年美国膳食补充剂销售额近 730 亿美元、同比增 5.5%，八成以上选民使用、61% 规律使用；四分之三选民支持联邦立法现代化监管，81% 支持强制企业把产品列入 FDA 公开数据库。行业诉求包括强制产品备案、明确「膳食成分」与 NDI 申报边界、由联邦统一标准而非州级拼盘，并把肽类、卡痛等不该归入补充剂的产品清出去。",
+     "summary_en": "CHPA cites US supplement sales of nearly $73 billion in 2025, up 5.5%, with more than eight in ten voters using supplements and 61% using them regularly. Three-quarters back federal legislation to modernize regulation, and 81% support mandatory listing in a public FDA database. Industry asks include mandatory product listing, clearer definitions of dietary ingredients and when an NDI notification is required, uniform federal standards instead of a state patchwork, and removing products such as certain peptides and kratom that do not belong in the category."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "安溪把慢病管理做成「县域一张网」：三师共管，医保打包结余留用 3024.5 万元",
+     "title_en": "Anxi builds county-wide chronic disease management: three-doctor teams and 30.2 million yuan in retained insurance savings",
+     "url": "https://news.qq.com/rain/a/20261208A0E5MK00",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-08",
+     "summary_zh": "在国家卫健委基层司紧密型县域医共体政策培训班上，安溪作为全国六个受邀县之一分享经验：2018 年成立福建首个县域慢病管理中心，管理高血压、糖尿病、慢阻肺等 6 种慢病，自研智慧慢病系统 V3.0 获著作权；推行三师共管中西医协同，2026 年县中医院入选全国首批糖尿病三师共管示范单位。2025 年两家总医院医保打包基金结余留用 3024.5 万元。",
+     "summary_en": "At the National Health Commission's training on compact county medical communities, Anxi was one of six invited counties. It set up Fujian's first county chronic disease center in 2018 covering six conditions including hypertension, diabetes and COPD, and its self-developed smart chronic disease system V3.0 is copyrighted. It runs three-doctor, Chinese-Western integrated teams, and its TCM hospital joined the first national diabetes demonstration units in 2026. In 2025 the two lead hospitals retained 30.245 million yuan in pooled insurance savings."
+    },
+    {
+     "title_zh": "医保「大账本」：居民医保人均补助 724 元，长护险参保超 3.2 亿人",
+     "title_en": "The health insurance ledger: per-capita resident subsidy reaches 724 yuan, long-term care insurance covers over 320 million",
+     "url": "https://news.qq.com/rain/a/20261208A08ECD00",
+     "source_zh": "腾讯新闻 · 央视财经",
+     "source_en": "Tencent News · CCTV Finance",
+     "date": "2026-12-08",
+     "summary_zh": "央视财经梳理 2026 年医疗保障：城乡居民医保人均财政补助提高 24 元至不低于 724 元，连续 10 年上调；新版医保目录新增 114 种药品，其中一类创新药 50 种。长期护理保险作为「第六险」参保超 3.2 亿人、基金累计支出 1142 亿元，服务逾 460 万失能人员；28 个省份推进政策范围内住院分娩个人零自付。基层依托医联体双向转诊与检查结果互认，让慢病复诊留在社区。",
+     "summary_en": "CCTV Finance reviewed 2026 health coverage: the per-capita government subsidy for urban-rural resident insurance rose 24 yuan to at least 724 yuan, the tenth straight annual increase, and the new national drug list added 114 medicines, including 50 first-in-class innovative drugs. Long-term care insurance, the so-called sixth social insurance, now covers over 320 million people with 114.2 billion yuan spent and more than 4.6 million disabled recipients served. Twenty-eight provinces are moving toward zero out-of-pocket delivery costs within policy scope."
+    },
+    {
+     "title_zh": "医保支持基层的清单：233 个基层病种同病同付、12 周长处方、村卫生室定点率 98%",
+     "title_en": "Insurance support for primary care: same-pay for 233 primary-care conditions, 12-week prescriptions, 98% village clinic enrollment",
+     "url": "https://www.jxfz.gov.cn/art/2026/12/7/art_81_4498804.html",
+     "source_zh": "抚州市人民政府",
+     "source_en": "Fuzhou Municipal Government",
+     "date": "2026-12-07",
+     "summary_zh": "抚州市医保局解读《关于医保支持基层医疗卫生服务发展的通知》：遴选 233 个基层病种推进「同病同付」；基层首诊并逐级转诊的住院起付线可连续计算，下转不再重复收取；门诊慢特病定点向基层倾斜，基层可开最长 12 周长期处方。村卫生室定点比例要求达 98% 以上，医共体结余不调减下年总额、收益向基层倾斜，结算时限压缩至 20 个工作日。",
+     "summary_en": "Fuzhou's health insurance bureau interpreted the national notice on insurance support for primary care. It selects 233 primary-care conditions for same-pay reimbursement; deductible payments can be continuous across tiered referrals and are not charged twice when patients are sent down. Chronic and special outpatient designation tilts toward primary care, which may issue prescriptions up to 12 weeks. Village clinics must reach 98% insurance enrollment, medical community surpluses are not clawed back the following year and are shared toward the grassroots, and settlement is compressed to 20 working days."
+    },
+    {
+     "title_zh": "上海杨浦「AI＋医防融合」胰腺癌早筛：6.7 万人风险评估，早期诊断率升至 36.7%",
+     "title_en": "Shanghai Yangpu's AI-enabled pancreatic cancer screening: 67,000 risk assessments, early diagnosis rate up to 36.7%",
+     "url": "https://news.qq.com/rain/a/20261208A09LU500",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-08",
+     "summary_zh": "杨浦区卫健委、区疾控与长海医院联合项目入选 2026 年上海医改举措。项目构建「社区初筛—AI 精筛—区属医院召回—定点医院诊治—全程随访」闭环，五年为 6.7 万名 50–75 岁居民完成风险评估，系统识别高危 4763 人，胰腺癌早期诊断率提升至 36.7%；已从试点扩展到 12 家社区中心，并在区属医院门诊与体检中心开展机会性筛查。",
+     "summary_en": "A joint project by Yangpu's health commission, CDC and Changhai Hospital was named a 2026 Shanghai healthcare reform case. It built a loop from community initial screening to AI refinement, district hospital recall, designated treatment and structured follow-up. Over five years it risk-assessed 67,000 residents aged 50–75, flagged 4,763 high-risk people and raised the early pancreatic cancer diagnosis rate to 36.7%. It has expanded from a pilot to 12 community centers and adds opportunistic screening in outpatient and health-check settings."
+    }
+   ]
+  }
+ ]
+}
