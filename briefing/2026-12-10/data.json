@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-10",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月4日 — 12月10日（最近 7 天）",
+ "range_en": "Dec 4 – Dec 10, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "从青壮年吃到中年的益生元，保住了「想吃想玩」的那部分大脑",
+     "title_en": "Prebiotics from young adulthood into midlife preserve social reward behaviour in aging mice",
+     "url": "https://www.ebiotrade.com/newsf/2026-12/20261209083505597.htm",
+     "source_zh": "生物通（Gut Microbes）",
+     "source_en": "BioTrade (Gut Microbes)",
+     "date": "2026-12-09",
+     "summary_zh": "小鼠自2月龄起在饮水中持续摄入3%GOS与3%FOS至12月龄，中年时嗅探雌鼠尿液时间由8.56秒升至12.43秒，社会奖赏指标显著改善；毛螺菌科与Muribaculaceae不再随龄耗竭，双歧杆菌增多，肠与脑氧化应激下降，对甲酚硫酸盐与7,12-二酮石胆酸减少，皮层TGR5、FXR表达升高。",
+     "summary_en": "Mice given 3% GOS plus 3% FOS in drinking water from two to twelve months of age spent longer inspecting female urine (8.56 s to 12.43 s) and scored better on social reward. Lachnospiraceae and Muribaculaceae were preserved, Bifidobacterium expanded, gut and brain oxidative stress fell, p-cresol sulfate and 7,12-diketolithocholic acid dropped, and cortical TGR5/FXR expression rose."
+    },
+    {
+     "title_zh": "一株鼠李糖乳酪杆菌把结肠里的「僵尸细胞」清掉了一半：Probio-M9 减轻结肠炎",
+     "title_en": "Lactobacillus rhamnosus Probio-M9 curbs inflammation-linked cell senescence in colitis",
+     "url": "https://bio149.imau.edu.cn/info/1009/16722.htm",
+     "source_zh": "中国益生菌网",
+     "source_en": "China Probiotics Network",
+     "date": "2026-12-09",
+     "summary_zh": "研究用p16Ink4a报告与清除小鼠结合DSS结肠炎模型，每日口服1×10⁹ CFU鼠李糖乳酪杆菌Probio-M9：结肠p16⁺衰老细胞在内皮、平滑肌、成纤维与间质细胞中减少，MCP-1、IP-10等SASP因子与STAT3磷酸化下降，上皮再生改善，并上调色氨酸合成、精氨酸代谢与嘌呤降解通路。",
+     "summary_en": "In p16Ink4a reporter and senescent-cell-clearing mice with DSS colitis, 1×10⁹ CFU per day of Lactobacillus rhamnosus Probio-M9 reduced p16⁺ senescent endothelial, smooth-muscle, fibroblast and interstitial cells in the colon, lowered SASP factors such as MCP-1 and IP-10 and STAT3 phosphorylation, improved epithelial regeneration, and shifted microbial tryptophan and arginine pathways."
+    },
+    {
+     "title_zh": "整合医学大会在重庆召开：从「多学科会诊」走向全病程一体化服务",
+     "title_en": "Integrative medicine congress in Chongqing pushes MDT toward full-course integrated care",
+     "url": "https://news.qq.com/rain/a/20261209A0BGJH00",
+     "source_zh": "腾讯新闻（红网）",
+     "source_en": "Tencent News (Rednet)",
+     "date": "2026-12-09",
+     "summary_zh": "12月5日国际整体整合医学学会（IAHIM）2026年度常务理事会暨整合医学创新发展大会在重庆举行。湘雅医院彭健介绍，湖南以「跨界、融合、惠民」建会，已设中西医健康管理、疼痛、消化病等专委会，并将组建湘雅消化肿瘤整合医学团队，把MDT推向防筛诊治康全链条。",
+     "summary_en": "The International Association of Holistic Integrative Medicine held its 2026 council and innovation congress in Chongqing on Dec 5. Peng Jian of Xiangya Hospital described Hunan's chapter, founded on cross-disciplinary, integrative, people-centred principles, which has created committees including integrative health management and will build a digestive-oncology team spanning prevention, screening, diagnosis, treatment and rehabilitation."
+    },
+    {
+     "title_zh": "把干预窗口前移到「指标临界」：增龄科学＋功能医学溯源，长寿诊所铺到 12 城",
+     "title_en": "Geroscience meets functional-medicine root-cause work as longevity clinics reach 12 cities",
+     "url": "https://mini.eastday.com/nsa/261208161034685555721.html",
+     "source_zh": "东方资讯",
+     "source_en": "Eastday",
+     "date": "2026-12-08",
+     "summary_zh": "博鳌乐城启研干细胞抗衰老医院以增龄科学（Geroscience）为框架，把干预窗口放在代谢失衡、慢性炎症累积但尚无器质性病变的阶段；由功能医学承担生物标志物检测与矩阵式问诊的溯源诊断，叠加再生医学与特许药械，联合研源在12座城市布点长寿诊所，承接随访与方案动态调整。",
+     "summary_en": "Qiyan hospital in Boao Lecheng frames its chronic-disease programme around geroscience, intervening while markers are borderline but no organic disease exists. Functional medicine does the root-cause work through biomarker panels and matrix-style history taking, combined with regenerative medicine and specially permitted devices; 12 city clinics under Yanyuan handle follow-up and plan adjustment."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "移植的胰岛也会「变老」：清除衰老细胞，让胰岛素分泌撑得更久",
+     "title_en": "Transplanted islets senesce: senolytic treatment extends graft function",
+     "url": "https://news.qq.com/rain/a/20261209A09IJS00",
+     "source_zh": "腾讯新闻（Nature Metabolism）",
+     "source_en": "Tencent News (Nature Metabolism)",
+     "date": "2026-12-09",
+     "summary_zh": "哈佛医学院乔斯林糖尿病中心在临床前模型中发现，人和啮齿类胰岛移植后产胰岛素的β细胞会发生衰老，推动移植物功能衰退；特异性清除移植物内衰老细胞可改善胰岛素分泌与糖耐量，达沙替尼联合槲皮素能延缓人胰岛移植物失功，缺氧应激被指为诱因。",
+     "summary_en": "Joslin Diabetes Center researchers showed in preclinical models that insulin-producing beta cells senesce after human and rodent islet transplantation, driving graft failure. Clearing senescent cells within the graft improved insulin secretion and glucose tolerance, and dasatinib plus quercetin delayed dysfunction in human islet grafts, with hypoxia identified as a trigger."
+    },
+    {
+     "title_zh": "运动的健脑效果能被「搬运」：富含鸢尾素的血囊泡让久坐小鼠记忆变好",
+     "title_en": "Exercise's brain benefits travel in irisin-rich extracellular vesicles",
+     "url": "https://news.qq.com/rain/a/20261209A0DZXI00",
+     "source_zh": "腾讯新闻（Nature Aging）",
+     "source_en": "Tencent News (Nature Aging)",
+     "date": "2026-12-09",
+     "summary_zh": "加拿大女王大学De Felice团队让小鼠坚持游泳数周，分离血中富含鸢尾素的细胞外囊泡回注给未运动小鼠，后者记忆测试表现更好、额叶BDNF升高；在两类阿尔茨海默模型小鼠中同样改善认知，去除囊泡后保护消失。14名受试者六周高强度训练后，囊泡鸢尾素与BDNF相关。",
+     "summary_en": "After weeks of swimming, mice yielded irisin-rich extracellular vesicles; injected into sedentary animals they improved memory tests and raised frontal-cortex BDNF. The same vesicles improved cognition in two Alzheimer's models, and the effect vanished when vesicles were removed. In 14 people after six weeks of intense training, vesicular irisin correlated with BDNF."
+    },
+    {
+     "title_zh": "长寿医学被做成「托管服务」：iPSC 储备＋23 项健康驱动因素全周期管理",
+     "title_en": "Longevity medicine packaged as managed care: iPSC banking plus 23 health drivers",
+     "url": "https://mtz.china.com/touzi/2026/1209/268196.html",
+     "source_zh": "中华网",
+     "source_en": "China.com",
+     "date": "2026-12-09",
+     "summary_zh": "12月6日九州集团发布长寿医学全周期托管体系，把iPSC细胞储备、23项健康驱动因素全周期管理、生活方式医学与功能医学协同干预整合为「可测量、可干预、可追踪」的闭环服务，由临床、护理、健康管理师、检验与科研五支团队支撑，尝试把细胞与基因技术转成面向大众的服务。",
+     "summary_en": "On Dec 6 Jiuzhou Group launched a full-cycle longevity managed-care system combining iPSC banking, management of 23 health drivers, lifestyle medicine and functional-medicine co-intervention into a measurable, intervenable, trackable loop, backed by clinical, nursing, health-manager, laboratory and research teams as it tries to turn cell and gene technology into mass-market services."
+    },
+    {
+     "title_zh": "「三枢纽长寿轴」进配方：把古方做成可验证的口服营养品",
+     "title_en": "A three-hub longevity axis goes into a formula built on classical Chinese recipes",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcnmwv2812664.shtml",
+     "source_zh": "新浪财经（经济参考报）",
+     "source_en": "Sina Finance (Economic Information Daily)",
+     "date": "2026-12-09",
+     "summary_zh": "谷雨集团总裁林雨汀在新华健康产业大会上介绍，公司将推出科学营养口服品牌「四时有方」：以自研稀有人参皂苷CK为支点、以调控衰老三个关键靶点的「三枢纽长寿轴」为科学底层，结合四君子汤、益寿丹、益经汤等古方做寒热平衡配伍，按低能量、高能量与女性生命周期三类人群设计。",
+     "summary_en": "At a Xinhua health-industry conference, Guyu Group president Lin Yuting said the company will launch an oral nutrition brand built on a self-developed rare ginseng saponin CK and a three-hub longevity axis targeting three ageing nodes, pairing classical formulas such as Sijunzi Tang and Yishou Dan in balanced combinations for low-energy, high-energy and women's life-cycle segments."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "放疗患者怎么补：首部口服营养补充指南给出「3＋3」模式与具体剂量",
+     "title_en": "First oral nutritional supplement guideline for radiotherapy sets a 3+3 model and doses",
+     "url": "https://gjzlx.sdfmu.edu.cn/",
+     "source_zh": "国际肿瘤学杂志",
+     "source_en": "Journal of International Oncology",
+     "date": "2026-12-08",
+     "summary_zh": "《肿瘤放疗患者口服营养补充指南（2026版）》12月8日刊出，按GRADE制定：目标能量25–30 kcal/kg、蛋白1.2–1.6 g/kg，遵循「能量补齐原则」，膳食不足者用3顿正餐加3次ONS的「3+3」模式；推荐益生菌、益生元、ω-3与谷氨酰胺改善放疗反应，用HMB抑制肌肉丢失。",
+     "summary_en": "Published Dec 8 and developed with GRADE, the 2026 guideline for radiotherapy patients sets energy targets of 25–30 kcal/kg and protein of 1.2–1.6 g/kg, applies an energy-top-up principle, and uses a 3+3 pattern of three meals plus three oral supplements. It recommends probiotics, prebiotics, omega-3 and glutamine for treatment-related effects and HMB to limit muscle loss."
+    },
+    {
+     "title_zh": "老年营养的剂量表：肾病、心衰、肝功不全，蛋白与能量目标各不同",
+     "title_en": "Geriatric nutrition by organ: different protein and energy targets for kidney, heart and liver",
+     "url": "https://news.qq.com/rain/a/20261209A0E1OR00",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-09",
+     "summary_zh": "圆桌派解读2026版《中国老年患者医学营养治疗指南》：住院用NRS 2002、社区用MNA-SF，GLIM诊断，按筛查—评估—干预—监测分层。慢性肾病非透析期蛋白0.55–0.60 g/kg、透析1.0–1.2；心衰1.2–1.5；肝功不全能量不超25 kcal/kg，前72小时缓增防再喂养综合征。",
+     "summary_en": "A clinical roundtable on the 2026 Chinese guideline for geriatric medical nutrition noted NRS 2002 for inpatients and MNA-SF in the community, with GLIM for diagnosis along a screen-assess-diagnose-intervene-monitor path. Protein is set at 0.55–0.60 g/kg in non-dialysis CKD and 1.0–1.2 g/kg on dialysis, 1.2–1.5 g/kg in heart failure, energy capped at 25 kcal/kg in liver failure, with slow ramp-up in the first 72 hours to avoid refeeding syndrome."
+    },
+    {
+     "title_zh": "把 14 PB 菌群数据压成几个问题：AI 个性化营养开始「去检测化」",
+     "title_en": "Compressing 14 petabytes of microbiome data into a few questions: AI nutrition goes sample-free",
+     "url": "https://www.nutraingredients.com/Article/2026/12/09/amili-partners-google-to-incorporate-ai-and-tools-into-personalized-nutrition/",
+     "source_zh": "NutraIngredients-Asia",
+     "source_en": "NutraIngredients-Asia",
+     "date": "2026-12-09",
+     "summary_zh": "新加坡AMILI与Google合作，把Gemini、地图与YouTube接入六周个性化营养项目Optimise Plus（菌群检测、连续血糖监测、益生菌加营养师）。CEO称已用近14 PB数据训练模型，把菌群状态压缩成问卷问题推断，以摆脱样本物流与检测成本；现价750新元，明年3月推低价AI版。",
+     "summary_en": "Singapore's AMILI is folding Gemini, Maps and YouTube into its six-week Optimise Plus programme, which bundles a microbiome test, continuous glucose monitoring, probiotics and a dietitian. CEO Jeremy Lim says nearly 14 petabytes of data now let a short questionnaire infer a person's microbiome, aiming to escape sample logistics and testing costs. The programme costs SGD750, with a cheaper AI version due by March."
+    },
+    {
+     "title_zh": "代谢综合征不该被拆成四个病：一篇综述主张按核心机制统一管理",
+     "title_en": "Metabolic syndrome as one entity: a review argues for mechanism-based management",
+     "url": "https://m.ebiotrade.com/Newsf/2026-12/20261210032542096.htm",
+     "source_zh": "生物通",
+     "source_en": "BioTrade",
+     "date": "2026-12-10",
+     "summary_zh": "综述主张把代谢综合征视为统一临床实体，按核心机制而非单一组分制定策略：梳理胰岛素信号、脂肪因子、炎症通路、AMPK、肠脑轴与表观修饰，并把营养与生活方式、GLP-1受体激动剂、多肠促胰素激动剂、SGLT2抑制剂与代谢手术整合，提出用基因组、蛋白组、代谢组与微生物组的多组学平台支撑精准营养分层。",
+     "summary_en": "The review argues metabolic syndrome should be treated as a single clinical entity with mechanism-based strategy rather than component-by-component fixes. It maps insulin signalling, adipokines, inflammatory pathways, AMPK, gut-brain communication and epigenetic modification, integrates nutrition and lifestyle with GLP-1 receptor agonists, multi-incretin agonists, SGLT2 inhibitors and surgery, and calls for multi-omics-based precision nutrition to stratify patients."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "肉苁蓉配桂花：49 人 28 天，经皮失水降 8.5%、面部红斑降 7.7%",
+     "title_en": "Cistanche plus osmanthus: 28 days cut water loss 8.5% and facial redness 7.7%",
+     "url": "https://www.nutraingredients.com/Article/2026/12/09/ginseng-and-floral-blend-reduces-water-loss-and-skin-redness/",
+     "source_zh": "NutraIngredients-Asia",
+     "source_en": "NutraIngredients-Asia",
+     "date": "2026-12-09",
+     "summary_zh": "49名敏感肌女性随机双盲28天，每日补充肉苁蓉50 mg与桂花300 mg提取物：面颊经皮失水降8.53%、前臂降5.37%，光泽度升11.95%，红斑降7.74%与8.55%；超声示表皮薄16.1%、真皮厚7.59%。研究发表于Frontiers in Medicine，仍需更长周期验证。",
+     "summary_en": "In a 28-day randomised, double-blind trial of 49 Chinese women with sensitive skin, daily Cistanche deserticola 50 mg plus Osmanthus fragrans 300 mg reduced transepidermal water loss by 8.53% on the cheek and 5.37% on the forearm, raised glossiness by 11.95% and 4.41%, and cut redness by 7.74% and 8.55%; ultrasound showed a 16.1% thinner epidermis and 7.59% thicker dermis. Published in Frontiers in Medicine."
+    },
+    {
+     "title_zh": "儿童特医食品有了临床试验平台：无锡市儿童医院拿到国家级资质",
+     "title_en": "A national trial site for paediatric medical foods opens in Wuxi",
+     "url": "https://news.qq.com/rain/a/20261209A0BS2S00",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-09",
+     "summary_zh": "无锡市儿童医院通过市场监管总局审核，完成特殊食品验证评价技术机构备案，取得特殊医学用途配方食品临床试验资质（备案号TY202609280001），可承接过敏、早产、消化疾病与遗传代谢病患儿的营养干预产品试验。院方称这补齐了儿童特医食品临床研究平台短板。",
+     "summary_en": "Wuxi Children's Hospital passed SAMR review and filed as a special-food verification and evaluation body, gaining a clinical trial qualification for foods for special medical purposes, registration TY202609280001. It can now run trials of nutrition products for children with allergies, prematurity, digestive disease and inborn metabolic disorders, filling a gap in paediatric medical-food research capacity."
+    },
+    {
+     "title_zh": "益生菌的下一个战场不是菌株数量：三家先锋公司把「纤维、皮肤、AI 设计」带上台",
+     "title_en": "Next battleground is not strain count: fibre, skin and AI-designed bioactives",
+     "url": "https://www.nutraingredients.com/Article/2026/12/09/meet-the-2027-probiota-pioneers-loam-extracta-and-sequential-bio/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-09",
+     "summary_zh": "Probiota 2027公布三家先锋企业：英国医生Karan Rajan创办的LOAM做含六种膳食纤维的隐形益生元粉；澳大利亚Extracta把柑橘、苹果渣、葡萄皮与甘蔗纤维转成功能粉体；Sequential Bio用7.5万份皮肤样本训练AI平台Navise，反向设计皮肤益生元与后生元。",
+     "summary_en": "Probiota 2027 named three pioneers: LOAM, founded by British doctor Karan Rajan, selling an invisible prebiotic powder with six dietary fibres; Australia's Extracta, converting citrus and apple pomace, grape skins and sugarcane fibre into functional powders; and Sequential Bio, whose Navise AI platform trained on 75,000 skin samples designs prebiotic and postbiotic bioactives from human data."
+    },
+    {
+     "title_zh": "安徽第 42 期抽检：25 类 418 批次，18 批次不合格",
+     "title_en": "Anhui's 42nd sampling round: 18 of 418 batches failed across 25 food categories",
+     "url": "https://amr.ah.gov.cn/xwdt/ztzl/spaqfxyjjl/cjxx/150759421.html",
+     "source_zh": "安徽省市场监督管理局",
+     "source_en": "Anhui Provincial Administration for Market Regulation",
+     "date": "2026-12-09",
+     "summary_zh": "安徽省市场监管局12月9日通报第42期食品安全抽检：覆盖保健食品、特殊膳食食品等25类共418批次，合格400批次、不合格18批次，属地监管部门已开展核查处置。通告未单列保健食品不合格项，但把保健食品与特殊膳食食品一并纳入本轮抽检范围。",
+     "summary_en": "Anhui's market regulator published its 42nd sampling notice on Dec 9: 418 batches across 25 categories including health foods and foods for special dietary uses, with 400 passing and 18 failing. Local authorities have started follow-up handling. The notice does not itemise a health-food failure, but both health foods and special dietary foods were in scope."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "南京把慢病管到「一张网」：下沉医师逾万人次，过早死亡率降到 7.27%",
+     "title_en": "Nanjing's chronic-disease network: 10,000+ doctor visits down, premature death at 7.27%",
+     "url": "https://www.healthnews.com.cn/view/2026/1209/516124.html",
+     "source_zh": "健康报",
+     "source_en": "Health News",
+     "date": "2026-12-09",
+     "summary_zh": "南京以「资源下沉强网底」推进分级诊疗：建成40个区域检验、影像、药品共享中心，每周每家基层机构至少5名上级医院医师坐诊，2026年累计下沉医师1万余人次；溧水、玄武试点按人头打包付费、结余留用，全市重大慢性病过早死亡率降至7.27%，并发布AI慢性病管理数字人。",
+     "summary_en": "Nanjing built 40 shared centres for testing, imaging and medicines, and guarantees at least five hospital doctors per week at every primary-care site, with over 10,000 doctor-visits deployed in 2026. Lishui and Xuanwu are piloting capitation with savings retention; the city's premature mortality from major chronic diseases has fallen to 7.27%, and an AI chronic-disease management digital human was released."
+    },
+    {
+     "title_zh": "江西 83 个县域医共体＋居民「健康积分」：把主动健康变成可兑换的服务",
+     "title_en": "Jiangxi links 83 county medical communities with redeemable 'health points'",
+     "url": "https://news.yunnan.cn/system/2026/12/09/034213282.shtml",
+     "source_zh": "人民日报（云南网转载）",
+     "source_en": "People's Daily (via Yunnan.cn)",
+     "date": "2026-12-09",
+     "summary_zh": "江西建成83个紧密型县域医共体，推动专家下沉、数据跑路：乡镇卫生院中医馆标准化提质、村级杏林驿站建设，二级以上中医医院设老年病科、康复中心与治未病中心；并探索以省为单位推行居民健康积分，参与健康学习、志愿服务与健康生活方式可兑换体检、检查与健康工具。",
+     "summary_en": "Jiangxi has built 83 tightly integrated county medical communities, upgrading township TCM clinics and village health stations and requiring geriatric, rehabilitation and preventive-treatment units at secondary and higher TCM hospitals. It is also piloting province-wide health points, earned through health learning, volunteering and healthy lifestyles and redeemable for check-ups, tests and health tools."
+    },
+    {
+     "title_zh": "「慢病共病」成了十五五攻坚点：从治一个个孤立的病，到治完整的人",
+     "title_en": "Multimorbidity becomes a 15th Five-Year-Plan target: treat the whole person",
+     "url": "https://news.china.com.cn/2026-12/09/content_118807161.shtml",
+     "source_zh": "中国网",
+     "source_en": "China.org.cn",
+     "date": "2026-12-09",
+     "summary_zh": "中国网年终观察指出，「慢病高发、多病共存」下专科各管一病、病人却是一个完整的人。《国民健康「十五五」规划》明确强化多病同防同治同管、设立慢性病一体化门诊，推动从治孤立的病转向全人全周期管护；各地同步前移关口，开展健康体重管理与早筛早诊，基层一体化门诊与家医随访已陆续投用。",
+     "summary_en": "A year-end review notes that with high chronic-disease prevalence and multimorbidity, specialties each treat one disease while the patient is one person. The 15th Five-Year Health Plan calls for joint prevention and management of multiple diseases and integrated chronic-disease clinics, shifting from isolated diseases to whole-person, whole-cycle care, with weight management, early screening and primary-care follow-up rolling out."
+    },
+    {
+     "title_zh": "中英生命科学创新中心落地张江：先建「检测—评估—干预—管理」的门诊模型",
+     "title_en": "China-UK life-science hub opens in Zhangjiang with a screen-assess-intervene-manage clinic model",
+     "url": "http://sh.news.cn/20261209/084c1c4f435f45989492d55ba1c02eeb/c.html",
+     "source_zh": "新华网上海频道",
+     "source_en": "Xinhua Shanghai",
+     "date": "2026-12-10",
+     "summary_zh": "12月10日中英生命科学创新中心在上海张江签约启动，由宝藤生物、张江医学创新研究院与英国科兰医疗集团共建。其科研与临床转化平台（中英慢病抗衰中心）围绕慢病管理、肠道微生态与主动抗衰开展真实世界研究，建特定人群数据库，输出可复制的「检测—评估—干预—管理」门诊模型。",
+     "summary_en": "Signed on Dec 10 in Zhangjiang, the China-UK Life Science Innovation Centre is jointly built by Baoteng Biotech, the Zhangjiang institute and Britain's CLAN. Its research and clinical translation arm, a China-UK chronic disease and healthy-ageing centre, will run real-world studies on chronic disease, the gut microbiome and proactive ageing, build cohort databases and export a replicable screen-assess-intervene-manage clinic model."
+    }
+   ]
+  }
+ ]
+}
