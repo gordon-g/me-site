@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-11",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月5日 — 12月11日（最近 7 天）",
+ "range_en": "Dec 5 – Dec 11, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "Akk 菌经牛磺酸—SIRT1/FOXO1/KLF2 轴维护老年初始 CD4⁺T 细胞",
+     "title_en": "A. muciniphila Sustains Naive CD4⁺ T Cells in Aging via a Taurine–SIRT1/FOXO1/KLF2 Axis",
+     "url": "https://news.qq.com/rain/a/20261210A0E30J00",
+     "source_zh": "热心肠日报 / Gut Microbes",
+     "source_en": "Gut Microbes / China Gut Daily",
+     "date": "2026-12-10",
+     "summary_zh": "军事医学研究院团队整合 16 个亚洲队列共 2230 人，发现嗜黏蛋白阿克曼菌丰度随龄波动，中国 70–90 岁组高于 20–35 岁组。AKK 及囊泡提升血清与肝脏牛磺酸，经 SIRT1 减少 FOXO1 乙酰化、上调 KLF2/S1PR1，维持老年初始 CD4⁺T 细胞；β-丙氨酸截流牛磺酸后效应消失。",
+     "summary_en": "A Chinese team pooled 16 Asian cohorts (2,230 people) and found Akkermansia muciniphila abundance fluctuates with age, higher in Chinese adults aged 70–90 than in those 20–35. AKK and its vesicles raise serum and liver taurine, which through SIRT1 reduces FOXO1 acetylation and upregulates KLF2/S1PR1 to maintain naive CD4⁺ T cells; blocking taurine with beta-alanine abolished the effect."
+    },
+    {
+     "title_zh": "高色氨酸饮食经肠菌 5-羟吲哚乙酸激活内皮 AhR，延长移植心脏存活",
+     "title_en": "High-Tryptophan Diet Extends Transplanted Heart Survival via Gut 5-HIAA and Endothelial AhR",
+     "url": "https://news.qq.com/rain/a/20261210A0E0DI00",
+     "source_zh": "热心肠日报",
+     "source_en": "China Gut Daily",
+     "date": "2026-12-10",
+     "summary_zh": "浙大一院马量、邱逸超团队在小鼠异位心脏移植中发现，术前高色氨酸饮食三周可延长移植物存活、保住微血管屏障，而淋巴细胞浸润并无差异。色氨酸重塑菌群、富集活泼瘤胃球菌，使 5-羟吲哚乙酸升高，激活血管内皮 AhR，抑制内皮细胞焦亡与溶酶体泄漏。",
+     "summary_en": "A Zhejiang University team found that three weeks of high-tryptophan feeding before heterotopic heart transplantation prolonged graft survival and preserved the microvascular barrier in mice without changing lymphocyte infiltration. Tryptophan reshaped the microbiota and enriched Ruminococcus callidus, raising 5-hydroxyindoleacetic acid, which activated endothelial AhR and curbed endothelial pyroptosis and lysosomal leakage."
+    },
+    {
+     "title_zh": "美国 HHS 召开微生物组圆桌会议，NIH 投入超 1.3 亿美元",
+     "title_en": "HHS Convenes Microbiome Roundtable, Pledges Over US$130 Million at NIH",
+     "url": "https://www.nutraingredients.com/Article/2026/12/09/the-gut-maha-axis-microbiome-moves-from-fringe-issue-to-priority/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-09",
+     "summary_zh": "美国卫生与公众服务部 12 月 7 日在华盛顿召开微生物组圆桌会议，部长肯尼迪称该领域此前仍是「边缘议题」，宣布 NIH 投入超 1.3 亿美元，并把肠道—代谢—免疫—脑轴列为核心。与会专家呼吁建立因果证据、统一方法学、为菌群失调设立 ICD 编码并纳入报销。",
+     "summary_en": "HHS convened a microbiome roundtable in Washington on Dec 7; Secretary Kennedy called the field previously 'fringe' and pledged more than US$130 million at NIH, framing the gut-metabolic-immune-brain axis as a priority. Experts urged causal trials, standardized methods, an ICD code for dysbiosis and reimbursement for microbiome counseling."
+    },
+    {
+     "title_zh": "菌群代谢物 δ-戊甜菜碱扰乱脑肉碱代谢，诱导雄性认知衰老",
+     "title_en": "Microbial Metabolite delta-Valerobetaine Disrupts Brain Carnitine Metabolism and Drives Male-Specific Cognitive Aging",
+     "url": "https://n.ebiotrade.com/newsf/2026-12/20261210215233636.htm",
+     "source_zh": "生物通",
+     "source_en": "BioTrade",
+     "date": "2026-12-10",
+     "summary_zh": "研究显示，肠道菌群衍生的致肥胖代谢物 δ-戊甜菜碱长期暴露会扰乱脑内肉碱与酰基肉碱代谢，降低神经元线粒体含量与呼吸能力，在老年雄性小鼠引起海马 CA1 神经元变性及空间记忆下降；雌性抵抗更明显。作者认为这是连接菌群代谢与认知衰退的新风险通路。",
+     "summary_en": "Long-term exposure to the microbiota-derived obesogenic metabolite delta-valerobetaine disturbed brain carnitine and acylcarnitine metabolism, lowered neuronal mitochondrial content and respiration, and caused CA1 neuronal degeneration and spatial memory decline in aged male mice, while females were more resistant. The authors frame it as a new pathway linking microbial metabolism to cognitive decline."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "浙大团队构建 16 个器官衰老时钟，解码多器官衰老遗传图谱",
+     "title_en": "Zhejiang University Team Builds 16 Organ-Specific Aging Clocks and Maps Their Genetic Architecture",
+     "url": "https://www.163.com/dy/article/LDQ9OOK80532BT7X.html",
+     "source_zh": "网易号 / Nature Communications",
+     "source_en": "NetEase / Nature Communications",
+     "date": "2026-12-10",
+     "summary_zh": "浙江大学刘足云团队联合复旦、北大，基于 53,014 人血浆蛋白质组构建 16 个器官与系统特异性衰老时钟，并在中国慢性病前瞻性研究 3,977 人中外部验证。时钟与 1,059 种疾病存在 5,436 项显著关联，鉴定 261 个基因位点；纵向分析显示免疫系统、肝脏与胃在衰老进程中「先行」。",
+     "summary_en": "Using plasma proteomics from 53,014 people, Zhejiang University's Liu Zuyun with Fudan and Peking University built 16 organ- and system-specific aging clocks, externally validated in 3,977 China Kadoorie Biobank participants. The clocks showed 5,436 significant associations with 1,059 diseases and 261 genetic loci; longitudinal modelling flagged the immune system, liver and stomach as leading organs in aging dynamics."
+    },
+    {
+     "title_zh": "国内首个长寿医学分级干预团体标准发布，12 月 25 日实施",
+     "title_en": "China's First Group Standard for Tiered Longevity Medicine Interventions to Take Effect on Dec 25",
+     "url": "https://china.qianlong.com/2026/1210/8761470.shtml",
+     "source_zh": "千龙网",
+     "source_en": "Qianlong.com",
+     "date": "2026-12-10",
+     "summary_zh": "中国食品药品企业质量安全促进会批准《基于长寿医学的健康管理分级干预管理规范》（T/FDSA 0260-2026），由成都循上鹏瑞利医院提出，12 月 25 日起实施。标准按健康状态、疾病风险与衰老表型分层匹配干预方案，明确不开展超出诊疗范畴的侵入性操作，填补国内分级干预标准空白。",
+     "summary_en": "The China Food and Drug Safety Promotion Association approved the group standard 'Tiered Intervention Management Specification for Health Management Based on Longevity Medicine' (T/FDSA 0260-2026), proposed by Chengdu Xunshang Pengruili Hospital and effective Dec 25. It matches interventions to health status, disease risk and aging phenotypes, bars invasive procedures beyond clinical scope, and fills a domestic standards gap."
+    },
+    {
+     "title_zh": "小鼠纵向研究把 DNA 甲基化与衰弱进展联系起来",
+     "title_en": "Longitudinal Mouse Study Links DNA Methylation to Frailty Progression",
+     "url": "https://journals.plos.org/agingandhealth/article?id=10.1371/journal.page.0000061",
+     "source_zh": "PLOS Aging and Health",
+     "source_en": "PLOS Aging and Health",
+     "date": "2026-12-10",
+     "summary_zh": "PLOS Aging and Health 发表小鼠纵向研究：校正多重检验后，61,112 个 CpG（占 25.2%）与衰弱相关，进一步筛出 629 个区域，其中 28 个与未来结局方向一致，涉及 Gnas、Igf2r；X 染色体逃逸位点关联 Slitrk4。甲基化熵随衰弱升高，作者强调结果仅限小鼠，不能证明甲基化改变导致衰弱。",
+     "summary_en": "A longitudinal mouse study in PLOS Aging and Health found 61,112 CpG sites (25.2%) associated with frailty after multiple-testing correction, narrowing to 629 regions; some sites linked to Gnas and Igf2r, and X-chromosome escape sites to Slitrk4. The authors stress the modest sample and mouse-only scope mean methylation changes are not shown to cause frailty."
+    },
+    {
+     "title_zh": "A4M LongevityFest 2026 在拉斯维加斯开幕，聚焦脑健康与临床转化",
+     "title_en": "A4M LongevityFest 2026 Opens in Las Vegas with Focus on Brain Aging and Clinical Translation",
+     "url": "https://nuffoodsspectrum.asia/news/37/6908/threotech-to-showcase-magtein-research-on-healthy-brain-ageing-at-longevityfest-2026.html",
+     "source_zh": "NutraIngredients Asia（NUFFOODS）",
+     "source_en": "NUFFOODS Spectrum Asia",
+     "date": "2026-12-10",
+     "summary_zh": "A4M LongevityFest 2026 于 12 月 10–13 日在拉斯维加斯举行，聚焦把健康老龄化研究转成临床工具。ThreoTech 将在 12 日分享镁 L-苏糖酸盐（Magtein）与衰老大脑的人体研究，含一项 12 周老年人认知试验；ADM《2026 健康老龄化报告》显示维持脑功能是消费者最关注的衰老诉求。",
+     "summary_en": "A4M LongevityFest 2026 runs Dec 10–13 in Las Vegas, focused on translating healthy-aging science into clinics. ThreoTech will present human research on magnesium L-threonate (Magtein) and the aging brain on Dec 12, including a 12-week cognitive trial in older adults; ADM's 2026 Healthy Aging Report ranks maintaining brain function as consumers' top aging priority."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "生酮饮食抑瘤又护脑：肠菌尿苷与酮体协同激活 cGAS-STING",
+     "title_en": "Ketogenic Diet Suppresses Tumors and Protects the Brain via Gut Uridine plus Ketones Activating cGAS-STING",
+     "url": "https://news.qq.com/rain/a/20261210A0DY1C00",
+     "source_zh": "热心肠日报 / Nature Communications",
+     "source_en": "China Gut Daily / Nature Communications",
+     "date": "2026-12-10",
+     "summary_zh": "北京世纪坛医院石汉平、张鹤扬团队在 Nature Communications 报告，生酮饮食在小鼠中抑瘤并改善情绪与认知，关键在肠道菌 Flavonifractor plautii 产生的尿苷与 β-羟丁酸协同，诱导肿瘤细胞 DNA 泄漏、激活 cGAS-STING。清除菌群后效应大幅削弱，腹腔补充尿苷可部分恢复。",
+     "summary_en": "Shi Hanping and Zhang Heyang of Beijing Shijitan Hospital reported in Nature Communications that a ketogenic diet suppressed tumours and improved mood and cognition in mice. Uridine from gut Flavonifractor plautii plus beta-hydroxybutyrate triggered tumour DNA leakage and cGAS-STING activation; depleting microbiota blunted the benefit and uridine partly restored it."
+    },
+    {
+     "title_zh": "澳洲超市植物肉审计：129 款产品全部超加工，逾六成缺 B12/铁/锌强化",
+     "title_en": "Australian Supermarket Audit: All 129 Plant-Based Meat Products Ultra-Processed, Most Missing B12/Iron/Zinc Fortification",
+     "url": "https://n.ebiotrade.com/newsf/2026-12/20261210000246336.htm",
+     "source_zh": "生物通",
+     "source_en": "BioTrade",
+     "date": "2026-12-10",
+     "summary_zh": "一项昆士兰超市审计纳入 129 种植物肉替代品：全部因以蛋白分离物为主料被归为超加工，83 种未强化维生素 B12、铁或锌；强化产品铁标示达 3.5 mg/100 g，高于肉类对照的 1.45 mg，但未计植酸影响的生物利用度。健康星级多为 3–5 星，纤维 1.5–5.2 g/100 g，钠含量品类间分化明显。",
+     "summary_en": "An audit of 129 plant-based meat alternatives sold in Queensland supermarkets found all were ultra-processed because protein isolates dominate the ingredient list, and 83 were not fortified with vitamin B12, iron or zinc. Fortified products declared 3.5 mg iron per 100 g versus 1.45 mg in meat comparators, without accounting for phytate-limited bioavailability. Health stars mostly ranged 3–5, fibre was 1.5–5.2 g/100 g, and sodium varied widely by category."
+    },
+    {
+     "title_zh": "肿瘤患者的隐性饥饿：六种微量营养素最易缺乏",
+     "title_en": "Hidden Hunger in Cancer Patients: Six Micronutrients Most Often Depleted",
+     "url": "https://news.qq.com/rain/a/20261211A055KV00",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-11",
+     "summary_zh": "一篇临床营养科普梳理肿瘤患者的「隐性饥饿」：48 例胰胆恶性肿瘤中锌缺乏 83%、维生素 D 不足 57%、硒缺乏 24%、铁缺乏 23%；儿童肿瘤患者铁缺乏 43.2%、维生素 B12 缺乏 39.1%。文章引 2024 版微营养素指南，强调依据膳食评估与检测补充，而非盲目高剂量。",
+     "summary_en": "A clinical-nutrition review of 'hidden hunger' in cancer patients cites a 48-patient pancreatobiliary cohort with zinc deficiency in 83%, vitamin D insufficiency in 57%, selenium deficiency in 24% and iron deficiency in 23%; in paediatric patients iron deficiency reached 43.2% and B12 deficiency 39.1%. It cites the 2024 micronutrient guideline urging assessment-guided rather than high-dose blind supplementation."
+    },
+    {
+     "title_zh": "复旦团队揭示铁稳态的「双轴」遗传结构及其代谢病关联",
+     "title_en": "Fudan Team Reveals Dual-Axis Genetic Architecture of Iron Homeostasis and Its Links to Metabolic Disease",
+     "url": "https://www.163.com/dy/article/LDPV0C9J0532HZIO.html",
+     "source_zh": "网易号 / Life Metabolism",
+     "source_en": "NetEase / Life Metabolism",
+     "date": "2026-12-10",
+     "summary_zh": "复旦大学张景彦、王红艳团队与波士顿大学合作，整合转铁蛋白饱和度、总铁结合力、铁蛋白及肝脾铁浓度五项 GWAS（3.2 万–24.6 万人），用基因组结构方程模型识别出铁响应轴与铁转运轴两个遗传维度，二者与肥胖、2 型糖尿病和痛风的遗传相关方向相反，并经线虫筛选验证候选基因。",
+     "summary_en": "Fudan University's Zhang Jingyan and Wang Hongyan with Boston University pooled GWAS data for transferrin saturation, total iron-binding capacity, ferritin and liver/spleen iron (32,858–246,139 people) and used genomic SEM to identify two genetic dimensions, an iron-response axis and an iron-transport axis. Their genetic correlations with obesity, type 2 diabetes and gout run in opposite directions; candidate genes were validated in C. elegans."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "青岛通报 46 起保健类食品违法案例，多为虚假功效宣传",
+     "title_en": "Qingdao Reports 46 Illegal Health-Food Cases, Mostly False Efficacy Claims",
+     "url": "https://www.163.com/dy/article/LDQ8A5TI0550EWRZ.html",
+     "source_zh": "网易号 / 青岛市市北区市场监管局",
+     "source_en": "NetEase / Qingdao Shibei Market Supervision Bureau",
+     "date": "2026-12-10",
+     "summary_zh": "青岛市市北区市场监管局 12 月 10 日通报 46 起保健类食品违法案例，涉及宣称「抗氧化抗衰老抗病毒」「散肺结节」「分解酒精护肝」等虚假功效，以及保健食品与普通食品混放、滥用「协会推荐」等情形，覆盖电商、微店、美团等渠道，均已立案调查。",
+     "summary_en": "Qingdao's Shibei district market regulator published 46 health-food violations on Dec 10, including claims of 'anti-oxidation, anti-aging, antiviral', 'dissolving lung nodules' and 'breaking down alcohol to protect the liver', plus mixing health foods with ordinary foods and misusing 'association recommended' endorsements. Cases span e-commerce, Weidian and Meituan, and all have been filed for investigation."
+    },
+    {
+     "title_zh": "山东第 32 期抽检：3183 批次食品 24 批次不合格",
+     "title_en": "Shandong's 32nd Sampling Round: 24 of 3,183 Food Batches Failed",
+     "url": "http://amr.shandong.gov.cn/art/2026/12/10/art_392404_49428.html?xxgkhide=1",
+     "source_zh": "山东省市场监督管理局",
+     "source_en": "Shandong Administration for Market Regulation",
+     "date": "2026-12-10",
+     "summary_zh": "山东省市场监管局第 32 期通告显示，本轮对餐饮食品、食用农产品、饮料、保健食品等 23 类共 3183 批次样品抽检，合格 3159 批次、不合格 24 批次。当地已责令生产经营者查清流向、召回下架并整改，消费者发现涉事产品可拨 12345 投诉举报。",
+     "summary_en": "Shandong's market regulator reported in its 32nd notice that 3,183 batches across 23 categories, including beverages and health foods, were sampled, with 3,159 passing and 24 failing. Operators were ordered to trace product flows, recall and delist failing items and rectify; consumers can report implicated products via the 12345 hotline."
+    },
+    {
+     "title_zh": "EFSA 对沙雷肽酶给出安全性正面意见，新酶类原料迎来进展",
+     "title_en": "EFSA Issues Positive Safety Opinion on Serratiopeptidase, Opening Path for Novel Enzyme Ingredients",
+     "url": "https://www.nutraingredients.com/Article/2026/12/08/efsa-backs-safety-of-serratiopeptidase-for-food-supplements/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-08",
+     "summary_zh": "欧洲食品安全局就沙雷肽酶（serratiopeptidase）发布安全性正面意见。该蛋白水解酶在市场上常以抗炎为卖点，此次意见使其距离欧盟新型食品授权更近一步，也被行业视为新酶类原料进入欧盟膳食补充剂市场的积极信号。",
+     "summary_en": "The European Food Safety Authority issued a positive safety opinion on serratiopeptidase, a protein-digesting enzyme marketed for its potential anti-inflammatory properties. The opinion brings it a step closer to EU novel food authorization and is read by industry as a signal that new enzyme ingredients can reach the EU supplement market."
+    },
+    {
+     "title_zh": "MyProtein 不做包装宣称，用货架与 AI 导购承接 GLP-1 人群",
+     "title_en": "MyProtein Skips On-Pack Claims, Using Shelf Space and an AI Guide to Serve GLP-1 Users",
+     "url": "https://www.nutraingredients.com/Article/2026/12/10/on-the-shelf-but-off-the-pack-myproteins-glp-1-strategy/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-10",
+     "summary_zh": "在伦敦运动营养峰会上，MyProtein 产品总监表示品牌刻意不在包装上标注 GLP-1 卖点，而以专区货架组合蛋白粉、代餐、纤维与维矿产品，并上线 AI 导购答疑。Lumina 数据显示六成 GLP-1 使用者增加了补充剂支出；2026 年 6 月 WPC80 乳清蛋白一度涨至每吨 3.2 万美元。",
+     "summary_en": "Speaking at the London Sports and Active Nutrition Summit, MyProtein's product director said the brand deliberately avoids on-pack GLP-1 claims, instead bundling protein powders, meal replacements, fibre and multivitamins on a dedicated shelf with an AI shopping assistant. Lumina data show six in ten GLP-1 users spend more on supplements; WPC80 whey hit US$32,000 a tonne in June 2026."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "卫健委发文优化健康体检服务：不得强制加项，补上检后管理",
+     "title_en": "China's NHC Moves to Overhaul Health Checkups: No Forced Add-Ons, Stronger Post-Exam Follow-Up",
+     "url": "https://www.workercn.cn/c/2026-12-10/8959486.shtml",
+     "source_zh": "中工网",
+     "source_en": "Workercn.cn",
+     "date": "2026-12-10",
+     "summary_zh": "国家卫健委办公厅印发《关于进一步优化健康体检服务的通知》（国卫办医政函〔2026〕368 号），要求按年龄、性别与检前评估推荐项目，不得强制加项或提供无明确意义的检查，健全高危异常结果登记追访制度，鼓励设健康体检咨询门诊并探索结果风险分级管理。",
+     "summary_en": "The National Health Commission issued a notice on optimizing health checkup services (Guoweiban Yizheng Han 2026 No. 368), requiring projects to be matched to age, sex and pre-exam assessment, banning forced add-ons or meaningless tests, mandating registries and follow-up for high-risk abnormal results, and encouraging checkup consultation clinics and risk-tiered result management."
+    },
+    {
+     "title_zh": "在北京，医院开始开「生活处方」",
+     "title_en": "In Beijing, Hospitals Begin Prescribing 'Lifestyle'",
+     "url": "https://news.qq.com/rain/a/20261210A06KP300",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-10",
+     "summary_zh": "记者走访北京多家医疗机构：海淀医院把运动康复搬进门诊，心梗患者每周两次踏功率车并监测心率；朝阳东风社区卫生中心为减重者做体能检测、开具运动报告；有三级医院定下「全院减重 2000 公斤」目标，国家心血管病中心则整栋楼开展生活方式干预。",
+     "summary_en": "A Beijing round-up shows lifestyle becoming clinical service: Haidian Hospital runs exercise rehabilitation inside its outpatient building, with heart-attack patients cycling twice weekly under heart-rate monitoring; a Chaoyang community centre tests fitness and issues exercise prescriptions for weight loss; one tertiary hospital targets 2,000 kg of institutional weight loss, and the national cardiovascular centre devotes a whole building to lifestyle intervention."
+    },
+    {
+     "title_zh": "青海解读「疫苗处方」：把预防接种建议嵌进日常诊疗",
+     "title_en": "Qinghai Explains the 'Vaccine Prescription': Embedding Immunization Advice in Routine Care",
+     "url": "https://www.qhcdc.org.cn/jkjy/rdzt/myghkpzt/content_4006",
+     "source_zh": "青海省疾病预防控制中心",
+     "source_en": "Qinghai CDC",
+     "date": "2026-12-10",
+     "summary_zh": "青海省疾控中心解读疫苗处方：医生在诊疗、住院、慢病随访、家医签约或体检时，结合年龄、基础病与接种史开具建议单，流程为诊疗—评估—处方—宣教—接种。依据国疾控卫免发〔2026〕27 号文，「十五五」期间将逐步覆盖二级以上医院与基层机构。",
+     "summary_en": "Qinghai CDC explains the vaccine prescription: during visits, admissions, chronic-disease follow-up, family-doctor sign-ups or checkups, clinicians issue a formal recommendation listing vaccines, doses and validity based on age, comorbidities and history, following a diagnosis-assessment-prescription-education-vaccination flow. Under document 2026 No. 27, coverage should reach all secondary hospitals and primary care during the 15th Five-Year Plan."
+    },
+    {
+     "title_zh": "江苏把科学运动做成老年衰弱干预流程，社区开抗衰弱体训班",
+     "title_en": "Jiangsu Turns Exercise into a Frailty Care Pathway, with Community Anti-Frailty Training Classes",
+     "url": "https://www.jkb.com.cn/technology/2026/1209/516108.html",
+     "source_zh": "健康报",
+     "source_en": "Health News (Jiankang Bao)",
+     "date": "2026-12-09",
+     "summary_zh": "健康报报道江苏依托省级老年衰弱干预平台，把科学运动作为非药物核心抓手：先做老年综合评估与风险分层、排查运动禁忌，再定个体化方案并配营养与用药优化。团队在南京多个社区卫生中心设分中心、开抗衰弱体训班，78 岁学员训练 3 个月后下肢力量与步速明显改善。",
+     "summary_en": "Health News reports that Jiangsu's provincial frailty platform makes supervised exercise the core non-drug intervention: comprehensive geriatric assessment and risk stratification screen out exercise contraindications before individualized programmes paired with nutrition and medication optimization. Sub-centres and anti-frailty classes run in several Nanjing community health centres; a 78-year-old participant gained lower-limb strength and gait speed after three months."
+    }
+   ]
+  }
+ ]
+}
