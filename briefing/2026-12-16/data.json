@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-16",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月10日 — 12月16日（最近 7 天）",
+ "range_en": "Dec 10 – Dec 16, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "缺氧把肠道菌变成「酿酒师」：咪唑丙酸经 I1R–PLA2G10 引发海马神经元铁死亡",
+     "title_en": "Hypoxia turns gut bacteria into metabolite factories: imidazole propionate drives hippocampal ferroptosis via I1R–PLA2G10",
+     "url": "https://news.qq.com/rain/a/20261215A0E22000",
+     "source_zh": "热心肠日报（Microbiome）",
+     "source_en": "ChinaGut Daily (Microbiome)",
+     "date": "2026-12-15",
+     "summary_zh": "温州医科大学高红昌团队在《Microbiome》报道：小鼠持续 21 天暴露于 8% 氧气后，肠道肠鼠杆状菌经 UrdA 酶大量生成咪唑丙酸（ImP）；ImP 入脑激活神经元 I1R，上调 PLA2G10 重塑磷脂并耗竭谷胱甘肽，引发海马铁死亡与认知障碍。清除肠菌可减轻损伤，Fer-1 能部分挽救，为缺氧脑损伤提供肠—脑轴干预靶点。",
+     "summary_en": "A Wenzhou Medical University team reported in Microbiome that after 21 days at 8% oxygen, gut Muribaculum bacteria produced large amounts of imidazole propionate (ImP) via the UrdA enzyme. ImP entered the brain, activated neuronal I1R, upregulated PLA2G10 to remodel phospholipids and deplete glutathione, triggering hippocampal ferroptosis and cognitive impairment. Depleting gut bacteria eased the damage and Fer-1 partially rescued it, pointing to gut-brain targets for hypoxic brain injury."
+    },
+    {
+     "title_zh": "炎症性肠病里免疫系统「误伤盟友」：系统性 IgG 清除产丁酸共生菌",
+     "title_en": "In IBD the immune system turns on its allies: systemic IgG strips butyrate-producing commensals",
+     "url": "https://www.fmif.com.cn/h-nd-4241.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Conference",
+     "date": "2026-12-16",
+     "summary_zh": "《细胞·宿主与微生物》研究提示，炎症性肠病患者体内相当一部分系统性 IgG 并不针对促炎菌，而是识别能发酵膳食纤维、产生丁酸盐的有益菌；被 IgG 包裹的共生菌经中性粒细胞 Fc 受体被清除，肠内丁酸盐下降、炎症加重。相关抗体在克罗恩病确诊前最长六年即可检出，抗体越高，日后肠狭窄或穿透性并发症风险越高。",
+     "summary_en": "Research in Cell Host & Microbe suggests that in inflammatory bowel disease many systemic IgGs target not pro-inflammatory bacteria but beneficial fibre-fermenting, butyrate-producing commensals. IgG-coated symbionts are cleared by neutrophils via Fc receptors, lowering intestinal butyrate and worsening inflammation. Such antibodies appear up to six years before Crohn's diagnosis, and higher levels track with later stricturing or penetrating complications."
+    },
+    {
+     "title_zh": "肠道嗜铬细胞释放 5-羟色胺，给感觉神经和黏膜免疫「踩刹车」",
+     "title_en": "Enterochromaffin-cell serotonin puts the brakes on sensory nerves and mucosal immunity",
+     "url": "https://www.fmif.com.cn/h-nd-4246.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Conference",
+     "date": "2026-12-16",
+     "summary_zh": "一项发表于《自然》子刊的小鼠研究显示，肠嗜铬细胞合成的 5-羟色胺可持续抑制结肠感觉神经兴奋，进而限制肥大细胞定植与细胞因子分泌，使杯状细胞抗菌肽维持在基线水平。特异性敲除肠嗜铬细胞后，感觉神经信号、抗菌肽与肥大细胞浸润同步上调；雌性小鼠变化远大于雄性，菌群多样性也明显失调，提示上皮—神经—免疫闭环存在性别差异。",
+     "summary_en": "A mouse study in a Nature journal reports that serotonin made by enterochromaffin cells tonically suppresses colonic sensory-nerve activity, limiting mast-cell colonisation and cytokine release and keeping goblet-cell antimicrobial peptides at baseline. Knocking out enterochromaffin serotonin signalling raised sensory-nerve signals, antimicrobial peptides and mast-cell infiltration, with far larger shifts and clear dysbiosis in females than males, revealing sex differences in the epithelium-nerve-immune loop."
+    },
+    {
+     "title_zh": "脓毒症相关脑病里缺了 Akk 菌：一种肠源代谢物被鉴定为抑炎介质",
+     "title_en": "Akkermansia is depleted in sepsis-associated encephalopathy, and a gut metabolite is identified as the anti-inflammatory mediator",
+     "url": "https://www.fmif.com.cn/h-nd-4244.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Conference",
+     "date": "2026-12-16",
+     "summary_zh": "研究对比 18 对脓毒症相关脑病患者与无脑病脓毒症患者的粪便，发现患者肠道嗜黏蛋白阿克曼菌（AKK）丰度明显降低；把患者菌群移植给小鼠会加重神经功能障碍，预先补充活 AKK 则有保护作用。非靶向代谢组学锁定槲皮万寿菊素为关键代谢物，它可结合小胶质细胞转录因子 EGR，抑制下游炎症信号，减轻神经炎症与突触损伤。",
+     "summary_en": "Comparing stool from 18 matched pairs of patients with and without sepsis-associated encephalopathy, researchers found markedly lower Akkermansia muciniphila abundance in patients. Transplanting patient microbiota worsened neurological dysfunction in mice, while pre-supplementing live A. muciniphila protected them. Untargeted metabolomics identified quercetagetin as a key mediator that binds the microglial transcription factor EGR to dampen inflammatory signalling and synaptic injury."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "给细胞测龄换把新尺子：转录组时钟筛出 SRSF1，老年小鼠寿命延长约 14%",
+     "title_en": "A new transcriptomic ageing clock flags SRSF1, extending lifespan in aged mice by about 14%",
+     "url": "https://www.fmif.com.cn/h-nd-4237.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Conference",
+     "date": "2026-12-16",
+     "summary_zh": "哈佛大学怀斯研究所等团队在《自然·衰老》报道，用 464 份不同年龄人成纤维细胞的转录组数据训练出新型衰老评分，并在山中因子重编程前后的细胞中验证。筛选出的 RNA 加工因子 SRSF1 若在老年小鼠肝脏表达，可改善细胞衰老、蛋白质稳态失衡与慢性炎症，并使寿命延长约 14%。研究仍处细胞与动物阶段，向人体转化还需解决递送与安全。",
+     "summary_en": "Harvard's Wyss Institute and partners reported in Nature Aging a new transcriptomic ageing score trained on 464 human fibroblast samples across ages and validated in cells before and after Yamanaka-factor reprogramming. Expressing the top candidate, the RNA-processing factor SRSF1, in the liver of aged mice improved cellular senescence, proteostasis and chronic inflammation and extended lifespan by about 14%. The work remains at cell and animal stage, with delivery and safety still to be solved."
+    },
+    {
+     "title_zh": "免疫衰老也有时钟：30 岁末期是重塑窗口，肥胖与不良生活方式加速衰老",
+     "title_en": "Immune ageing has its own clock: the late 30s are a remodelling window, and obesity plus poor lifestyle speed it up",
+     "url": "https://www.fmif.com.cn/h-nd-4249.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Conference",
+     "date": "2026-12-16",
+     "summary_zh": "复旦大学郑琰、钱峰团队基于国际人类表型计划队列，对全生命周期人群的免疫细胞做深度表型分析，构建可量化的免疫年龄时钟与「免疫年龄加速指数」。免疫细胞随年龄呈线性与非线性双相变化，30 岁末期出现显著重塑窗口；肥胖、代谢失调与不良生活方式与加速相关且有叠加效应，表现为初始与记忆 T 细胞失衡及炎症重塑。",
+     "summary_en": "A Fudan University team led by Zheng Yan and Qian Feng profiled immune cells across the lifespan in the International Human Phenome Project cohort and built a quantifiable immune-age clock plus an immune age acceleration index. Immune cells changed both linearly and non-linearly, with a marked remodelling window in the late 30s. Obesity, metabolic dysregulation and unhealthy lifestyle were linked to faster immune ageing with additive effects, seen as naive/memory T-cell imbalance and inflammatory remodelling."
+    },
+    {
+     "title_zh": "血浆亚精胺偏低与心衰风险升高 2–3 倍相关，最高四分位并不更优",
+     "title_en": "Low plasma spermidine linked to 2–3 times higher heart-failure risk, while the top quartile offers no extra benefit",
+     "url": "https://biocracked.com/zh/article/xin-zang-ya-jing-an-sui-nian-ling-xia-jiang-di-shui-ping-yu-xin-shai-feng-xian-ti-sheng-2-3-bei",
+     "source_zh": "Biocracked",
+     "source_en": "Biocracked",
+     "date": "2026-12-14",
+     "summary_zh": "《Cardiovascular Research》研究信显示，63 份人心脏组织中的亚精胺含量每十年下降约 0.32 个标准差；瑞典马尔默队列纳入 182 例新发心衰与 582 名对照、平均随访 14.6 年，血浆亚精胺最低者心衰风险约为中等水平者的 2–3 倍，曲线呈 U 形，最高四分位并未更优。该研究为观察性分析，尚无补充剂试验，作者亦持有相关专利。",
+     "summary_en": "A Cardiovascular Research research letter reported that spermidine in 63 human heart samples fell by about 0.32 SD per decade. In the Swedish Malmo cohort, 182 incident heart-failure cases and 582 controls followed for a mean 14.6 years showed that people with the lowest plasma spermidine had 2–3 times the heart-failure risk of those at mid levels; the association was U-shaped, with no extra benefit in the top quartile. This is observational, with no supplementation trial, and authors hold a related patent."
+    },
+    {
+     "title_zh": "5 项 RCT 汇总 2294 名中老年人：口服 mTOR 抑制剂未增副作用，疫苗应答反而更好",
+     "title_en": "Five RCTs in 2,294 older adults: oral mTOR inhibitors did not raise adverse events and improved vaccine responses",
+     "url": "https://biocracked.com/zh/article/rapamycin-zai-renlei-ganran-geng-shao-wu-ewai-fuzuo",
+     "source_zh": "Biocracked",
+     "source_en": "Biocracked",
+     "date": "2026-12-14",
+     "summary_zh": "《Journal of Drugs in Dermatology》系统综述与荟萃分析纳入 5 项随机对照试验、2294 名 40 岁以上成人，评估雷帕霉素、依维莫司等口服 mTOR 抑制剂。结果显示疫苗应答更佳（P=0.001）、呼吸道感染更少（P=0.008）、干扰素刺激基因上调，总体不良事件 RR 为 0.99。但试验数量少、周期短，主要测量免疫与分子终点，不能证明延长寿命，且属处方药不可自行使用。",
+     "summary_en": "A systematic review and meta-analysis in the Journal of Drugs in Dermatology pooled five randomized trials in 2,294 adults aged 40 and over to assess oral mTOR inhibitors such as rapamycin and everolimus. Vaccine responses were better (P=0.001), respiratory infections fewer (P=0.008) and interferon-stimulated genes upregulated, with an overall adverse-event RR of 0.99. But trials were few and short and measured immune and molecular endpoints, not lifespan; these are prescription drugs."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "《自然·代谢》：2.1 万人的饮食代谢组特征，比膳食问卷更准地区分糖尿病风险",
+     "title_en": "Nature Metabolism: diet metabolomic signatures in 21,474 people stratify diabetes risk better than dietary questionnaires",
+     "url": "https://www.nature.com/articles/s42255-026-01671-0",
+     "source_zh": "自然·代谢",
+     "source_en": "Nature Metabolism",
+     "date": "2026-12-10",
+     "summary_zh": "哈佛大学 Jun Li 团队整合 5 个美国前瞻队列 21,474 人的代谢组、基因组、宏基因组与膳食数据，用弹性网络模型为 8 种膳食模式构建血液代谢组特征。健康饮食特征最高与最低四分位相比，2 型糖尿病风险降低 41%–47%，不健康特征升高 47%–112%，风险梯度陡于自报膳食评分；3-吲哚丙酸介导了部分关联，并识别出 20 个遗传位点与 26 个菌种。",
+     "summary_en": "A Harvard team led by Jun Li integrated metabolomic, genomic, metagenomic and dietary data from 21,474 participants in five US prospective cohorts and used elastic-net models to derive blood metabolomic signatures for eight dietary patterns. Comparing top with bottom quartiles, healthy-diet signatures were linked to 41–47% lower type 2 diabetes risk and unhealthy ones to 47–112% higher risk, with steeper gradients than self-reported diet scores. 3-Indolepropionic acid mediated part of the association, and 20 genetic loci and 26 microbial species were identified."
+    },
+    {
+     "title_zh": "斯坦福专家拆解蛋白质五个误区：多数美国人已吃够，抗阻训练比多加蛋白更重要",
+     "title_en": "Stanford experts debunk five protein myths: most Americans already get enough, and strength training matters more",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
+     "source_zh": "ScienceDaily（斯坦福医学院）",
+     "source_en": "ScienceDaily (Stanford Medicine)",
+     "date": "2026-12-14",
+     "summary_zh": "斯坦福医学院专家指出，新版美国膳食指南把蛋白推荐提高到每公斤体重 1.2–1.6 克，但并无新的科学证据支撑这一跃升；成年男性日常已摄入 90–100 克、女性 65–75 克。40 岁以上及使用减重药物者适当加量有助减少肌肉流失，但抗阻训练才是关键。专家还提醒，只有 5% 的美国人达到膳食纤维推荐量，植物蛋白「不完全」的说法亦被夸大。",
+     "summary_en": "Stanford Medicine experts note that revised US dietary guidelines raised protein recommendations to 1.2–1.6 g/kg, yet no major new evidence justifies the jump; adult men already eat 90–100 g daily and women 65–75 g. Higher intake may help people over 40 and weight-loss-drug users limit muscle loss, but resistance training matters more. Only 5% of Americans meet fibre recommendations, and the idea that plant proteins are incomplete is overstated."
+    },
+    {
+     "title_zh": "尿石素 A 的人体证据被重新盘点：预设主要终点未改善，增效作用仍未确立",
+     "title_en": "Urolithin A human evidence re-examined: prespecified primary endpoints were not improved and ergogenic effects remain unproven",
+     "url": "https://www.mdpi.com/2072-6643/18/24/4178",
+     "source_zh": "Nutrients（MDPI）",
+     "source_en": "Nutrients (MDPI)",
+     "date": "2026-12-11",
+     "summary_zh": "《Nutrients》一篇叙述性综述系统评估尿石素 A 作为线粒体靶向营养素的证据：临床前可诱导线粒体自噬、改善肌肉功能；人体每日口服 500–1000 毫克耐受良好，但步行距离、肌肉 ATP 生成、峰值功率、3000 米计时与血流介导舒张等预设主要终点均未改善。组间获益多来自单项试验，血浆酰基肉碱、神经酰胺与 CRP 变化多为组内且多由企业资助，运动增效作用尚不成立。",
+     "summary_en": "A narrative review in Nutrients appraised urolithin A as a mitochondria-targeted nutrient. Preclinically it induces mitophagy and improves muscle function; in humans, 500–1000 mg daily was well tolerated for up to four months, yet prespecified primary endpoints — walking distance, muscle ATP production, peak power, 3000-m time-trial and flow-mediated dilation — were not improved. Between-group benefits came from single trials, and plasma acylcarnitine, ceramide and CRP changes were mostly within-group and largely sponsor-linked; ergogenic efficacy remains unestablished."
+    },
+    {
+     "title_zh": "维生素 D 能帮着减脂吗：100 人双盲试验，8 周体脂率多降 0.86 个百分点",
+     "title_en": "Can vitamin D aid fat loss? A 100-person double-blind trial found 0.86 percentage points more body-fat reduction at 8 weeks",
+     "url": "https://www.fmif.com.cn/h-nd-4239.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Conference",
+     "date": "2026-12-16",
+     "summary_zh": "上海六院团队在《Diabetes, Obesity and Metabolism》发表 OPVD 随机双盲安慰剂对照试验：100 名维生素 D 不足（≤30 ng/mL）、BMI≥24 的成人，在每日减少 300–500 千卡并配合有氧运动的共同基础上，加用维生素 D（首剂 5000 IU 后每日 1200 IU，共 8 周）。8 周后体脂率多降约 0.86 个百分点，女性亚组信号更强但样本小；属纠正缺乏的附加获益，不能替代饮食与运动。",
+     "summary_en": "A Shanghai Sixth People's Hospital team published the OPVD randomized double-blind placebo-controlled trial in Diabetes, Obesity and Metabolism. One hundred vitamin D-insufficient adults (at most 30 ng/mL) with BMI at least 24 all followed a 300–500 kcal/day deficit plus aerobic exercise and additionally received vitamin D (5000 IU loading then 1200 IU daily for 8 weeks) or placebo. Body-fat percentage fell about 0.86 percentage points more with vitamin D; the female subgroup signal was stronger but small. It is an add-on benefit from correcting deficiency, not a replacement for diet and exercise."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "雀巢谈线粒体健康下一站：肌酸证据最强，尿石素 A 看「高需求人群」，NAD+ 要先弄清谁获益",
+     "title_en": "Nestle on the next frontiers of mitochondrial health: strongest evidence for creatine, urolithin A for high-need groups, and NAD+ needs responder selection",
+     "url": "https://www.nutraingredients.com/Article/2026/12/14/nestle-explores-the-next-frontiers-in-mitochondrial-health-and-longevity/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-14",
+     "summary_zh": "在 Nutra Healthspan Summit 上，雀巢科学家 Philipp Gut 梳理线粒体健康这一衰老标志的营养机会：肌酸在运动营养之外正积累老龄化证据，但属细胞能量缓冲而非直接维护线粒体；尿石素 A 通过线粒体自噬起效，证据集中在肌肉衰退等高需求人群；NAD+ 领域正转向识别谁最可能获益。他还强调肠道菌群是代谢枢纽，NAD+ 前体会改变菌群工作方式，可能是个体响应差异的关键。",
+     "summary_en": "At the Nutra Healthspan Summit, Nestle scientist Dr Philipp Gut surveyed nutrition opportunities around mitochondrial health, a hallmark of ageing. Creatine is accumulating ageing evidence beyond sports nutrition, though it buffers cellular energy rather than directly maintaining mitochondria; urolithin A works through mitophagy, with evidence concentrated in high-need states such as muscle decline; and the NAD+ field is shifting to identifying who benefits. He stressed the microbiome as a metabolic hub that NAD+ precursors reshape, possibly explaining variable responses."
+    },
+    {
+     "title_zh": "12 周 64 人研究：中年人不做结构化运动，补肌酸仍增瘦组织与力量",
+     "title_en": "12-week study of 64 adults: creatine still added lean tissue and strength without a structured exercise programme",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+     "source_zh": "ScienceDaily（得州农工大学）",
+     "source_en": "ScienceDaily (Texas A&M University)",
+     "date": "2026-12-13",
+     "summary_zh": "得州农工大学在《Journal of the International Society of Sports Nutrition》发表 12 周研究，64 名 45–65 岁成人自行选择是否参加运动减重项目，并随机接受每日 10 克一水肌酸或安慰剂。未参加运动项目者补肌酸后瘦组织增约 2.4 磅，腿举与卧推力量改善；同时运动减脂者瘦组织增近 3 磅、体脂下降更多。肌酸未提升有氧能力，瘦组织增加可能含肌肉储水。",
+     "summary_en": "Texas A&M University published a 12-week study in the Journal of the International Society of Sports Nutrition. Sixty-four adults aged 45–65 chose whether to join an exercise and weight-loss programme and were randomized to 10 g/day creatine monohydrate or placebo. Non-exercisers on creatine gained about 2.4 lb of lean tissue and improved leg-press and bench-press strength; those also exercising and dieting gained nearly 3 lb lean tissue with greater fat loss. Creatine did not improve aerobic capacity, and lean-tissue gains may include muscle water."
+    },
+    {
+     "title_zh": "GLP-1 用户最怕的不是副作用而是反弹：六成反而增加运动，营养机会转向力量与行动力",
+     "title_en": "GLP-1 users fear weight regain more than side effects: 60% actually exercise more, shifting nutrition opportunities to strength and mobility",
+     "url": "https://www.nutraingredients.com/Article/2026/12/15/beyond-weight-loss-glp-1-boom-shifts-consumer-focus-to-strength-and-mobility/",
+     "source_zh": "NutraIngredients（Lumina Intelligence）",
+     "source_en": "NutraIngredients (Lumina Intelligence)",
+     "date": "2026-12-15",
+     "summary_zh": "Lumina Intelligence 数据（NutraIngredients 白皮书）显示：77.5% 欧洲消费者认为维持健康体重有助延长健康寿命，但仅 40% 视 GLP-1 药物为长期健康助力；34.4% 使用者最大担忧是体重反弹，高于费用（32.1%）与副作用（25.6%）。60.8% 在用者开始用药后运动频率增加，60.2% 停药者用运动防反弹。用户正在用或考虑的营养素以维生素 D（50.9%）、蛋白质（41.5%）、复合维生素（41.2%）、纤维（36.4%）和 Omega-3（33.2%）为主。",
+     "summary_en": "Lumina Intelligence data in a NutraIngredients whitepaper show 77.5% of European consumers see maintaining a healthy weight as important for healthspan, but only 40% view GLP-1 drugs as a long-term health aid. Fear of regaining weight was the top concern (34.4%), ahead of cost (32.1%) and side effects (25.6%). Among current users, 60.8% report exercising more since starting, and 60.2% of lapsed users rely on exercise to prevent regain. Supplements used or considered: vitamin D (50.9%), protein (41.5%), multivitamins (41.2%), fibre (36.4%) and omega-3 (33.2%)."
+    },
+    {
+     "title_zh": "一杯角豆饮：糖尿病前期 37 人完成 90 天试验，糖化血红蛋白降约 0.32 个百分点",
+     "title_en": "A carob drink: 37 adults with prediabetes completed a 90-day trial, lowering HbA1c by about 0.32 percentage points",
+     "url": "https://www.fmif.com.cn/h-nd-4238.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Conference",
+     "date": "2026-12-16",
+     "summary_zh": "一项发表于《Nutrients》的随机双盲安慰剂对照试验纳入 44 名糖尿病前期（HbA1c 5.7%–6.4% 或空腹血糖 100–125 mg/dL）、BMI 25–35 的成人，37 人完成 90 天干预。每日饮用 2 盒角豆浓缩饮料者 HbA1c 由 5.38% 降至 5.06%，空腹血糖由 105.3 降至 91.7 mg/dL，糖耐量曲线下面积与峰值同步改善，体重与体成分无明显变化，提示降糖效果独立于减重。样本小，仍需多中心验证。",
+     "summary_en": "A randomized double-blind placebo-controlled trial in Nutrients enrolled 44 adults with prediabetes (HbA1c 5.7–6.4% or fasting glucose 100–125 mg/dL) and BMI 25–35; 37 completed 90 days. Those drinking two 237 mL servings of concentrated carob beverage daily saw HbA1c fall from 5.38% to 5.06% and fasting glucose from 105.3 to 91.7 mg/dL, with improved OGTT area-under-curve and peak, while weight and body composition were unchanged, suggesting glucose effects independent of weight loss. The sample is small and needs multicentre confirmation."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "中国非公立医疗机构协会成立长寿医学专委会：推动从「治已病」转向「治未病、主动健康」",
+     "title_en": "China's non-public hospital association launches a longevity medicine committee, urging a shift from treating disease to proactive health",
+     "url": "https://www.chinanews.com.cn/jk/2026/12-14/10748228.shtml",
+     "source_zh": "中国新闻网",
+     "source_en": "China News Service",
+     "date": "2026-12-14",
+     "summary_zh": "中国非公立医疗机构协会长寿医学专业委员会成立大会暨首届长寿医学与产业创新大会在北京召开。主任委员、协和医院伍学焱表示，长寿医学强调上游预防，需老年医学、预防医学、内分泌学等多学科协同；中国工程院院士刘德培提出要建立可验证、可复现的证据链。和润诊所王树岩提醒，国内仍处发展初期，NMN 并非人人适合，线粒体功能良好者额外补充可能产生更多自由基。",
+     "summary_en": "The Chinese Non-Governmental Medical Institutions Association held the founding meeting of its longevity medicine committee and the first longevity medicine and industry innovation conference in Beijing. Chair Wu Xueyan of Peking Union Medical College Hospital said longevity medicine stresses upstream prevention and multidisciplinary collaboration. Academician Liu Depei called for verifiable, reproducible evidence chains. Wang Shuyan of Beijing Herun Clinic warned the field is still early-stage: NMN and similar interventions do not suit everyone, and people with good mitochondrial function may generate more free radicals when taking extra precursors."
+    },
+    {
+     "title_zh": "追踪逾 130 万国人：65 岁后体重稳定或略增，死亡风险更低",
+     "title_en": "Tracking over 1.3 million Chinese adults: stable or slightly rising weight after 65 linked to lower mortality",
+     "url": "https://www.fmif.com.cn/h-nd-4252.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Conference",
+     "date": "2026-12-16",
+     "summary_zh": "中国疾控中心团队研究追踪逾 130 万国人的体重变化，发现 65 岁后体重稳定或略微增加与较低死亡风险相关；持续低体重者死亡风险比正常体重者高约 60%，由正常体重转为低体重者高约 45%，肥胖回到正常体重者反而高约 30%。研究提示老年人不宜一味追求「老来瘦」，维持体重稳定与肌肉力量比单纯减重更重要，并需关注握力、小腿围与步速。",
+     "summary_en": "A China CDC team tracking weight trajectories in more than 1.3 million Chinese adults found that stable or slightly increasing weight after age 65 was linked to lower mortality. Persistent low weight carried about 60% higher mortality risk than normal weight, normal-to-low weight about 45% higher, and moving from obesity back to normal weight about 30% higher. Older adults should not chase thinness; weight stability and muscle strength matter more, and grip strength, calf circumference and gait speed deserve attention."
+    },
+    {
+     "title_zh": "3 万人随访 7.4 年：每天追几分钟公交，痴呆风险降约五成",
+     "title_en": "30,000 adults followed 7.4 years: a few minutes of daily brisk hurrying linked to about half the dementia risk",
+     "url": "https://www.fmif.com.cn/h-nd-4248.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Conference",
+     "date": "2026-12-16",
+     "summary_zh": "北京大学与香港城市大学团队在《英国运动医学杂志》发表观察性研究，分析 3 万余名平均 64 岁、无痴呆史且无规律运动习惯的成人，平均随访 7.4 年。日常短暂剧烈间歇运动（追公交、爬楼、快走）每天累计约 2 分钟与痴呆风险降约 28% 相关，约 5 分钟降约 50%；每日约 18 次、单次不足 1 分钟的活动降幅接近一半。5000 余人脑 MRI 显示总脑容量更大、白质损伤更少。属相关性，不能证明因果。",
+     "summary_en": "An observational study by Peking University and City University of Hong Kong in the British Journal of Sports Medicine followed more than 30,000 adults (mean age 64, no dementia, no regular exercise) for a mean 7.4 years. Brief daily vigorous intermittent activity such as hurrying for a bus, stair climbing or brisk walking totalling about 2 minutes/day was linked to 28% lower dementia risk, and about 5 minutes/day to 50% lower risk; about 18 short bouts/day (under 1 minute each) roughly halved risk. Brain MRI in 5,000-plus participants showed larger total brain volume and less white-matter damage. This is correlational."
+    },
+    {
+     "title_zh": "美年健康入选 Global AI Health 100：AI 主检系统累计审核 1600 万份报告",
+     "title_en": "Meinian Onehealth joins the Global AI Health 100: its AI report system has reviewed 16 million reports",
+     "url": "https://www.jjckb.cn/20261215/46743c693082443187c31c06d7d3ea74/c.html",
+     "source_zh": "经济参考报",
+     "source_en": "Economic Information Daily",
+     "date": "2026-12-15",
+     "summary_zh": "动脉网 12 月 14 日发布「2026 全球最具影响力 100 家 AI 医疗医药公司」榜单，美年健康集团入选。其 AI 智能主检系统「健康小美」2025 年 2 月批量上线，至 2026 年 6 月底覆盖 394 家体检中心、累计审核生成报告超 1600 万份，主检报告审核中位时间缩短至 0.7 分钟；AI 辅助诊断覆盖九成以上影像项目，超声 AI 语音智能体覆盖 224 家中心、已服务 102.1 万人次。",
+     "summary_en": "VCBeat released its Global AI Health 100 list on 14 December, and Meinian Onehealth Group was selected. Its AI master-report system Jiankang Xiaomei went live at scale in February 2025 and by end-June 2026 covered 394 check-up centres, reviewing over 16 million reports with median report-review time cut to 0.7 minutes. AI-assisted diagnosis covers more than 90% of imaging items, and an ultrasound AI voice agent operates in 224 centres, having served 1.021 million visits."
+    }
+   ]
+  }
+ ]
+}
