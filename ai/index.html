@@ -98,11 +98,16 @@
   <div class="wrap">
     <div class="crumb"><a href="/">首页</a> / <span>AI 日报</span></div>
     <div class="sec-head">
-      <div class="kicker">ARCHIVE · 共 55 期</div>
+      <div class="kicker">ARCHIVE · 共 56 期</div>
       <h1>GitHub AI 日报</h1>
       <p class="sec-sub">每天 10:00 自动生成：AI Coding 与 Agent 基础设施、医学临床研究、健康管理与营养、模型底座四条线，跨期去重并附仓库地址。最新在上。</p>
     </div>
-    <div class="cards"><a class="card" href="/ai/2026-12-16/">
+    <div class="cards"><a class="card" href="/ai/2026-12-17/">
+      <div class="card-date">2026-12-17<span>周四</span></div>
+      <p class="card-sum">「把不可校验的部分从模型手里拿走」这条主线，昨天在医学线，今天扩散到了全领域。 昨天是 paracelsus-harness 用锚点 + fail-closed 抽临床参数；今天 asclepius 用 U- 前缀 + 精确项目名 + 点位…</p>
+      <ul class="card-picks"><li>Sakana AI 把编码智能体开源了：Rust 内核 + 插件 SDK，还顺手立了一条「工具调用被阻断就要报成失败」的家规</li><li>29 次提交里最值钱的两个 fix：把 U- 前缀当尿液样本、把血糖曲线点绑回同一次化验——asclepius 直接命中我的「化验报告 OCR → AI → App 导入」这条待办</li><li>11 次同名提交挤在 20 秒内：一次规则库的重建——nutrition-expert 用 MYCIN 式置信度，把营养诊断做成可核验的规则集</li></ul>
+      <span class="card-more">阅读全文 →</span>
+    </a><a class="card" href="/ai/2026-12-16/">
       <div class="card-date">2026-12-16<span>周三</span></div>
       <p class="card-sum">今天垂直专业方向的项目，共同点是把「不可校验的部分」从模型手里拿走。 paracelsus-harness 用确定性锚点 + fail-closed + ABSTAIN 抽临床参数；tadose 用已发表的药代模型而不是自造系数；auto-…</p>
       <ul class="card-picks"><li>五小时连发六版，把「从病历里抽临床参数」从大模型的活改回确定性代码的活——paracelsus-harness 一天把 FENa 血液尿液搞混这个坑写成了声明式门禁</li><li>一个版本打包 57 个 PR：补剂分时段、跨餐重复拦截、体重可改可删、写入幂等——auto-nutrition 几乎就是我营养伴侣补剂模块的需求清单</li><li>把咖啡因药代模型做成一张会告诉你「睡前还剩多少」的曲线——tadose 用最小产品面演示了正确的功能医学方法学</li></ul>
