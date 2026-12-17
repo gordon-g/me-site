@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-17",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月11日 — 12月17日（最近 7 天）",
+ "range_en": "Dec 11 – Dec 17, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "斯坦福：两种随衰老升高的肠菌代谢物可快速改写大脑基因调控",
+     "title_en": "Stanford: two age-related gut microbial metabolites rapidly reprogram gene regulation in the brain",
+     "url": "https://news.qq.com/rain/a/20261216A0EGT600",
+     "source_zh": "热心肠日报（Nature Microbiology）",
+     "source_en": "ChinaGut Daily (Nature Microbiology)",
+     "date": "2026-12-16",
+     "summary_zh": "斯坦福 Ami Bhatt 团队在《Nature Microbiology》报道，从人群代谢组筛选 30 种随龄变化的菌群相关血代谢物，再经人脑内皮细胞复筛锁定 TMAO 与甘氨脱氧胆酸（GDCA）。小鼠静脉注射 2 小时内，TMAO 改变 RNA 剪接并影响糖酵解基因，GDCA 降低 203 个染色质区域可及性，还以雄性特异方式减少活动量；是否驱动长期脑衰老仍待验证。",
+     "summary_en": "Stanford's Ami Bhatt team reported in Nature Microbiology that they screened 30 age-related, microbiome-associated blood metabolites from human cohort data and narrowed them to TMAO and glycodeoxycholate (GDCA) using human brain endothelial cells. Within two hours of injection in mice, TMAO altered RNA splicing and glycolysis genes, while GDCA reduced chromatin accessibility at 203 regions and lowered locomotion in a male-specific way; whether these changes drive long-term brain aging remains unproven."
+    },
+    {
+     "title_zh": "复旦团队揭示运动护肠机制：乳酸经 PRDX1 乳酸化扩增肠道 IgA 浆细胞",
+     "title_en": "Fudan team reveals how exercise protects the gut: lactate drives PRDX1 lactylation to expand intestinal IgA plasma cells",
+     "url": "http://news.bioon.com/article/91e69695e1f2.html",
+     "source_zh": "生物谷（Cellular & Molecular Immunology）",
+     "source_en": "Bioon (Cellular & Molecular Immunology)",
+     "date": "2026-12-16",
+     "summary_zh": "复旦大学刘荣花、储以微团队在《Cellular & Molecular Immunology》发表研究，发现运动可诱导一类高表达内质网相关 FSP 基因的肠道 IgA 浆细胞亚群，增强内质网功能储备与 IgA 分泌，从而调控菌群、缓解炎症性肠病。机制上，运动产生的乳酸使 PRDX1 乳酸化，结合 XBP1 并促其入核；IBD 患者中该乳酸化水平与临床缓解相关。",
+     "summary_en": "Fudan University researchers Liu Ronghua and Chu Yiwei reported in Cellular & Molecular Immunology that exercise induces a subset of intestinal IgA plasma cells high in ER-related FSP genes (FSPhigh IgA PCs), boosting ER capacity and IgA secretion to shape gut microbiota and ease inflammatory bowel disease. Mechanistically, exercise-derived lactate lactylates PRDX1, which binds XBP1 and promotes its nuclear translocation; in IBD patients this lactylation correlated with clinical remission."
+    },
+    {
+     "title_zh": "天津医科大学团队工程化益生菌在肠道原位生成 PD-L1 囊泡缓解结肠炎",
+     "title_en": "Tianjin Medical University team engineers probiotics to produce PD-L1 vesicles in the gut and ease colitis",
+     "url": "http://news.bioon.com/article/83e596988816.html",
+     "source_zh": "生物谷（Cell Reports）",
+     "source_en": "Bioon (Cell Reports)",
+     "date": "2026-12-17",
+     "summary_zh": "天津医科大学李文与南开大学齐迹团队在《Cell Reports》报道，将大肠杆菌 Nissle 1917 改造成高分泌外膜囊泡并展示 PD-L1 的工程菌，外包果胶-甘草酸微凝胶以抵御胃酸并靶向结肠。口服后在结肠炎小鼠中抑制过度活化的 T 细胞、阻断 HMGB1 炎症信号、修复肠屏障并重塑菌群，显著改善症状，为肠道免疫微生态干预提供新平台。",
+     "summary_en": "Researchers led by Li Wen of Tianjin Medical University and Qi Ji of Nankai University reported in Cell Reports an engineered E. coli Nissle 1917 that hypersecretes outer-membrane vesicles displaying PD-L1, coated in a pectin-glycyrrhizin microgel to survive gastric acid and target the colon. Given orally to colitis mice, it curbed overactive T cells, blocked HMGB1 inflammatory signaling, repaired the gut barrier and rebalanced microbiota, markedly easing symptoms."
+    },
+    {
+     "title_zh": "综述：慢性压力经神经激素信号重塑肠嗜铬细胞，间接改变肠道菌群",
+     "title_en": "Review: chronic stress reshapes enterochromaffin cells via neural and hormonal signals, indirectly altering gut microbiota",
+     "url": "https://baijiahao.baidu.com/s?id=1884519984409351247&wfr=spider&for=pc",
+     "source_zh": "百家号 · 君享未来（Gut Microbes 综述）",
+     "source_en": "Baijiahao · Junxiang Future (Gut Microbes review)",
+     "date": "2026-12-14",
+     "summary_zh": "一篇发表于《Gut Microbes》的综述提出「自上而下」框架：大脑压力信号经自主神经、HPA 轴与肠胶质细胞通路到达肠壁，改变肠嗜铬细胞的血清素合成、释放与分布，进而影响黏液层、紧密连接、黏膜免疫与蠕动，重塑细菌的「居住环境」；短链脂肪酸、次级胆汁酸等菌群代谢物又反向调节肠嗜铬细胞，形成双向反馈环。文章强调这是框架而非因果定论。",
+     "summary_en": "A review in Gut Microbes proposes a top-down framework: stress signals from the brain reach the gut wall via autonomic nerves, the HPA axis and enteric glial pathways, altering serotonin synthesis, release and distribution in enterochromaffin cells. This reshapes mucus, tight junctions, mucosal immunity and motility, changing the bacterial habitat, while microbial metabolites such as short-chain fatty acids and secondary bile acids feed back on these cells. The authors stress this is a framework, not proof of causality."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "英国东英吉利大学：实验性抗癌药 CADD522 在绝经模型小鼠中增骨减脂",
+     "title_en": "UEA: experimental cancer drug CADD522 strengthens bone and cuts fat in menopause-model mice",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261211205658.htm",
+     "source_zh": "ScienceDaily（npj Drug Discovery）",
+     "source_en": "ScienceDaily (npj Drug Discovery)",
+     "date": "2026-12-14",
+     "summary_zh": "英国东英吉利大学团队在《npj Drug Discovery》报告，原本针对 RUNX2 研发的抗癌候选药 CADD522，在模拟绝经后激素变化的雌鼠中治疗 8 周后骨体积改善、骨小梁网络更好保留，且在不减少进食的情况下体重与体脂更低、骨髓脂肪堆积减少，脑内 DHA 等 omega-3 脂肪酸水平也较多保留。小鼠、大鼠和犬的初步毒理显示口服耐受良好，但尚无人体数据。",
+     "summary_en": "University of East Anglia researchers reported in npj Drug Discovery that CADD522, a RUNX2-inhibiting cancer candidate, improved bone volume and preserved trabecular structure in mice mimicking post-menopausal hormone changes after eight weeks, while lowering body weight and fat without reducing food intake and limiting marrow fat; brain omega-3 fatty acids including DHA were largely preserved. Early toxicology in mice, rats and dogs showed oral tolerability, but no human data exist."
+    },
+    {
+     "title_zh": "9 项 RCT 荟萃分析：饮食与运动并未显著减缓表观遗传年龄时钟",
+     "title_en": "Meta-analysis of 9 RCTs: diet and exercise do not significantly slow epigenetic age clocks",
+     "url": "https://biocracked.com/zh/article/ni-de-sheng-wu-nian-ling-ce-shi-ke-neng-bu-hui-yin-wei-yin-shi-he-yun-dong-er-gai-bian",
+     "source_zh": "Biocracked（Archives of Gerontology and Geriatrics）",
+     "source_en": "Biocracked (Archives of Gerontology and Geriatrics)",
+     "date": "2026-12-15",
+     "summary_zh": "《Archives of Gerontology and Geriatrics》一项系统评价与荟萃分析纳入 9 项随机对照试验、1675 名中老年人，评估运动、饮食、热量限制及多维生活方式干预对 DNA 甲基化时钟的影响。实际年龄时钟、表型/死亡时钟与 DunedinPACE 三类指标均未出现统计学显著变化，置信区间均跨越零；两项最大试验几乎为零效应，证据确定性低至极低。作者强调生活方式对硬性健康结局依然重要。",
+     "summary_en": "A systematic review and meta-analysis in Archives of Gerontology and Geriatrics pooled nine RCTs with 1,675 middle-aged and older adults testing exercise, diet, calorie restriction and multi-component lifestyle programs. No statistically significant change appeared on intrinsic-age clocks, phenotype/mortality clocks or DunedinPACE, with all confidence intervals crossing zero; the two largest trials showed near-zero effects and GRADE certainty was low to very low. The authors stress lifestyle still matters for hard outcomes."
+    },
+    {
+     "title_zh": "40 名老年女性横断面研究：血浆牛磺酸偏低与糖尿病和握力减弱相关",
+     "title_en": "Cross-sectional study of 40 older women links lower plasma taurine to diabetes and weaker grip",
+     "url": "https://biocracked.com/zh/article/%E4%BD%8E%E7%89%9B%E7%A3%BA%E9%85%B8-%E6%8F%A1%E5%8A%9B%E5%87%8F%E5%BC%B1-%E7%B3%96%E5%B0%BF%E7%97%85-%E8%80%81%E5%B9%B4%E5%A5%B3%E6%80%A7",
+     "source_zh": "Biocracked（Diabetes, Obesity & Metabolism）",
+     "source_en": "Biocracked (Diabetes, Obesity & Metabolism)",
+     "date": "2026-12-16",
+     "summary_zh": "发表于《Diabetes, Obesity & Metabolism》的横断面研究纳入 40 名 60–75 岁女性（20 名 2 型糖尿病、20 名健康对照），发现糖尿病女性血浆牛磺酸更低，四肢瘦体重与对照相当，但握力和六分钟步行表现更差；牛磺酸水平与 HbA1c 负相关，与握力正相关。研究仅观察关联、样本小且未测试补充剂，作者呼吁开展纵向研究。",
+     "summary_en": "A cross-sectional study in Diabetes, Obesity & Metabolism enrolled 40 women aged 60–75 (20 with type 2 diabetes, 20 healthy controls). Women with diabetes had lower plasma taurine and comparable lean limb mass but weaker grip strength and poorer six-minute walk performance; taurine correlated inversely with HbA1c and positively with grip strength. The study is observational, small and tested no supplements; the authors call for longitudinal work."
+    },
+    {
+     "title_zh": "41 人随机试验：AM3、亚精胺与柚皮苷复方两个月令「免疫时钟」年龄下降约 11 岁",
+     "title_en": "41-person RCT: two months of an AM3, spermidine and hesperidin combo lowered 'immune clock' age by about 11 years",
+     "url": "https://biocracked.com/zh/article/spermidine-zuhe-jian-11-sui-shengwu-nianling",
+     "source_zh": "Biocracked（Antioxidants）",
+     "source_en": "Biocracked (Antioxidants)",
+     "date": "2026-12-16",
+     "summary_zh": "一项发表于《Antioxidants》的随机安慰剂对照试验纳入 41 名 30–63 岁健康成人，每日服用含 AM3 150 mg、亚精胺 0.6 mg、柚皮苷 50 mg 的复方胶囊两个月，免疫细胞功能指标改善，按「免疫时钟」模型计算的生物年龄下降约 11 岁，氧化-炎症水平下降。作者与解读均提醒样本小、周期短、亚精胺剂量极低，不等于寿命或疾病风险改变。",
+     "summary_en": "An Antioxidants randomized placebo-controlled trial gave 41 healthy adults aged 30–63 a daily combo of AM3 150 mg, spermidine 0.6 mg and hesperidin 50 mg for two months. Immune-cell function improved, an 'immune clock' model estimated biological age about 11 years lower, and oxidative-inflammatory markers fell. Commentators caution the sample is small, follow-up short and the spermidine dose very low; the figure is a surrogate-model result, not proof of longer life or lower disease risk."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "6470 人研究：八种健康饮食模式吻合度越高，生物衰老越慢",
+     "title_en": "Study of 6,470: closer adherence to any of eight healthy diets linked to slower biological aging",
+     "url": "https://www.fmif.com.cn/h-nd-4251.html",
+     "source_zh": "功能医学创新大会官网（Nature Communications）",
+     "source_en": "FMIF (Nature Communications)",
+     "date": "2026-12-16",
+     "summary_zh": "《Nature Communications》一项纳入 6470 人的观察性研究，评估日常饮食与地中海、北欧、DASH、MIND、替代健康膳食、植物性、健康植物性与星球健康等八种模式吻合度，并结合血液标志物计算生物年龄。结果显示与任一模式越吻合，生物衰老越慢。文章另引哈佛《Nature Medicine》研究称长期健康饮食者健康老龄化几率高四至八成，并提醒观察性设计不能证明因果。",
+     "summary_en": "An observational study of 6,470 people in Nature Communications scored adherence to eight diets—Mediterranean, Nordic, DASH, MIND, alternative healthy eating, plant-based, healthy plant-based and planetary health—and combined dietary scores with blood markers of biological age. Closer adherence to any pattern was linked to slower aging. The article also cites Harvard Nature Medicine work showing 40–80% higher odds of healthy aging, while noting the design cannot prove cause."
+    },
+    {
+     "title_zh": "BMJ 子刊小样本研究：部分 GLP-1 使用者热量极低且多种微量营养素不足",
+     "title_en": "BMJ journal small study: some GLP-1 users eat very little and fall short on several micronutrients",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
+     "source_zh": "ScienceDaily（BMJ Nutrition Prevention & Health）",
+     "source_en": "ScienceDaily (BMJ Nutrition Prevention & Health)",
+     "date": "2026-12-13",
+     "summary_zh": "《BMJ Nutrition Prevention & Health》一项探索性研究调查英格兰一家全科诊所 14 名服用食欲抑制类减重药的患者，平均每日仅摄入 1231 千卡，约为估算需求的 58.5%；3 人低于 800 千卡，10 人至少一种营养素低于推荐值的 2/3。纤维与维 D 不足最普遍，铁不足占一半，蛋白平均达推荐量 153%；无人蔬果达标。部分患者直至记完膳食日记才意识到吃得极少。",
+     "summary_en": "An exploratory study in BMJ Nutrition Prevention & Health assessed 14 patients at one English general practice taking appetite-suppressing weight-loss drugs. Mean intake was 1,231 kcal/day, 58.5% of estimated needs; three ate under 800 kcal and 10 had average intakes below two-thirds of recommendations for at least one nutrient. Fiber and vitamin D shortfalls were most common, iron was low in half, protein averaged 153% of recommendation, and none met fruit-and-vegetable targets. Some only realized how little they ate after keeping a diary."
+    },
+    {
+     "title_zh": "体重正常也可能肌肉不足：肌少型肥胖的识别与干预要点",
+     "title_en": "Normal weight can still mean too little muscle: recognizing and tackling sarcopenic obesity",
+     "url": "https://www.fmif.com.cn/h-nd-4256.html",
+     "source_zh": "功能医学创新大会官网",
+     "source_en": "FMIF",
+     "date": "2026-12-16",
+     "summary_zh": "文章指出肌少型肥胖是肌肉不足与脂肪过多并存的状态，体重正常者也可能中招，单纯节食会加速肌肉流失、降低基础代谢并导致反弹。建议将减脂与抗阻运动同步，优质蛋白分散到三餐，保证睡眠并管理压力；判断风险应关注腰围、小腿围、握力、起身能力与步速，而不仅看体重。老年人蛋白需求随年龄上升，男性腰围宜≤85 厘米、女性≤80 厘米。",
+     "summary_en": "The article describes sarcopenic obesity as too little muscle alongside excess fat, which can occur even at normal body weight. Pure calorie cutting accelerates muscle loss, lowers resting metabolism and invites rebound. It recommends pairing fat loss with resistance training, spreading quality protein across meals, ensuring sleep and managing stress; risk should be judged by waist and calf circumference, grip strength, ability to rise and gait speed, not weight alone. Older adults need more protein, with waist targets of 85 cm or less for men and 80 cm or less for women."
+    },
+    {
+     "title_zh": "被忽略的辅酶：维生素 B6 的同型半胱氨酸、神经递质与炎症调控作用再受关注",
+     "title_en": "The overlooked coenzyme: vitamin B6 regains attention for homocysteine, neurotransmitter and inflammation roles",
+     "url": "https://www.fmif.com.cn/h-nd-4254.html",
+     "source_zh": "功能医学创新大会官网",
+     "source_en": "FMIF",
+     "date": "2026-12-16",
+     "summary_zh": "文章梳理维生素 B6 的活性形式磷酸吡哆醛（PLP）作为上百种酶的辅因子，参与氨基酸代谢、神经递质合成与血红素合成。心血管方面帮助降低同型半胱氨酸、修复血管内皮；神经方面与帕金森病和情绪相关；免疫方面可能抑制部分炎症小体。文章强调应分层评估摄入、体内水平与通路功能，并与叶酸、B12、镁整体考量；老年人、慢病患者和素食者更需关注。",
+     "summary_en": "The article reviews vitamin B6's active form, pyridoxal 5'-phosphate, a cofactor for more than a hundred enzymes involved in amino-acid metabolism, neurotransmitter synthesis and heme production. It helps lower homocysteine and support vascular endothelium, participates in dopamine-related neurotransmission linked to Parkinson's disease and mood, and may dampen some inflammasome activation. Assessment should be tiered—intake, body status and pathway function—and considered alongside folate, B12 and magnesium; older adults, chronic patients and vegetarians merit attention."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "近畿大学：口服精氨酸在两种阿尔茨海默病动物模型中减少淀粉样蛋白沉积",
+     "title_en": "Kindai University: oral arginine reduces amyloid buildup in two Alzheimer's animal models",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+     "source_zh": "ScienceDaily（Neurochemistry International）",
+     "source_en": "ScienceDaily (Neurochemistry International)",
+     "date": "2026-12-15",
+     "summary_zh": "日本近畿大学团队在《Neurochemistry International》报告，精氨酸作为「化学伴侣」可抑制 Aβ42 聚集；在果蝇模型和小鼠 AppNL-G-F 敲入模型中，口服精氨酸显著减少淀粉样蛋白沉积与不溶性 Aβ42、降低炎症细胞因子基因活性并改善行为表现。精氨酸在食物中广泛存在、在日本已用于临床，安全性较好，但动物实验剂量与市售补充剂不同，能否用于人体仍需临床试验。",
+     "summary_en": "Researchers at Kindai University in Japan reported in Neurochemistry International that arginine, acting as a chemical chaperone, inhibited Aβ42 aggregation. In a Drosophila model and AppNL-G-F knock-in mice, oral arginine significantly reduced amyloid deposits and insoluble Aβ42, lowered cytokine gene activity and improved behavioral scores. Arginine is abundant in food and already used clinically in Japan with a favourable safety profile, but doses in these animal studies do not match commercial supplements; human trials are needed."
+    },
+    {
+     "title_zh": "综述提出 AI+高通量筛选框架，拟把长寿成分发现周期从数年压缩到数月",
+     "title_en": "Review proposes AI plus high-throughput screening framework to cut longevity ingredient discovery from years to months",
+     "url": "https://www.nutraingredients.com/Article/2026/12/16/can-ai-close-the-evidence-gap-in-the-booming-longevity-market/",
+     "source_zh": "NutraIngredients（Ageing Research Reviews）",
+     "source_en": "NutraIngredients (Ageing Research Reviews)",
+     "date": "2026-12-16",
+     "summary_zh": "《Ageing Research Reviews》一篇综述由德国马克斯·普朗克进化生物学研究所、莱布尼茨衰老研究所与中国 Sirio 衰老研究所等团队撰写，提出用线虫、果蝇与非洲绿松石鳉等短寿命模型，结合自动化高通量筛选与 AI 候选预测，先筛出更少但更有希望的成分再进入哺乳动物和人体试验。作者称可同时评估运动、睡眠、肠道完整性与线粒体等指标并测试复配，但强调结果仍须验证、标准化与可重复。",
+     "summary_en": "A review in Ageing Research Reviews from researchers including Germany's Max Planck Institute for Evolutionary Biology, Leibniz Institute on Aging and China's Sirio Institute on Ageing proposes tiered screening in nematodes, fruit flies and African turquoise killifish, combined with automated high-throughput assays and AI candidate prediction, so fewer, better-validated compounds reach rodent and human trials. Short-lived models can score movement, sleep, gut integrity and mitochondria and test blends. The authors stress AI output still needs validation, standardization and replication."
+    },
+    {
+     "title_zh": "新西兰天然健康产品出口 2026 转向：法规改革拟打开 5 亿纽币年出口空间",
+     "title_en": "New Zealand's natural health exports pivot in 2026: regulatory reform eyes a NZ$500 million annual opportunity",
+     "url": "https://www.nutraingredients.com/Article/2026/12/16/from-compliance-hurdle-to-export-engine-new-zealands-2026-natural-health-turning-point/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-16",
+     "summary_zh": "NutraIngredients 刊文指出，新西兰 2026 年通过现代化出口立法与监管路径改革，为高价值初级产业和天然健康产品打开每年约 5 亿纽币的出口机会。作者认为，面对中国跨境电商更严格的溯源与批次质控要求，以及美国拟收紧 GRAS 规则，出口商需以可核验的原产地、全链可追溯和科学化的功效依据取胜；关税减免之外，还需把科研转化为可商业化的产品与品牌。",
+     "summary_en": "NutraIngredients reported that New Zealand's 2026 modernization of export legislation and regulatory pathways opens an annual export opportunity of about NZ$500 million for its high-value primary industries and natural health sector. With China's cross-border e-commerce demanding verified origin, end-to-end traceability and batch-level quality control, and proposed US GRAS changes moving toward mandatory FDA notification, exporters must compete on credible provenance and substantiated claims. Tariff cuts alone are not enough; science must be commercialized into products and brands."
+    },
+    {
+     "title_zh": "麦角硫因获批新食品原料引热议：专家称有研究前景但远非「抗衰神药」",
+     "title_en": "Ergothioneine's approval as a novel food ingredient sparks debate: promising science, but far from an anti-aging panacea",
+     "url": "https://epaper.yzwb.net/pc/con/202612/13/content_1614236.html",
+     "source_zh": "扬子晚报",
+     "source_en": "Yangtse Evening Post",
+     "date": "2026-12-13",
+     "summary_zh": "扬子晚报报道，国家卫健委 2026 年第 7 号公告将 L-麦角硫因列为新食品原料，推荐食用量≤20 毫克/天，纯度≥99.0%，婴幼儿、孕妇及哺乳期妇女不宜食用。南京鼓楼医院蒋亚楠介绍，麦角硫因可经 OCTN1 转运蛋白进入细胞并富集于线粒体，细胞与动物实验显示抗氧化、抗炎、调节自噬，但缺乏高质量人体试验；获批只代表合法与食用安全，不等于抗衰有效，法规禁止宣传抗衰疗效。",
+     "summary_en": "The Yangtse Evening Post reported that China's National Health Commission listing L-ergothioneine as a novel food ingredient in Announcement No. 7 of 2026 allows up to 20 mg/day at 99.0% or higher purity, and says infants, pregnant and breastfeeding women should not consume it. Dr Jiang Yanan of Nanjing Drum Tower Hospital explained that OCTN1 transports ergothioneine into cells, especially mitochondria; cell and animal studies show antioxidant, anti-inflammatory and autophagy effects, but high-quality human trials are lacking. Approval means legality and safety, not proven anti-aging efficacy."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "PESA 研究：5 分钟颈部与腿部血管超声可发现钙化扫描漏掉的早期冠心病",
+     "title_en": "PESA study: five-minute neck and leg ultrasound catches early heart disease missed by calcium scans",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213004656.htm",
+     "source_zh": "ScienceDaily（JACC: Cardiovascular Imaging）",
+     "source_en": "ScienceDaily (JACC: Cardiovascular Imaging)",
+     "date": "2026-12-15",
+     "summary_zh": "西班牙国家心血管研究中心在《JACC: Cardiovascular Imaging》报告 PESA 队列新分析：约 12% 无症状中年人有非钙化冠脉斑块，常规冠脉钙化扫描无法发现，其中逾 90% 已在颈动脉或股动脉检出外周斑块。3D 血管超声数分钟可评估四处外周动脉，AI 可在专家监督下 1 分钟内完成分析。研究提示动脉粥样硬化是全身性疾病，超声可为钙化扫描「零分」者补充信息。",
+     "summary_en": "Spain's CNIC reported in JACC: Cardiovascular Imaging a new PESA analysis: about 12% of asymptomatic middle-aged adults had non-calcified coronary plaque invisible to standard calcium scans, and more than 90% of them already had carotid or femoral plaque. A 3D vascular ultrasound can assess four peripheral arteries in minutes, with AI-assisted analysis in under a minute. The authors say atherosclerosis is a body-wide disease and ultrasound adds information when calcium scores are zero."
+    },
+    {
+     "title_zh": "陕西推进健康体重管理门诊标准化：多学科团队提供个体化减重干预",
+     "title_en": "Shaanxi advances standardized weight-management clinics with multidisciplinary teams",
+     "url": "https://news.qq.com/rain/a/20261216A0C5AA00",
+     "source_zh": "新华社",
+     "source_en": "Xinhua News Agency",
+     "date": "2026-12-16",
+     "summary_zh": "据新华社报道，陕西省有序推进健康体重管理门诊标准化建设，强化慢性病防治关口前移。部分医疗机构开设减重门诊，聚焦成人健康体重管控与青少年肥胖防治，整合内分泌代谢、临床营养、运动康复、中医、心理等多学科团队，为肥胖及代谢疾病患者提供个体化医学干预。12 月 16 日，西安大兴医院体重管理 MDT 门诊为患者提供运动指导、腰围测量与方案制订。",
+     "summary_en": "Xinhua reported that Shaanxi province is advancing standardized weight-management clinics to move chronic-disease prevention upstream. Some hospitals run weight-loss clinics focused on adult weight control and adolescent obesity, bringing together endocrinology, clinical nutrition, exercise rehabilitation, traditional Chinese medicine and psychology in multidisciplinary teams to deliver individualized care. On 16 December, at the weight-management MDT clinic in Xi'an Daxing Hospital, patients received exercise guidance, waist measurements and tailored plans."
+    },
+    {
+     "title_zh": "深圳福田社康特色服务扩容至 100 项，家庭医生个性化服务包覆盖体重管理与康复",
+     "title_en": "Shenzhen Futian expands community clinic specialty services to 100, adding personalized family-doctor packages for weight and rehab",
+     "url": "https://www.sznews.com/news/content/2026-12/16/content_32237045.htm",
+     "source_zh": "深圳新闻网",
+     "source_en": "Shenzhen News",
+     "date": "2026-12-16",
+     "summary_zh": "深圳新闻网报道，福田区自 2025 年启动「一社康一特色一品牌」后，社康特色服务由首批 85 项扩容至 100 项，累计服务约 20 万人次；今年 9 月底推出家庭医生个性化服务包，已备案 17 个，涵盖儿童生长发育、运动康复、体重管理、皮肤健康、口腔健康等。下梅林社康以中医、饮食运动与 AI 结合开展三维减重；福南社康用可穿戴设备开展智慧家庭病床。",
+     "summary_en": "Shenzhen News reported that Futian district's community-clinic specialty program has grown from 85 to 100 services since 2025, serving about 200,000 residents. Since late September it has launched 17 filed personalized family-doctor packages covering child growth, exercise rehabilitation, weight management, skin and oral health. Xianmeilin clinic combines TCM, diet, exercise and AI for weight care, while Funan clinic uses wearables for smart home hospital beds."
+    },
+    {
+     "title_zh": "港大深圳医院接诊 136 个国家和地区患者：跨境医疗靠效率、质量与透明服务",
+     "title_en": "HKU-Shenzhen Hospital has treated patients from 136 countries and regions: cross-border care hinges on efficiency, quality and transparency",
+     "url": "https://www.fmif.com.cn/h-nd-4257.html",
+     "source_zh": "功能医学创新大会官网",
+     "source_en": "FMIF",
+     "date": "2026-12-16",
+     "summary_zh": "文章介绍，截至 2026 年 10 月，香港大学深圳医院已接诊来自 136 个国家和地区的患者，较 2025 年增长 13.5%、较 2024 年增长 22.4%。医院将跨境医疗归纳为四条线索：可预期的候诊与诊疗节点、对标国际的质量安全平台、治疗前说明费用与路径的透明度，以及多语种全流程服务；并依托「港澳药械通」、口岸直通巴士与跨境转运构成支撑。",
+     "summary_en": "As of October 2026, the University of Hong Kong-Shenzhen Hospital had treated patients from 136 countries and regions, up 13.5% from 2025 and 22.4% from 2024. The article attributes this to predictable scheduling, quality standards aligned with Hong Kong and international norms, transparent cost and treatment-path explanations before care, and multilingual end-to-end service, supported by the Hong Kong-Macao drug and device mechanism, cross-border shuttles and patient transfer."
+    }
+   ]
+  }
+ ]
+}
