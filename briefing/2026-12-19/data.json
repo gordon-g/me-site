@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-19",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月13日 — 12月19日（最近 7 天）",
+ "range_en": "Dec 13 – Dec 19, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management, with a source link for every item.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "Nature Communications：不依赖肠道菌群，AKK 菌胞外囊泡经视黄酸–RARα 助小鼠抵御沙门菌",
+     "title_en": "Nature Communications: A. muciniphila extracellular vesicles protect mice from Salmonella via retinoic acid–RARα, independent of gut microbiota",
+     "url": "https://news.qq.com/rain/a/20261217A0EWOS00",
+     "source_zh": "热心肠日报（Nature Communications）",
+     "source_en": "ChinaGut Daily (Nature Communications)",
+     "date": "2026-12-17",
+     "summary_zh": "南京农业大学王虎虎、饶苇团队在《Nature Communications》报道，嗜黏蛋白阿克曼氏菌胞外囊泡（平均粒径约 113.8 纳米）经口给予小鼠，可减轻肠炎沙门菌感染后的体重下降，降低肠、肝、脾及血液中的菌负荷；抗生素耗竭菌群后囊泡仍有效，而活菌保护消失。囊泡上调回肠视黄醇代谢与 RARα、抑制 NF-κB、修复紧密连接并提升 sIgA 与抗菌肽，RARα 拮抗剂可阻断保护。",
+     "summary_en": "Wang Huhu and Rao Wei's team at Nanjing Agricultural University reported in Nature Communications that extracellular vesicles from Akkermansia muciniphila (mean diameter about 113.8 nm), given orally to mice, reduced weight loss and bacterial burden in the gut, liver, spleen and blood after Salmonella Enteritidis infection. Protection persisted after antibiotics depleted the microbiota, when live bacteria failed. The vesicles boosted ileal retinol metabolism and RARα, suppressed NF-κB, repaired tight junctions and raised sIgA and antimicrobial peptides; an RARα antagonist blocked protection."
+    },
+    {
+     "title_zh": "印遇龙院士团队系统综述：AKK 菌如何串起肠–脑–肝–胰–肌肉的代谢对话",
+     "title_en": "Academician Yin Yulong's team reviews how A. muciniphila links metabolic crosstalk across gut, brain, liver, pancreas and muscle",
+     "url": "https://wap.sciencenet.cn/mobile.php?cat=T&id=576547&mobile=1&type=detail",
+     "source_zh": "科学网（Gut Microbes）",
+     "source_en": "ScienceNet.cn (Gut Microbes)",
+     "date": "2026-12-18",
+     "summary_zh": "中科院亚热带农业生态研究所印遇龙团队联合湖南师范大学与加拿大曼尼托巴大学在《Gut Microbes》发表系统综述，梳理嗜黏蛋白阿克曼氏菌经外膜蛋白、分泌蛋白、短肽、代谢物与胞外囊泡，通过肠–脑、肠–胰、肠–肝、肠–脂肪轴及肌肉葡萄糖利用调节食欲、胰岛素分泌与脂质代谢的机制；并指出其作用受菌株、饮食、菌群与宿主状态影响，临床转化仍需明确适用人群与长期安全性。",
+     "summary_en": "Yin Yulong's team at the Institute of Subtropical Agriculture, Chinese Academy of Sciences, with Hunan Normal University and the University of Manitoba, published a systematic review in Gut Microbes. It details how A. muciniphila acts through outer-membrane proteins, secreted proteins, short peptides, metabolites and extracellular vesicles along the gut–brain, gut–pancreas, gut–liver and gut–adipose axes, and on muscle glucose use, shaping appetite, insulin secretion and lipid metabolism. The effects depend on strain, diet, microbiota and host state; clinical use still needs clarity on target populations and long-term safety."
+    },
+    {
+     "title_zh": "Nature：仅数天高脂饮食，就让小鼠免疫系统留下持久的“炎症记忆”",
+     "title_en": "Nature: just days of high-fat eating leave the immune system with a lasting inflammatory memory",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
+     "source_zh": "ScienceDaily（Nature）",
+     "source_en": "ScienceDaily (Nature)",
+     "date": "2026-12-17",
+     "summary_zh": "加州大学旧金山分校团队在《Nature》报道，小鼠仅吃数天高脂饲料，再用咪喹莫特诱发皮肤炎症，其反应明显加重；即使恢复低脂饮食、皮肤愈合，再次接触刺激时仍出现异常强烈的炎症。研究者指出，近期每一餐都可能快速改变免疫状态，饮食对炎症的影响并不只取决于体重。",
+     "summary_en": "Researchers at UC San Francisco reported in Nature that mice fed a high-fat diet for only a few days developed far worse skin inflammation when treated with imiquimod. Even after the animals returned to low-fat food and their skin healed, re-exposure triggered an unusually strong inflammatory response. The authors say recent meals can rapidly reshape immune state, so diet matters for inflammation beyond body weight."
+    },
+    {
+     "title_zh": "葡萄糖不只是“燃料”：综述重看能量供给如何塑造压力反应",
+     "title_en": "Glucose is more than fuel: review re-examines how energy availability shapes the stress response",
+     "url": "https://www.fmif.com.cn/h-nd-4502.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-19",
+     "summary_zh": "一篇 2026 年综述梳理能量可用性与压力系统的双向关系：早期实验显示禁食会减弱皮质醇反应，补充葡萄糖可恢复甚至增强该反应；作者以“自私大脑”理论解释，急性压力下内分泌与交感系统优先保障大脑供能。综述还讨论慢性压力与早期逆境的影响，并提醒这并非“压力大就吃糖”，而是规律进食、稳定血糖本身就是压力管理的一部分。",
+     "summary_en": "A 2026 review examines the two-way link between energy availability and the stress system: early experiments showed fasting blunts cortisol reactivity while glucose restores or even amplifies it. The authors invoke the 'selfish brain' theory, in which endocrine and sympathetic systems prioritise fueling the brain under acute stress. The review also considers chronic stress and early adversity, and cautions that this is not a case for eating sweets under pressure; regular meals and stable glucose are themselves part of stress management."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "随龄变弱的生物钟能否被“拨回”？科学家筛出数种增强节律振幅的候选化合物",
+     "title_en": "Can the aging circadian clock be rewound? Scientists screen several compounds that boost rhythm amplitude",
+     "url": "https://news.cri.cn/20261218/f65800a6-885d-4943-86ba-082fe62c4855.html",
+     "source_zh": "国际在线",
+     "source_en": "CRI Online",
+     "date": "2026-12-18",
+     "summary_zh": "美国得克萨斯农工大学 Deborah Bell-Pedersen 团队发现，衰老会使生物钟节律振幅持续下降，并伴随细胞内蛋白质合成出错频率上升，异常蛋白堆积是神经退行性疾病的重要诱因。研究已筛出数种既能增强节律振幅、又能减少蛋白合成错误的候选化合物，在哺乳动物及人类细胞中可提升节律振幅，小鼠试验也见到积极效果，长期安全性与抗衰效果仍在评估。",
+     "summary_en": "Deborah Bell-Pedersen's team at Texas A&M University finds that aging steadily weakens circadian rhythm amplitude and raises the frequency of protein synthesis errors, with abnormal protein buildup a key driver of neurodegenerative disease. The researchers have screened several compounds that both boost rhythm amplitude and cut protein errors; they increased rhythm amplitude in mammalian and human cells and showed promising effects in mice. Long-term safety and anti-aging benefit are still being evaluated."
+    },
+    {
+     "title_zh": "ELOVL2 的双重身份：既是常用衰老时钟，也是细胞膜脂肪酸的总管",
+     "title_en": "ELOVL2's dual identity: a widely used aging clock and a master regulator of membrane fatty acids",
+     "url": "https://www.fmif.com.cn/h-nd-4498.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-19",
+     "summary_zh": "ELOVL2 的甲基化水平自 2012 年起即被用作表观遗传衰老时钟的重要指标。2026 年一篇综述指出，ELOVL2 编码脂肪酸延长酶，负责 DHA 等多不饱和脂肪酸合成，位于细胞膜脂质代谢关键位置；小鼠与斑马鱼敲除实验显示，膳食补充 Omega-3 无法完全替代其原位活性，缺失会以组织选择性方式扰乱脂质稳态；在肿瘤中的作用依组织背景而异。多数证据来自动物与细胞模型。",
+     "summary_en": "ELOVL2 methylation has been a key component of epigenetic aging clocks since 2012. A 2026 review notes that ELOVL2 encodes a fatty acid elongase making DHA and other polyunsaturated fatty acids, sitting at a hub of membrane lipid metabolism. Mouse and zebrafish knockouts show dietary omega-3 cannot fully replace its in-place activity, and its loss disrupts lipid homeostasis in a pleiotropic, tissue-selective way. Its role in cancer varies by tissue. Most evidence comes from animal and cell models."
+    },
+    {
+     "title_zh": "百岁老人怎么吃：综述称长寿饮食的共性不在“超级食物”，而在底层结构",
+     "title_en": "How centenarians eat: review says the common ground is structure, not a superfood",
+     "url": "https://www.fmif.com.cn/h-nd-4500.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-19",
+     "summary_zh": "2026 年一篇综述比较地中海沿岸、冲绳、北欧与尼科亚半岛等长寿地区饮食，认为其共同点不在单一“超级食物”，而在底层结构：微量营养素充足、以植物性食物为主、加工程度低、热量适中。维生素 C、E、烟酸依赖的 PARP、叶酸介导的甲基化与微量元素支持 DNA 修复和线粒体功能；膳食纤维与多酚改善菌群，热量限制与间歇禁食激活 AMPK 与 sirtuins、抑制 mTOR 并促进自噬。",
+     "summary_en": "A 2026 review comparing diets of long-lived regions such as the Mediterranean, Okinawa, Nordic countries and Nicoya concludes that the common ground lies not in a single superfood but in underlying structure: ample micronutrients, mostly plant foods, low processing and moderate calories. Vitamin C and E, niacin-dependent PARP, folate-mediated methylation and trace elements support DNA repair and mitochondrial function; fibre and polyphenols improve the microbiota, while calorie restriction and intermittent fasting activate AMPK and sirtuins, lower mTOR and promote autophagy."
+    },
+    {
+     "title_zh": "Nature Aging：1057 例前额叶样本，DNA 甲基化介导大脑衰老与阿尔茨海默病理的 27.9%",
+     "title_en": "Nature Aging: in 1,057 prefrontal samples, DNA methylation mediates 27.9% of aging's effect on Alzheimer's pathology",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34725494",
+     "source_zh": "澎湃新闻（Nature Aging）",
+     "source_en": "The Paper (Nature Aging)",
+     "date": "2026-12-18",
+     "summary_zh": "浙江大学章京、段树民、包爱民与中国医学科学院马超等共同通讯，在《Nature Aging》发表中国脑多组学图谱研究：构建 1 至 106 岁共 1057 例人前额叶皮层全生命周期 DNA 甲基化图谱，鉴定出与阿尔茨海默病神经病理改变及相关性状有关的 899 个 CpG 位点，并估计 DNA 甲基化变化介导了衰老对 AD 神经病理影响的 27.9%；年龄相关甲基化变化在东亚与欧洲人群脑组织总体一致，但与血液不同。",
+     "summary_en": "Zhang Jing, Duan Shumin, Bao Aimin of Zhejiang University and Ma Chao of the Chinese Academy of Medical Sciences report in Nature Aging a China Brain Multi-omics Atlas study: a lifespan DNA methylation map of human prefrontal cortex from 1,057 donors aged 1 to 106. They identified 899 CpG sites linked to Alzheimer's neuropathology and related traits, estimating that methylation changes mediate 27.9% of aging's effect on AD pathology. Age-related methylation was largely consistent between East Asian and European brain tissue but differed from blood."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "Cell Host & Microbe：195 人纤维试验——益处不只在发酵，菌群还能预测个体反应",
+     "title_en": "Cell Host & Microbe: 195-person fibre trial shows benefits beyond fermentation, with microbiota predicting individual responses",
+     "url": "https://www.nutraingredients.com/Article/2026/12/18/the-key-to-fibers-health-benefits-may-lie-beyond-fermentation",
+     "source_zh": "NutraIngredients（Cell Host & Microbe）",
+     "source_en": "NutraIngredients (Cell Host & Microbe)",
+     "date": "2026-12-18",
+     "summary_zh": "科克大学 APC Microbiome Ireland 与阿尔伯塔大学在《Cell Host & Microbe》发表 6 周平行随机对照试验：195 名超重成人每日补充可发酵阿拉伯胶、可发酵 IV 型抗性淀粉或不可发酵微晶纤维素。三者均降低肠屏障受损标志物血浆 LBP 并增加饱腹感；微晶纤维素未改变菌群或短链脂肪酸，却使粪钙卫蛋白降低约 34%。菌群特征可预测个体在血压、胆固醇、CRP 上的不同反应，但整体心血管代谢风险标志未见改善。",
+     "summary_en": "APC Microbiome Ireland at University College Cork and the University of Alberta published a six-week parallel randomised controlled trial in Cell Host & Microbe: 195 overweight adults took fermentable acacia gum, fermentable resistant starch type IV or non-fermentable microcrystalline cellulose daily. All three lowered plasma LBP, a marker of gut barrier dysfunction, and raised satiety; microcrystalline cellulose left the microbiota and short-chain fatty acids unchanged yet cut faecal calprotectin by about 34%. Baseline microbiota predicted individual responses in blood pressure, cholesterol and CRP, but overall cardiometabolic risk markers did not improve."
+    },
+    {
+     "title_zh": "鱼油能降血糖吗？2025 年荟萃与 2026 年综述结论相反，证据边界在哪",
+     "title_en": "Can fish oil lower blood sugar? A 2025 meta-analysis and a 2026 review disagree; where the evidence ends",
+     "url": "https://www.fmif.com.cn/h-nd-4495.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-19",
+     "summary_zh": "2025 年荟萃分析显示，2 型糖尿病患者补充 Omega-3 后甘油三酯与胰岛素抵抗指数下降，糖化血红蛋白低约 0.25 个百分点；而 2026 年系统综述未发现空腹血糖与糖化血红蛋白显著改善。分歧或源于人群、剂量与疗程不同，证据尚不足以把鱼油推荐为降糖产品；鱼油在甘油三酯管理上定位较清晰，指南推荐的是他汀治疗后甘油三酯仍高的高危患者联合高纯度 EPA，而非日常保健品。",
+     "summary_en": "A 2025 meta-analysis found that omega-3 supplementation in type 2 diabetes lowered triglycerides and insulin resistance and reduced HbA1c by about 0.25 percentage points, whereas a 2026 systematic review found no significant improvement in fasting glucose or HbA1c. The review attributes the gap to differences in population, dose and duration and says evidence is insufficient to recommend fish oil as a glucose-lowering product. Its clearest role is in triglyceride management: guidelines recommend high-purity EPA for high-risk patients with persistent high triglycerides despite statins, not everyday supplements."
+    },
+    {
+     "title_zh": "减重太快有隐藏代价：极低热量饮食早期所减体重中蛋白质占 8.5%",
+     "title_en": "The hidden cost of losing weight too fast: protein made up 8.5% of early weight lost on a very-low-calorie diet",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+     "source_zh": "ScienceDaily（Clinical Nutrition）",
+     "source_en": "ScienceDaily (Clinical Nutrition)",
+     "date": "2026-12-18",
+     "summary_zh": "科廷大学与阿伯丁大学 Rowett 研究所发表于《Clinical Nutrition》的住院研究，让 18 名肥胖男性分别接受禁食、极低热量饮食与较温和的低热量饮食。减重早期，极低热量组所减体重中蛋白质占 8.5%，而温和低热量组仅占 4.2%。这些蛋白质来自骨骼肌与重要器官，流失过多可能损害力量、活动能力与器官功能，提示大幅削减热量会加速蛋白质流失。",
+     "summary_en": "In a residential study published in Clinical Nutrition, Curtin University and the University of Aberdeen's Rowett Institute put 18 men with obesity through fasting, a very-low-calorie diet and a more moderate low-calorie diet. Early in weight loss, protein accounted for 8.5% of weight lost on the very-low-calorie diet versus 4.2% on the moderate diet. That protein comes from skeletal muscle and vital organs, so excessive loss may compromise strength, mobility and organ function, suggesting drastic calorie cuts accelerate protein loss."
+    },
+    {
+     "title_zh": "常被丢弃的火龙果皮：0.75% 提取物让面包抗氧化更高、升糖更慢",
+     "title_en": "Dragon fruit peel, usually discarded: a 0.75% extract makes bread richer in antioxidants and slower to spike blood sugar",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
+     "source_zh": "ScienceDaily（新加坡国立大学）",
+     "source_en": "ScienceDaily (National University of Singapore)",
+     "date": "2026-12-16",
+     "summary_zh": "新加坡国立大学周维标团队从被丢弃的红火龙果皮中提取富含甜菜红素的纯化提取物，按 0.75% 添加到小麦面包中，可改善面团结构与面包质地，提高抗氧化活性并延缓淀粉消化分解，从而减弱餐后血糖快速上升；甜菜红素水溶性和食品常见 pH 下稳定性更好，用量更少、与面筋作用更稳定。团队希望借此同时提升日常主食营养与减少食物浪费。",
+     "summary_en": "Zhou Weibiao's team at the National University of Singapore extracted a purified betacyanin-rich extract from discarded red dragon fruit peel. Added at 0.75% to wheat bread, it improved dough structure and bread texture, raised antioxidant activity and slowed starch breakdown during digestion, blunting rapid post-meal blood sugar rises. Betacyanins dissolve readily in water and are more stable at typical food pH, allowing smaller doses and more consistent interaction with gluten. The team hopes to improve staple food nutrition while cutting food waste."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "宣称红曲粉“通血管”、羊奶粉“防癌”：重庆曝光 5 起保健食品涉老欺诈案",
+     "title_en": "Red yeast 'clears blood vessels', goat milk powder 'prevents cancer': Chongqing exposes five supplement frauds targeting the elderly",
+     "url": "https://www.cqrb.cn/news/10/2026-12-18/2848038.html",
+     "source_zh": "重庆日报",
+     "source_en": "Chongqing Daily",
+     "date": "2026-12-18",
+     "summary_zh": "重庆市市场监管局 12 月 18 日披露，自 6 月开展保健食品护老专项行动至 11 月底，立案查处 912 件，并曝光 5 起典型案例：门店以送礼、聚餐旅游、微信红包等吸引老人，宣称红曲粉银杏叶丹参颗粒“净化血液、疏通血管”、硒维生素 E 片与辅酶 Q10 胶囊“清除肝炎病毒、降低心梗中风风险”、灵芝孢子油“杀灭癌细胞”、羊奶粉“防癌”等，分别被罚 1 万至 5 万元。监管部门提醒保健食品不是药品，不能替代药物治疗。",
+     "summary_en": "Chongqing's market regulator said on Dec 18 that its campaign against supplement fraud targeting older people, launched in June, had led to 912 cases by the end of November, and exposed five typical cases. Shops drew in elderly people with free gifts, group meals and trips and WeChat red packets, then claimed that red yeast-rice, ginkgo and salvia granules 'purify blood', selenium vitamin E tablets and coenzyme Q10 capsules 'clear hepatitis viruses and cut heart-attack and stroke risk', Ganoderma spore oil 'kills cancer cells' and goat milk powder 'prevents cancer'. Fines ranged from 10,000 to 50,000 yuan. Regulators stressed supplements are not medicines."
+    },
+    {
+     "title_zh": "Thorne 用自研闭环 AI 助手 Taia 做补剂推荐：不联网，只靠临床知识与从业者经验训练",
+     "title_en": "Thorne's in-house closed-loop AI assistant Taia guides supplement choices, offline and trained only on clinical knowledge and practitioner expertise",
+     "url": "https://www.nutraingredients.com/Article/2026/12/18/thorne-data-highlights-growing-consumer-demand-for-personalized-supplement-guidance",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-18",
+     "summary_zh": "Thorne 推出自研闭环 AI 聊天机器人 Taia，不接入互联网，仅依据公司临床研究与从业者经验训练，为消费者提供补剂选择与生活方式建议。公司计算精准健康副总裁 Ohad Manor 称，官网搜索“睡眠”有逾 17 款产品、“镁”有 27 款产品，消费者难以抉择。Thorne 调研显示，43% 消费者近一个月用过 AI 健康建议、41% 信任 AI 平台，三分之二愿意使用可信工具简化选择。",
+     "summary_en": "Thorne has launched Taia, an in-house closed-loop AI chatbot that has no internet access and is trained only on the company's clinical research and practitioner expertise to offer supplement and lifestyle guidance. Ohad Manor, vice president of computational precision health, said searching the site returns more than 17 sleep products and 27 products containing magnesium, leaving consumers overwhelmed. A Thorne survey found 43% had used AI for health advice in the past month, 41% trust AI platforms and two in three would use a trusted tool that simplifies decisions."
+    },
+    {
+     "title_zh": "男性美容补充剂仍是空白：2024 年新品仅 2.4% 主打男性，MaryRuth's 推锯棕榈复配胶囊",
+     "title_en": "Men's beauty supplements remain white space: only 2.4% of 2024 launches targeted men, as MaryRuth's launches a saw palmetto capsule",
+     "url": "https://www.nutraingredients.com/Article/2026/12/18/how-maryruths-is-targeting-white-space-in-mens-beauty-supplements",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-18",
+     "summary_zh": "Mintel 数据显示，2024 年美容维矿补充剂新品中仅 2.4% 带有男性专属宣称；Holland & Barrett 则报告 2025 年 5 月男性头发补充剂销量同比增长 37%。MaryRuth's 科学与创新总监 Meghan Taylor 在 SupplySide Global 2026 介绍 Hair Growth Max for Men：含专有锯棕榈提取物 Serevelle、竹叶与竹茎提取物、L-甲硫氨酸、槲皮素、南瓜籽粉与余甘子提取物，并改为每日一次胶囊，以适配男性对口味与剂型的偏好。",
+     "summary_en": "Mintel data show only 2.4% of beauty vitamin, mineral and supplement launches in 2024 carried male-specific claims, while Holland & Barrett reported a 37% year-on-year rise in unit sales of men's hair supplements in May 2025. At SupplySide Global 2026, Meghan Taylor, MaryRuth's director of science and innovation, presented Hair Growth Max for Men: a proprietary saw palmetto extract called Serevelle plus bamboo leaf and stem extract, L-methionine, quercetin, pumpkin seed powder and amla fruit extract, delivered as a once-daily capsule suited to men's format and taste preferences."
+    },
+    {
+     "title_zh": "264 人 24 周随机双盲试验：头发补充剂使密度多 8.26 根/平方厘米，AGA 亚组更明显",
+     "title_en": "264-person, 24-week randomised double-blind trial: hair supplement adds 8.26 hairs per cm², with larger gains in androgenetic alopecia",
+     "url": "https://biocracked.com/zh/article/hair-supplement-trial-8-26-hairs-per-cm2-24-weeks",
+     "source_zh": "Biocracked（Dermatology and Therapy）",
+     "source_en": "Biocracked (Dermatology and Therapy)",
+     "date": "2026-12-18",
+     "summary_zh": "《Dermatology and Therapy》发表随机双盲安慰剂对照试验，264 名雄激素性脱发（AGA）或慢性休止期脱发成人（平均 44.7 岁，84.1% 为女性）使用含植物提取物与微量元素的胶囊或液体配方 24 周。总头发密度较安慰剂多 8.26 根/平方厘米，AGA 亚组多 10.50 根，液体版多 7.85 根；慢性休止期脱发亚组多 6.02 根但未达显著。试验为事后注册，也未与米诺地尔等标准治疗比较。",
+     "summary_en": "A randomised, double-blind, placebo-controlled trial in Dermatology and Therapy gave 264 adults with androgenetic alopecia (AGA) or chronic telogen effluvium (mean age 44.7; 84.1% women) a capsule or liquid botanical-and-trace-element formula for 24 weeks. Total hair density exceeded placebo by 8.26 hairs per cm²; the AGA subgroup gained 10.50 and the liquid version 7.85, while the telogen effluvium subgroup gained 6.02 without statistical significance. The trial was registered after it began and did not compare the formula with standard treatments such as minoxidil."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "北京协和医院国际医疗部八大联合门诊开诊：体重管理、功能性胃肠病等一站式多学科诊疗",
+     "title_en": "Peking Union Medical College Hospital opens eight joint clinics, from weight management to functional GI disease, for one-stop multidisciplinary care",
+     "url": "https://www.pumch.cn/detail/44470.html",
+     "source_zh": "人民日报（北京协和医院）",
+     "source_en": "People's Daily (PUMCH)",
+     "date": "2026-12-18",
+     "summary_zh": "12 月 18 日，北京协和医院国际医疗部在原有体重管理、肿瘤基因解读门诊基础上，新增肺结节、牙周正畸、慢性咳嗽、睡眠呼吸、功能性胃肠病、肝胆胰疾病六大联合门诊。体重管理门诊由临床营养科、内分泌科、基本外科与中医科组成；功能性胃肠病门诊由消化内科、心理医学科、临床营养科与中医科协作，患者可由绿色通道当天转诊或优先预约其他专科。",
+     "summary_en": "On Dec 18, Peking Union Medical College Hospital's international medical department (Dongdan campus) added six joint clinics — pulmonary nodules, periodontal-orthodontic care, chronic cough, sleep-disordered breathing, functional GI disorders and hepatobiliary-pancreatic disease — to its existing weight-management and tumour-genetics clinics, making eight in total. The weight clinic combines clinical nutrition, endocrinology, general surgery and traditional Chinese medicine; the functional GI clinic pairs gastroenterology, psychology, clinical nutrition and TCM in a biopsychosocial model. Booking one subspecialty gives same-day transfers or priority booking for the others."
+    },
+    {
+     "title_zh": "七部门发布《基层卫生健康发展“十五五”规划》：约 1000 个县域医共体，慢病最长 12 周长期处方",
+     "title_en": "Seven ministries issue 15th Five-Year Plan for primary care: about 1,000 county medical communities and long prescriptions up to 12 weeks",
+     "url": "https://news.qq.com/rain/a/20261218A05D1T00",
+     "source_zh": "央视新闻客户端",
+     "source_en": "CCTV News",
+     "date": "2026-12-18",
+     "summary_zh": "国家卫生健康委等七部门发布《基层卫生健康发展“十五五”规划》：原则上每个乡镇办好一所卫生院、每个街道一所社区卫生服务中心、每个行政村一所村卫生室，支持建设约 1000 个紧密型县域医共体；到 2030 年基层儿科服务覆盖率升至 98% 以上，乡村医生中执业（助理）医师占比约 53%，八成以上基层机构能开展多类中医理疗；符合条件的慢病患者最长可开具 12 周长期处方。",
+     "summary_en": "The National Health Commission and six other departments issued the 15th Five-Year Plan for primary health development: in principle one township health centre per township, one community health centre per subdistrict and one village clinic per administrative village; support for about 1,000 tightly integrated county medical communities; by 2030 paediatric services at primary level should reach 98% coverage, licensed and assistant licensed doctors about 53% of village doctors, and more than 80% of township and community centres should offer multiple TCM therapies. Qualified chronic-disease patients can receive prescriptions of up to 12 weeks."
+    },
+    {
+     "title_zh": "九江医保支持基层二十条征求意见：基层病种 39→137 种同病同付，两慢病试点按人头打包",
+     "title_en": "Jiujiang drafts 20 measures to steer insurance toward primary care: pay-for-same-disease expands from 39 to 137 conditions, capitation pilots for hypertension and diabetes",
+     "url": "https://ybj.jiujiang.gov.cn/zwgk_209/xzqlyx/dczjyfk/202612/t20261218_7388540.html",
+     "source_zh": "九江市医疗保障局",
+     "source_en": "Jiujiang Healthcare Security Administration",
+     "date": "2026-12-18",
+     "summary_zh": "九江市医保局 12 月 18 日就《九江市落实医保支持基层医疗卫生服务发展的若干举措（征求意见稿）》征求意见，共 20 条：基层病种由 39 种增至 137 种，实行“同病同付”；医共体内探索高血压、糖尿病按人头打包付费，永修、德安、湖口三县先行试点；符合条件的慢性病患者在基层单次可开具不超过 12 周长期处方，且不纳入门诊次均费用考核；力争基层诊疗人次占比约 70%、基层医保基金使用占比约 18%。",
+     "summary_en": "Jiujiang's healthcare security bureau on Dec 18 sought public comment on 20 draft measures to support primary care. The list of primary-care conditions paid at the same rate as higher-level hospitals grows from 39 to 137. Within county medical communities, hypertension and diabetes will pilot capitated bundled payment, starting in Yongxiu, De'an and Hukou counties. Qualified patients with chronic diseases can receive single prescriptions of up to 12 weeks at primary facilities, excluded from average per-visit cost assessments. Targets include about 70% of visits and 18% of insurance fund spending at primary level."
+    },
+    {
+     "title_zh": "体重管理进社区：广医附属番禺中心医院把“六位一体”减重路径送到街坊家门口",
+     "title_en": "Weight management goes community: Guangzhou Medical University's Panyu hospital brings its six-part weight-loss pathway to neighbourhood clinics",
+     "url": "https://huacheng.gz-cmc.com/pages/2026/12/18/f59d5a02f6004af489b30ee67292328b.html",
+     "source_zh": "广州日报·花城+",
+     "source_en": "Guangzhou Daily (Huacheng+)",
+     "date": "2026-12-18",
+     "summary_zh": "广州医科大学附属番禺中心医院以体重管理为切口推动医防融合：其体重管理及肌骨健康管理中心提供膳食指导、运动处方、减重药物、内镜干预、减重手术与中医针灸推拿“六位一体”服务，并设肥胖症、糖胖病缓解、脂肪肝逆转、多囊卵巢综合征、肌少症与骨质疏松、痛风六大特色门诊。9 月至 12 月，学习班走进钟村、大龙、石基、南村、洛浦等社区，统一筛查、评估与干预路径。",
+     "summary_en": "Panyu Central Hospital of Guangzhou Medical University is using weight management to join prevention and treatment. Its weight-management and musculoskeletal health centre offers a six-part service — dietary guidance, exercise prescriptions, weight-loss drugs, endoscopic and surgical interventions, and TCM acupuncture and tuina — plus six specialty clinics for obesity, diabesity remission, fatty liver reversal, PCOS, sarcopenia and osteoporosis, and gout. From September to December a training programme reached community health centres in Zhongcun, Dalong, Shiji, Nancun and Luopu to standardise screening, risk assessment and intervention pathways."
+    }
+   ]
+  }
+ ]
+}
