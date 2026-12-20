@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-20",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月14日 — 12月20日（最近 7 天）",
+ "range_en": "Dec 14 – Dec 20, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "慢性压力升高肠道唾液酸酶：剪掉糖链保护层，小鼠出现社交退缩",
+     "title_en": "Chronic stress raises gut sialidase, stripping glycan shields and driving social withdrawal in mice",
+     "url": "https://www.fmif.com.cn/h-nd-4508.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（npj Biofilms and Microbiomes）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (npj Biofilms and Microbiomes)",
+     "date": "2026-12-20",
+     "summary_zh": "日本产业技术综合研究所团队用两种小鼠慢性压力模型发现，肠道唾液酸酶活性升高，细菌表面与宿主黏蛋白的唾液酸化糖链被剥蚀，乳杆菌科等共生菌减少、脂多糖与脂质A等促炎通路富集；粪便唾液酸酶活性与强迫游泳不动时间正相关。口服唾液酸酶抑制剂可改善抑郁样行为，但尚属动物实验。",
+     "summary_en": "Using two mouse models of chronic stress, researchers at Japan's National Institute of Advanced Industrial Science and Technology found elevated gut sialidase activity, desialylation of bacterial-surface and host mucin glycans, fewer commensals such as Lactobacillaceae, and enrichment of pro-inflammatory pathways including LPS and lipid A. Faecal sialidase activity correlated positively with immobility in the forced swim test. Oral sialidase inhibitors eased depression-like behaviour, but this remains animal research."
+    },
+    {
+     "title_zh": "新加坡队列：肠道 T. bilis 减少与月经不规律相关，支链氨基酸部分中介",
+     "title_en": "Singapore cohort links lower gut T. bilis to irregular menstrual cycles, partly mediated by branched-chain amino acids",
+     "url": "https://www.fmif.com.cn/h-nd-4509.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（Nature Communications）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (Nature Communications)",
+     "date": "2026-12-20",
+     "summary_zh": "新加坡多种族女性队列研究发表于《自然·通讯》：肠道 T. bilis 菌属丰度在月经不规律者中下降，血浆亮氨酸与缬氨酸升高，中介分析显示两种支链氨基酸部分传递了这一关联；排除高抗缪勒氏管激素的多囊样表型后仍成立。此前动物实验显示低支链氨基酸饲料可恢复周期。研究为观察性，不能证明因果。",
+     "summary_en": "A multi-ethnic cohort study of Singaporean women published in Nature Communications found that the gut genus T. bilis was less abundant in those with irregular menstrual cycles, while plasma leucine and valine were higher; mediation analysis showed the two branched-chain amino acids partly carried the association, which persisted after excluding PCOS-like phenotypes with high AMH. Earlier mouse work showed a low-BCAA diet restored cycles. The study is observational and cannot prove causation."
+    },
+    {
+     "title_zh": "南昌大学一附院：发酵粘液乳杆菌胞外囊泡缓解小鼠急性肝衰竭",
+     "title_en": "Nanchang University: extracellular vesicles from Limosilactobacillus fermentum ease acute liver failure in mice",
+     "url": "https://www.fmif.com.cn/h-nd-4519.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（Science Advances）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (Science Advances)",
+     "date": "2026-12-20",
+     "summary_zh": "南昌大学第一附属医院团队在《科学进展》报告，从健康人粪便分离的发酵粘液乳杆菌 HG002 分泌平均直径约157纳米的胞外囊泡，小鼠口服后可减轻脂多糖与半乳糖胺诱导的急性肝衰竭：转氨酶回落、促炎因子与肝细胞坏死减少、谷胱甘肽与超氧化物歧化酶回升；抗生素清除菌群后仍有效，破坏囊泡则保护大减。仍为动物与细胞实验。",
+     "summary_en": "Researchers at the First Affiliated Hospital of Nanchang University reported in Science Advances that extracellular vesicles (mean diameter about 157 nm) from Limosilactobacillus fermentum HG002, isolated from healthy human faeces, eased LPS plus galactosamine-induced acute liver failure in mice given the vesicles orally: transaminases fell, pro-inflammatory cytokines and hepatocyte necrosis decreased, and glutathione and superoxide dismutase rose. Protection persisted after antibiotics depleted gut bacteria but dropped when vesicles were disrupted. Still animal and cell work."
+    },
+    {
+     "title_zh": "瑞典出生队列：童年起反复用抗生素，24 岁前肠易激风险更高",
+     "title_en": "Swedish birth cohort: repeated antibiotic use from childhood linked to higher IBS odds by age 24",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
+     "source_zh": "ScienceDaily（UEG Week 2026）",
+     "source_en": "ScienceDaily (UEG Week 2026)",
+     "date": "2026-12-17",
+     "summary_zh": "瑞典 BAMSE 出生队列 2853 人研究在 UEG Week 2026 报告：按处方登记从9—11岁追踪至24岁，使用过抗生素者24岁时肠易激综合征（IBS）比值比1.5，随处方数增加而升高，6次及以上达1.7；四环素类与头孢菌素类关联最强，三次以上头孢处方比值比6.0。研究为观察性，提示菌群长期改变可能是中介。",
+     "summary_en": "A study of 2,853 people in the Swedish BAMSE birth cohort, presented at UEG Week 2026, used prescription records from ages 9–11 to age 24 and found that those who received antibiotics had 1.5 times the odds of irritable bowel syndrome (IBS) at 24, rising with the number of prescriptions to 1.7 for six or more. Tetracyclines and cephalosporins showed the strongest links; three or more cephalosporin prescriptions carried six times the odds. The study is observational and points to lasting microbiome changes as a possible mediator."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "《细胞》：FPyGal 示踪剂首次在癌症患者体内用 PET 显示衰老细胞",
+     "title_en": "Cell: FPyGal tracer visualises senescent cells in cancer patients with PET for the first time",
+     "url": "https://www.fmif.com.cn/h-nd-4506.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（Cell）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (Cell)",
+     "date": "2026-12-20",
+     "summary_zh": "德国图宾根大学团队在《细胞》发表，用带放射性氟的 FPyGal 示踪剂经 PET 在癌症患者体内无创显示衰老细胞：示踪剂被衰老细胞中升高的 β-半乳糖苷酶切下并滞留，信号强度与肿瘤组织衰老标志物相关，还能揭示同一肿瘤内部差异；常用葡萄糖示踪剂在衰老肿瘤中并未升高。属早期临床试验，尚非体检项目。",
+     "summary_en": "Researchers at the University of Tübingen reported in Cell that a fluorine-18-labelled tracer, FPyGal, non-invasively visualised senescent cells in cancer patients with PET. Cleaved and retained by elevated beta-galactosidase in senescent cells, the signal correlated with tissue senescence markers and revealed heterogeneity within the same tumour, whereas the standard glucose tracer was not raised in senescent tumours. This is an early-phase trial, not yet a screening test."
+    },
+    {
+     "title_zh": "《自然》：年轻供体巨噬细胞囊泡经 eNAMPT–NAD⁺ 唤醒老年树突状细胞，增强 mRNA 疫苗应答",
+     "title_en": "Nature: young-donor macrophage vesicles awaken aged dendritic cells via eNAMPT–NAD+ and boost mRNA vaccine responses",
+     "url": "https://news.bioon.com/article/0849969929f9.html",
+     "source_zh": "生物谷（iNature / Nature）",
+     "source_en": "Bioon (iNature / Nature)",
+     "date": "2026-12-20",
+     "summary_zh": "宾夕法尼亚大学 Michael J. Mitchell 团队在《自然》报告，从年轻供体巨噬细胞分离的小细胞外囊泡（YoungEV）经 eNAMPT 维持受体细胞 NAD⁺、激活 PI3K–AKT–mTOR，修复老年小鼠树突状细胞的抗原摄取、呈递、迁移与 IL-12 分泌；同龄供体囊泡无效。与 mRNA-LNP 偶联后提升单剂新冠疫苗及老年小鼠肿瘤疫苗应答。人体数据止于体外。",
+     "summary_en": "Michael J. Mitchell's team at the University of Pennsylvania reported in Nature that small extracellular vesicles from young-donor macrophages (YoungEV) sustain recipient-cell NAD+ via eNAMPT and activate PI3K–AKT–mTOR, restoring antigen uptake, presentation, migration and IL-12 secretion by dendritic cells in aged mice, while same-age donor vesicles failed. Coupling YoungEV to mRNA-LNP improved single-dose COVID vaccine and cancer vaccine responses in aged mice. Human data remain in vitro."
+    },
+    {
+     "title_zh": "《细胞外囊泡杂志》：年轻脂肪囊泡经 circRNA–CREB1–m-AAA–OPA1 轴修复线粒体嵴、减轻细胞衰老",
+     "title_en": "Journal of Extracellular Vesicles: young adipose vesicles restore mitochondrial cristae and ease senescence via a circRNA–CREB1–m-AAA–OPA1 axis",
+     "url": "https://www.ebiotrade.com/newsf/2026-12/20261217000641056.htm",
+     "source_zh": "生物通（Journal of Extracellular Vesicles）",
+     "source_en": "ebiotrade (Journal of Extracellular Vesicles)",
+     "date": "2026-12-17",
+     "summary_zh": "《细胞外囊泡杂志》刊出研究：从2—4月龄小鼠脂肪组织分离的年轻细胞外囊泡（平均直径约172纳米），隔日静脉注射7次给20月龄雄鼠，可减轻多组织衰老标志物、改善代谢与运动认知；机制上经 circRNA（如 mmu_circ_41276）–CREB1–m-AAA 蛋白酶–OPA1 轴恢复线粒体嵴。效应依赖年轻供体，仍属小鼠与细胞实验。",
+     "summary_en": "A study in the Journal of Extracellular Vesicles isolated extracellular vesicles from adipose tissue of 2–4-month-old mice (mean diameter about 172 nm) and gave them intravenously seven times, every other day, to 20-month-old male mice, easing senescence markers across tissues and improving metabolic, motor and cognitive measures. Mechanistically they restored mitochondrial cristae via a circRNA (such as mmu_circ_41276)–CREB1–m-AAA protease–OPA1 axis. The effect depended on young donors and remains mouse and cell research."
+    },
+    {
+     "title_zh": "12 周随机试验：限时进食早窗与晚窗减重相当，晚窗更容易坚持",
+     "title_en": "12-week trial: early and late time-restricted eating produce similar weight loss, but the late window is easier to sustain",
+     "url": "https://www.fmif.com.cn/h-nd-4511.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（Obesity）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (Obesity)",
+     "date": "2026-12-20",
+     "summary_zh": "《肥胖》发表 12 周随机对照试验，132 名超重或肥胖成人分入早窗（8—16点）与晚窗（12—20点）限时进食，平均减重1.98与1.41公斤，组间差异无统计学意义；早窗与晚窗在减重上打成平手，晚窗依从性更好、更容易长期坚持。参与者以女性为主，使用降糖药者调整进餐时间前须咨询医生。",
+     "summary_en": "A 12-week randomised trial in Obesity assigned 132 adults with overweight or obesity to early (8:00–16:00) or late (12:00–20:00) time-restricted eating. Mean weight loss was 1.98 versus 1.41 kg, a non-significant difference; the two windows tied on weight loss, but adherence was better with the late window and easier to maintain. Participants were mostly women, and people on glucose-lowering drugs should consult a doctor before changing meal timing."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "浙大等《自然》子刊：8931 人随访 6 年，「东方膳食模式」心血管事件降约 22%",
+     "title_en": "Zhejiang University in a Nature journal: 8,931 people followed six years, an 'Eastern diet' pattern cuts major cardiovascular events by about 22%",
+     "url": "https://www.fmif.com.cn/h-nd-4512.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（Nature 子刊）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (Nature portfolio journal)",
+     "date": "2026-12-20",
+     "summary_zh": "浙江大学联合中国疾控中心在《自然》子刊发表，分析浙江等东部沿海8931名居民六年饮食数据，识别出东方膳食模式：多蔬果、海鲜、全谷物、坚果、奶蛋、淡水鱼、薯类与豆制品、菌菇，少精制米面、红肉、油炸与酒。平均随访6.3年，中心性肥胖风险降约17%，主要心血管事件降约22%，男性降约36%。属观察性研究。",
+     "summary_en": "Zhejiang University and the Chinese CDC reported in a Nature portfolio journal after analysing six years of dietary data from 8,931 residents of eastern coastal China. The data-driven 'Eastern diet' pattern emphasises vegetables, fruit, seafood, whole grains, nuts, dairy, eggs, freshwater fish, tubers, soy and mushrooms, with less refined rice and flour, red meat, fried food and alcohol. Over a mean 6.3-year follow-up, central obesity risk was about 17% lower and major cardiovascular events about 22% lower (36% in men). The study is observational."
+    },
+    {
+     "title_zh": "62 项 RCT 荟萃：不控热量，黏性膳食纤维仍让腰围缩约 0.63 厘米",
+     "title_en": "Meta-analysis of 62 RCTs: viscous fibre trims waist by about 0.63 cm without calorie restriction",
+     "url": "https://www.fmif.com.cn/h-nd-4510.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（营养学荟萃分析）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (nutrition meta-analysis)",
+     "date": "2026-12-20",
+     "summary_zh": "一项系统综述与荟萃分析整合62项随机对照试验、近3900名参与者：在不刻意控制热量前提下，每日额外补充黏性膳食纤维（燕麦、大麦、奇亚籽、魔芋、银耳等）平均减重约0.33公斤、BMI降0.28、腰围缩0.63厘米，干预超过8周效果更明显。作者认为幅度虽小，但说明纤维本身可减少内脏脂肪。",
+     "summary_en": "A systematic review and meta-analysis pooled 62 randomised controlled trials with nearly 3,900 participants: adding viscous dietary fibre (oats, barley, chia, konjac, silver ear fungus and similar) without deliberately cutting calories reduced weight by about 0.33 kg, BMI by 0.28 and waist circumference by 0.63 cm, with larger changes in trials longer than eight weeks. The authors say the effects are modest but suggest fibre itself can reduce visceral fat."
+    },
+    {
+     "title_zh": "4C 队列：海产品吃到每周约 200 克出现拐点，新发糖尿病风险明显下降",
+     "title_en": "4C cohort: seafood intake hits an inflection point near 200 g a week, with markedly lower new-onset diabetes risk",
+     "url": "https://www.fmif.com.cn/h-nd-4516.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（The Journal of Nutrition）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (The Journal of Nutrition)",
+     "date": "2026-12-20",
+     "summary_zh": "温州医科大学附属第一医院团队利用全国多中心4C队列分析：海产品摄入与新发糖尿病风险呈非线性关联，每周约200克是剂量反应曲线拐点，此前增加摄入风险明显下降、之后趋缓；较高摄入还与胰岛β细胞功能指标改善相关。研究为观察性，提示每周两三次鱼虾可作为落地做法，痛风或高尿酸者需个体化。",
+     "summary_en": "Using the nationwide multicentre 4C cohort, researchers at the First Affiliated Hospital of Wenzhou Medical University found a non-linear link between seafood intake and new-onset diabetes, with an inflection point around 200 g per week: risk fell clearly up to that level and plateaued beyond it. Higher intake also correlated with better beta-cell function indices. The study is observational; two to three fish or prawn meals a week is a practical takeaway, with individual advice for gout or high uric acid."
+    },
+    {
+     "title_zh": "《食欲》20 人交叉试验：高蛋白早餐让运动中脂肪燃烧更多、午餐少吃约 100 千卡",
+     "title_en": "Appetite crossover trial in 20 people: a high-protein breakfast boosts fat burning during exercise and cuts lunch by about 100 kcal",
+     "url": "https://news.qq.com/rain/a/20261220A078ET00",
+     "source_zh": "华盛顿邮报（Appetite，莱斯特大学）",
+     "source_en": "The Washington Post (Appetite, University of Leicester)",
+     "date": "2026-12-19",
+     "summary_zh": "英国莱斯特大学在《食欲》发表20人交叉试验：早餐蛋白供能68%对比碳水供能72%，运动前及中等强度骑行中脂肪氧化更多、胰岛素更低、抑制食欲激素升高，午餐少吃约100千卡、全天少吃近300千卡，饥饿感与运动动力无差别。样本小、周期短，研究者强调规律运动本身的获益远大于进餐顺序微调。",
+     "summary_en": "A 20-person crossover trial from the University of Leicester in Appetite compared a breakfast with 68% of energy from protein against one with 72% from carbohydrate: the protein-rich meal increased fat oxidation before and during moderate cycling, lowered insulin, raised satiety hormones, cut lunch intake by about 100 kcal and daily intake by nearly 300 kcal, with no difference in hunger or motivation. The study was small and short; the authors stress that regular exercise matters far more than tweaking meal composition."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "30 名 2 型糖尿病成人 12 周：每日 10000 IU 维 D 更快纠正缺乏，血糖未见额外改善",
+     "title_en": "12 weeks in 30 adults with type 2 diabetes: 10,000 IU vitamin D daily corrects deficiency faster but does not improve glucose",
+     "url": "https://www.fmif.com.cn/h-nd-4522.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（Int J Vitam Nutr Res）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (Int J Vitam Nutr Res)",
+     "date": "2026-12-20",
+     "summary_zh": "《国际维生素与营养研究杂志》刊出30名维生素D不足的2型糖尿病成人前瞻性研究，分别每日补充10000或960国际单位胆钙化醇12周：高剂量组25羟维生素D从17.2升至31.8纳克/毫升，低剂量组从18.5升至28.2，甲状旁腺激素由3.27降至2.76皮摩尔/升；糖化血红蛋白、空腹血糖与血钙血磷无显著变化。样本小且非严格随机。",
+     "summary_en": "A prospective study in the International Journal for Vitamin and Nutrition Research gave 30 adults with type 2 diabetes and low vitamin D either 10,000 or 960 IU cholecalciferol daily for 12 weeks. In the high-dose group 25(OH)D rose from 17.2 to 31.8 ng/mL versus 18.5 to 28.2 in the low-dose group, and parathyroid hormone fell from 3.27 to 2.76 pmol/L; HbA1c, fasting glucose, calcium and phosphate did not change significantly. The sample was small and not strictly randomised."
+    },
+    {
+     "title_zh": "美国天然产品协会成立 90 年：回顾与 FDA、州立法的博弈，行业路线出现分歧",
+     "title_en": "NPA at 90: reviewing battles with FDA and state legislation, as the industry splits over strategy",
+     "url": "https://www.nutraingredients.com/Article/2026/12/18/npa-at-90-why-the-fight-for-natural-products-starts-and-wins-with-us/",
+     "source_zh": "NutraIngredients（美国天然产品协会）",
+     "source_en": "NutraIngredients (Natural Products Association)",
+     "date": "2026-12-18",
+     "summary_zh": "美国天然产品协会（NPA）纪念成立90周年，回顾2026年与FDA的互动、对州级立法的抵制以及派往国会山的行业游说人数创纪录。文章指出行业出现路线分歧：一方主张接受新的监管授权再谈细节，另一方主张以科学和法律为依据守住权利。这是协会立场文章，反映美国膳食补充剂行业与监管的持续博弈。",
+     "summary_en": "The Natural Products Association (NPA) marked its 90th anniversary by reviewing its 2026 engagement with FDA, pushback against state legislation and a record number of industry advocates on Capitol Hill. The piece describes a strategic split: one camp favours accepting new regulatory authority and negotiating details, the other insists on defending rights grounded in science and law. It is an association position article reflecting the US supplement industry's continuing tug-of-war with regulators."
+    },
+    {
+     "title_zh": "Liquid I.V. 推出首款训练前补剂：补水品牌切入运动营养，明年 1 月进 Target",
+     "title_en": "Liquid I.V. launches first pre-workout supplement, moving a hydration brand into sports nutrition with Target to follow in January",
+     "url": "https://www.nutraingredients.com/Article/2026/12/18/lets-go-liquid-iv-makes-its-move-into-evolved-fitness-category/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-18",
+     "summary_zh": "联合利华旗下补水品牌 Liquid I.V. 于12月17日推出首款训练前补剂 Fitness Focus & Performance Workout Boost，先上线 TikTok Shop 与亚马逊，明年1月3日进入 Target 门店及线上。品牌委托调查显示，1031名美国成年人中94%认为健身可以融入日常，45%仍觉得自己不属于传统健身房；全球运动营养市场预计由40.8亿美元增长至60亿以上。",
+     "summary_en": "Unilever-owned hydration brand Liquid I.V. launched its first pre-workout supplement, Fitness Focus & Performance Workout Boost, on 17 December, first on TikTok Shop and Amazon, with Target stores and online to follow on 3 January. A brand-commissioned survey of 1,031 US adults found that 94% see fitness as part of everyday life while 45% still feel they do not belong in traditional gyms; the global sports nutrition market is projected to grow from $4.08bn to more than $6bn."
+    },
+    {
+     "title_zh": "综述 100 篇论文：「精准生物制剂」机制说得清，适用人群仍模糊",
+     "title_en": "Review of 100 papers: 'precision biotics' explain mechanisms but still blur who they work for",
+     "url": "https://www.nutraingredients.com/Article/2026/12/17/precision-biotics-have-a-precision-problem/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-17",
+     "summary_zh": "一篇综述了100篇已发表论文并结合 CPG Radar 消费者数据的分析指出，「精准生物制剂」把母乳低聚糖、乳铁蛋白、免疫球蛋白结合蛋白、乳脂肪球膜与工程化聚糖归为一类，设计逻辑强调给谁、在什么条件下起什么作用；但现有证据对机制描述精确、对适用人群与效果边界仍模糊。文章提示行业需补足人群分层与终点验证。",
+     "summary_en": "An analysis reviewing 100 published papers alongside CPG Radar consumer data notes that 'precision biotics' group human milk oligosaccharides, lactoferrin, immunoglobulin-binding proteins, milk fat globule membrane fractions and engineered glycans around a design logic of defined action, user and conditions. Yet the evidence is often precise about mechanism and vague about who benefits and where effects stop. The article urges the industry to strengthen population stratification and endpoint validation."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "新华社：中国成年居民健康生活方式与相关预防行动指南发布，8 维度 33 条推荐",
+     "title_en": "Xinhua: China releases action guideline on healthy lifestyles and prevention for adults, with 33 recommendations across eight domains",
+     "url": "https://news.yunnan.cn/system/2026/12/19/034225814.shtml",
+     "source_zh": "新华社（云南网转载）",
+     "source_en": "Xinhua (via Yunnan.cn)",
+     "date": "2026-12-19",
+     "summary_zh": "新华社报道，《中国成年居民健康生活方式与相关预防行动指南》12月19日在第六届中国健康生活方式医学大会上发布，围绕主动预防、风险防控、合理膳食、身体活动、健康体重、心理平衡、良好睡眠与社会联结8个维度给出33条正式推荐和5条良好实践声明，面向18岁以上一般人群，为居民自我管理与基层医务人员健康指导提供参照。",
+     "summary_en": "Xinhua reported that an action guideline on healthy lifestyles and related prevention for Chinese adults was released on 19 December at the sixth China Healthy Lifestyle Medicine Conference. Covering eight domains, including proactive prevention, risk control, balanced diet, physical activity, healthy weight, mental balance, good sleep and social connection, it offers 33 formal recommendations and five good-practice statements for people aged 18 and over, serving residents and primary-care clinicians."
+    },
+    {
+     "title_zh": "财政部、国家医保局：长护险补助资金「当年预拨+次年据实结算」，2026 年起下达",
+     "title_en": "Finance Ministry and NHSA: long-term care insurance subsidies paid in-year and settled the next year, starting in 2026",
+     "url": "https://news.yunnan.cn/system/2026/12/19/034225403.shtml",
+     "source_zh": "证券日报（云南网转载）",
+     "source_en": "Securities Daily (via Yunnan.cn)",
+     "date": "2026-12-19",
+     "summary_zh": "《证券日报》报道，财政部、国家医保局印发《中央财政城乡居民基本医疗保险和护理保险补助资金管理办法》，首次以专门办法明确中央财政对居民参加长期护理保险给予补助：资金采取「当年预拨+次年据实结算」，2026年开始下达，按政府补助与个人缴费约1:1确定共同补助规模，中央财政分档补助，基准费率0.15%。",
+     "summary_en": "Securities Daily reported that the Ministry of Finance and the National Healthcare Security Administration issued a management measure for central subsidies to urban and rural resident medical insurance and long-term care insurance. For the first time a dedicated rule specifies central subsidies for residents joining long-term care insurance: funds are advanced in-year and settled on actuals the next year, starting in 2026, with shared subsidy scale set at roughly 1:1 to individual contributions, tiered central subsidies and a 0.15% benchmark rate."
+    },
+    {
+     "title_zh": "健康报：攀枝花「两紧密一贯通」，四大城市医疗集团包联涉农县区",
+     "title_en": "Health News: Panzhihua links four city medical groups with rural counties under its 'two tight, one through' model",
+     "url": "https://www.jkb.com.cn/depth/2026/1218/516363.html",
+     "source_zh": "健康报",
+     "source_en": "Health News (China)",
+     "date": "2026-12-18",
+     "summary_zh": "《健康报》报道攀枝花市推进「两紧密一贯通」：市中心医院等四家牵头组建四大紧密型城市医疗集团，米易、盐边、仁和组建县域医共体，并由市中心医院、市中西医结合医院两家三甲医院包联三个涉农县区，受援县掌握下沉人员绩效评估与岗位调配权，以双向考核把帮扶双方绑成责任共同体，推动城乡整合型医疗服务。",
+     "summary_en": "Health News reported that Panzhihua is advancing a 'two tight, one through' model: four lead hospitals, including the city central hospital, head four tightly integrated urban medical groups, while Miyi, Yanbian and Renhe form county medical communities. Two tertiary hospitals pair with three rural counties and districts, which gain performance-evaluation and post-allocation authority over dispatched staff, with two-way assessment binding both sides into shared accountability for integrated urban-rural care."
+    },
+    {
+     "title_zh": "海南：外国人就医体检可停留最长 180 天，乐城前 11 月境外医疗旅游 1.36 万人次",
+     "title_en": "Hainan: foreigners seeking care can stay up to 180 days; Lecheng counted 13,591 overseas medical tourists in the first 11 months",
+     "url": "https://hi.people.com.cn/n2/2026/1219/c231190-41784007.html",
+     "source_zh": "人民网海南频道",
+     "source_en": "People's Daily Online Hainan",
+     "date": "2026-12-19",
+     "summary_zh": "海南12月19日发布会宣布，依托移民管理局出入境新政，外国人在博鳌乐城及指定国际医疗部门机构就医体检可办理最长180天停留证件，最多2名陪护随行。今年1—11月乐城接待医疗旅游109.40万人次，其中境外13591人次，同比增长49.68%与98.76%；全省44家医疗机构可提供国际医疗服务，4000余名护士签约互联网+护理。",
+     "summary_en": "A Hainan briefing on 19 December announced that under new immigration measures, foreigners seeking care or check-ups in Boao Lecheng and designated international medical departments can obtain stay permits of up to 180 days, with up to two escorts. From January to November, Lecheng received 1.094 million medical tourists, including 13,591 from overseas, up 49.68% and 98.76%; 44 institutions provincewide offer international medical services and over 4,000 nurses provide internet-plus nursing."
+    }
+   ]
+  }
+ ]
+}
