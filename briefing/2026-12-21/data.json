@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-21",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月15日 — 12月21日（最近 7 天）",
+ "range_en": "Dec 15 – Dec 21, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "扬州大学刘源团队 Cell Reports：睡眠剥夺经肠菌粪臭素促耐药质粒转移，辛酸钠可抑制",
+     "title_en": "Sleep deprivation promotes plasmid conjugation via gut-microbial skatole, and sodium caprylate counters it in mice",
+     "url": "https://m.thepaper.cn/newsDetail_forward_34743950",
+     "source_zh": "澎湃新闻·生命科学（Cell Reports）",
+     "source_en": "The Paper · Life Sciences (Cell Reports)",
+     "date": "2026-12-20",
+     "summary_zh": "扬州大学刘源团队用小鼠睡眠剥夺模型发现，持续干扰 72 小时使肠道耐药质粒接合转移频率显著升高，移植其菌群可使受体小鼠升高近 4 倍；色氨酸代谢物粪臭素在肠道积累，直接补充使转移增近 5 倍。机制上粪臭素结合 AstA、扰乱精氨酸—谷氨酸代谢与氧化还原稳态；50 μg/mL 辛酸钠可使转移降低约 3 倍。研究为小鼠与细菌实验，不能推论人类熬夜即致耐药扩散。",
+     "summary_en": "Using mouse sleep-deprivation models, Liu Yuan's team at Yangzhou University found that 72 hours of continuous sleep interference markedly raised gut conjugative plasmid transfer; transplanting the deprived microbiota into recipient mice increased transfer nearly fourfold. The tryptophan metabolite skatole accumulated in the gut and, when supplemented directly, boosted transfer nearly fivefold. Mechanistically skatole binds AstA and disturbs arginine-glutamate metabolism and redox balance; sodium caprylate at 50 μg/mL cut transfer by about threefold. This is mouse and bacterial work and does not show that human sleep loss drives resistance spread."
+    },
+    {
+     "title_zh": "浙中医大胡长锋团队 Gut Microbes：菌群次级胆汁酸不足加重狼疮，Th17/Treg 失衡",
+     "title_en": "Gut Microbes: lacking microbial secondary bile acids worsens lupus via Th17/Treg imbalance",
+     "url": "https://news.qq.com/rain/a/20261220A0DI1700",
+     "source_zh": "热心肠日报（Gut Microbes）",
+     "source_en": "China Gut Daily (Gut Microbes)",
+     "date": "2026-12-20",
+     "summary_zh": "浙江中医药大学鲁科达、胡长锋团队分析系统性红斑狼疮患者与 MRL/lpr 小鼠粪便，发现产次级胆汁酸的 Eggerthella lenta、Parabacteroides distasonis 及 3-oxoLCA、isoalloLCA 显著减少，羟类固醇脱氢酶基因转录下调。移植患者粪菌使受体小鼠自身抗体、尿蛋白与脾脏 Th17/Treg 比值升高；补充两种胆汁酸或联合定植两菌可减轻肾损伤，机制分别涉及抑制 RORγt 与上调 Foxp3。",
+     "summary_en": "Lu Keda and Hu Changfeng's team at Zhejiang Chinese Medical University analysed stool from lupus patients and MRL/lpr mice and found fewer bile-acid producers such as Eggerthella lenta and Parabacteroides distasonis and lower 3-oxoLCA and isoalloLCA, with down-regulated hydroxysteroid dehydrogenase genes. Transplanting patient microbiota raised autoantibodies, urinary protein and the splenic Th17/Treg ratio in recipient mice; giving either bile acid or co-colonising the two species eased kidney injury, acting through RORγt suppression and Foxp3 up-regulation respectively."
+    },
+    {
+     "title_zh": "南医大三附院汤黎明团队 Cell Rep Med：194 例缩胃术后菌群分阶段重塑，术前多组学可预测减重",
+     "title_en": "Cell Reports Medicine: staged microbiome remodelling after sleeve gastrectomy in 194 patients, with pre-operative multi-omics predicting weight loss",
+     "url": "https://news.qq.com/rain/a/20261220A0DJDE00",
+     "source_zh": "热心肠日报（Cell Reports Medicine）",
+     "source_en": "China Gut Daily (Cell Reports Medicine)",
+     "date": "2026-12-20",
+     "summary_zh": "南京医科大学第三附属医院汤黎明团队联合陈连民、孔祥清，对 194 例袖状胃切除患者术前及术后 1、3、6、12 个月随访，整合粪便宏基因组与粪便、血清代谢组。术后 6 个月 BMI 平均降约 27%，50 项临床指标改善；菌群多样性升高、个体差异收敛，厚壁菌门/拟杆菌门比值下降。术后 1 个月牛磺酸、3 个月多胺、6 个月牛磺胆酸等可能分段介导代谢改善；基线多组学预测术后 BMI 轨迹优于单一维度，属关联证据。",
+     "summary_en": "Tang Liming's team at the Third Affiliated Hospital of Nanjing Medical University, with Chen Lianmin and Kong Xiangqing, followed 194 sleeve-gastrectomy patients before and at 1, 3, 6 and 12 months after surgery, combining faecal metagenomics with faecal and serum metabolomics. BMI fell about 27% by six months and 50 clinical markers improved; microbial diversity rose while between-person differences narrowed and the Firmicutes/Bacteroidetes ratio declined. Taurine at one month, polyamines at three and taurocholate at six may mediate metabolic gains in stages; baseline multi-omics predicted BMI trajectories better than any single layer, though the evidence is associative."
+    },
+    {
+     "title_zh": "动物双歧杆菌 A6 经胆汁酸–FGF15 轴缓解地塞米松肌萎缩，握力与瘦体重回升",
+     "title_en": "Bifidobacterium animalis A6 eases dexamethasone-induced muscle atrophy via bile acid-FGF15 signalling in mice",
+     "url": "https://www.ebiotrade.com/newsf/2026-12/20261220083443246.htm",
+     "source_zh": "生物通（Foods）",
+     "source_en": "BioToday (Foods)",
+     "date": "2026-12-20",
+     "summary_zh": "研究给地塞米松肌肉萎缩小鼠灌胃动物双歧杆菌 A6 四周，发现 A6 提高瘦体重比例、后肢肌肉质量、肌纤维横截面积与握力，MAFbx 与 MuRF1 表达分别降低 38.78% 和 38.25%，并重塑肠道菌群与结肠胆汁酸谱、升高循环 FGF15。体外 FGF15 使 ERK 磷酸化比值升 79.13%、FoxO3a 降 24.69%，减轻肌管萎缩；菌群与通路的因果仍需清除菌群和粪菌移植验证。",
+     "summary_en": "Mice with dexamethasone-induced muscle wasting received Bifidobacterium animalis A6 by gavage for four weeks. A6 improved lean-mass proportion, hind-limb muscle mass, fibre cross-sectional area and grip strength, lowered MAFbx and MuRF1 expression by 38.78% and 38.25%, reshaped gut microbiota and colonic bile acids and raised circulating FGF15. In C2C12 myotubes FGF15 raised the p-ERK/ERK ratio by 79.13% and cut FoxO3a by 24.69%, easing atrophy. Causal proof for the microbiome and pathway still requires depletion and faecal transplant experiments."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "复旦许智祥团队：胶质细胞 Fatp1 摄取 CDCA 促脑衰老，降低表达延长果蝇寿命",
+     "title_en": "Fudan team: glial Fatp1-driven CDCA uptake drives brain ageing, and lowering it extends fly lifespan",
+     "url": "https://www.163.com/dy/article/LELKVSCJ0532BT7X.html",
+     "source_zh": "BioArt（Cell Chemical Biology / Journal of Genetics and Genomics）",
+     "source_en": "BioArt (Cell Chemical Biology / Journal of Genetics and Genomics)",
+     "date": "2026-12-18",
+     "summary_zh": "复旦大学许智祥、盛李宏团队发现，老龄果蝇大脑中鹅去氧胆酸（CDCA）升高，脂肪体 Cyp6w1 参与其代谢，鞘胶质细胞脂肪酸转运蛋白 Fatp1 随衰老上调并介导 CDCA 入脑。降低胶质细胞 Fatp1 可减少 CDCA 积累、减弱 STAT 信号，缓解衰老表型并延长寿命、改善运动与嗅觉，阿尔茨海默病模型果蝇同样受益；哺乳动物细胞提示 CDCA 与 mTOR/STAT3 有关。另一篇 JGG 研究显示脂滴蛋白经 GAF 影响年龄依赖转录。",
+     "summary_en": "Xu Zhixiang and Sheng Lihong's team at Fudan University found that chenodeoxycholic acid (CDCA) rises in aged fly brains, with fat-body Cyp6w1 involved in its metabolism and glial fatty-acid transport protein Fatp1 rising with age and mediating CDCA entry. Lowering glial Fatp1 reduced CDCA accumulation and STAT signalling, eased ageing phenotypes, extended lifespan and improved movement and smell; Alzheimer's-model flies also benefited. Mammalian cells link CDCA to mTOR/STAT3. A companion JGG paper ties lipid-droplet proteins to age-dependent transcription through GAF."
+    },
+    {
+     "title_zh": "中科院昆明动物所王国栋团队 Aging Cell：18 只老年警犬比较三种抗衰干预，均指向免疫衰老衰减",
+     "title_en": "Aging Cell: cMSCs, NMN and rapamycin converge on immune-senescence attenuation in 18 aged retired police dogs",
+     "url": "https://www.163.com/dy/article/LEH4G86S0532HZIO.html",
+     "source_zh": "BioArtMED（Aging Cell）",
+     "source_en": "BioArtMED (Aging Cell)",
+     "date": "2026-12-19",
+     "summary_zh": "中科院昆明动物研究所王国栋团队联合公安部昆明警犬基地，以 18 只平均约 9 岁（约相当于人 65 岁）的退役老年警犬为对象，比较犬间充质干细胞、NMN 与雷帕霉素的转录组响应。三种干预通路与人类抗衰通路高度保守：干细胞偏细胞周期与造血，NMN 偏能量代谢与免疫，雷帕霉素偏免疫与 DNA 修复；三者共同下调 IL-6、TNF-α 并汇聚于免疫衰老衰减，筛选出 CCRL2、TOX、PYCR1、NRG2 候选标志基因。",
+     "summary_en": "Wang Guodong's team at the Kunming Institute of Zoology, with the Kunming police dog base, compared transcriptomic responses to canine mesenchymal stem cells, NMN and rapamycin in 18 retired police dogs aged about nine years, roughly 65 in human terms. The pathways involved were highly conserved with human anti-ageing pathways: stem cells centred on cell cycle and haematopoiesis, NMN on energy metabolism and immunity, rapamycin on immunity and DNA repair. All three lowered IL-6 and TNF-alpha and converged on attenuated immunosenescence, highlighting CCRL2, TOX, PYCR1 and NRG2 as candidate markers."
+    },
+    {
+     "title_zh": "中国人群脑库表观基因组：脑与血年龄甲基化差异明显，脑时钟误差 4.57 岁",
+     "title_en": "Chinese brain-bank epigenome: brain and blood methylation ages diverge, with a brain clock error of 4.57 years",
+     "url": "https://www.fmif.com.cn/h-nd-4617.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-21",
+     "summary_zh": "一项基于中国人群脑组织库的前额叶皮层研究显示，近三分之一检测位点随年龄显著甲基化变化，999 个为脑特异；脑组织变化与欧洲人群一致性较高，但与外周血图谱差异明显，提示抽血未必反映脑内变化。团队建立中国人脑甲基化时钟，独立验证相关系数 0.95、均方根误差 4.57 岁，并找出 899 个与 AD 病理相关位点，610 个为此前欧洲分析未见。脑组织结果不等同于血液检测性能。",
+     "summary_en": "A genome-wide epigenome study of prefrontal cortex from a Chinese brain bank found that nearly one-third of tested sites changed methylation significantly with age, 999 of them brain-specific. Age-related brain changes largely agreed with European cohorts but differed clearly from peripheral blood, suggesting blood tests may not mirror the brain. The team built a Chinese brain methylation ageing clock with a validation correlation of 0.95 and root-mean-square error of 4.57 years, and identified 899 sites linked to Alzheimer's pathology, 610 not seen in earlier European analyses. Brain-tissue performance cannot be equated with a blood test."
+    },
+    {
+     "title_zh": "Nature Communications：热量限制经去泛素化酶 USP42 稳定卵母细胞蛋白组，延长雌鼠生殖寿命",
+     "title_en": "Nature Communications: caloric restriction extends reproductive lifespan via USP42-mediated proteome remodelling in oocytes",
+     "url": "https://www.ebiotrade.com/newsf/2026-12/20261221000608660.htm",
+     "source_zh": "生物通（Nature Communications）",
+     "source_en": "BioToday (Nature Communications)",
+     "date": "2026-12-21",
+     "summary_zh": "研究在小鼠中发现，热量限制可延长雌性生殖寿命并维持卵母细胞质量，多组学显示热量限制诱导代谢、减数分裂与结构蛋白积累，使卵母细胞代谢和 DNA 甲基化状态更年轻。蛋白富集并非翻译增加，而是去泛素化酶上调、削弱泛素—蛋白酶体降解；过表达 USP42 可稳定减数分裂装置关键调控因子，部分重现热量限制获益。结论来自雌鼠，尚需证明能否转化到人类生殖衰老。",
+     "summary_en": "In mice, caloric restriction extended female reproductive lifespan while preserving oocyte quality. Multi-omics showed accumulation of metabolic, meiotic and structural proteins, leaving oocytes in a younger metabolic and DNA-methylation state. The protein build-up came not from higher translation but from up-regulated deubiquitinases that weaken ubiquitin-proteasome degradation; over-expressing USP42 stabilised key meiotic machinery and partly reproduced the benefits. The findings are in female mice and still need to be shown relevant to human reproductive ageing."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "EHJ：20.3 万美国人三队列，植物性饮食「吃什么」比「超加工与否」更决定心血管风险",
+     "title_en": "EHJ: in 203,275 US adults, plant-food quality rather than ultra-processing status drives cardiometabolic risk",
+     "url": "https://news.qq.com/rain/a/20261220A0DCNQ00",
+     "source_zh": "热心肠日报（European Heart Journal）",
+     "source_en": "China Gut Daily (European Heart Journal)",
+     "date": "2026-12-20",
+     "summary_zh": "哈佛大学孙祺团队纳入美国三项前瞻队列 203,275 人，按饮食质量与超加工比例构建 6 种植物性饮食指数，记录 26,209 例心血管病、21,006 例 2 型糖尿病与 55,493 例死亡。健康植物性饮食指数每升 10 分，心血管病风险降 9%；最高对最低五分位 2 型糖尿病风险降 33%–34%，死亡风险 HR 0.89–0.93。不健康植物性饮食（精制谷物、含糖饮料、油炸土豆）即使少加工也升高风险。属观察性研究，提示重点在食物类别而非加工标签。",
+     "summary_en": "Harvard's Sun Qi team studied 203,275 participants in three US prospective cohorts, building six plant-based diet indices that crossed diet quality with ultra-processed food content, and recorded 26,209 cardiovascular events, 21,006 type 2 diabetes cases and 55,493 deaths. Each 10-point rise in the healthy plant-based index was linked to 9% lower cardiovascular risk; top versus bottom quintiles had 33-34% lower diabetes risk and mortality HRs of 0.89-0.93. Unhealthy plant-based diets rich in refined grains, sugary drinks and fried potatoes raised risk even when less processed. The study is observational and points to food choices rather than processing labels."
+    },
+    {
+     "title_zh": "Nature Metabolism：n-3 脂肪酸经 NRF2 护住树突状细胞，抑制铁死亡并增效免疫治疗",
+     "title_en": "Nature Metabolism: n-3 fatty acids protect dendritic cells via NRF2, blocking ferroptosis and boosting immunotherapy",
+     "url": "https://news.qq.com/rain/a/20261220A0DDTN00",
+     "source_zh": "热心肠日报（Nature Metabolism）",
+     "source_en": "China Gut Daily (Nature Metabolism)",
+     "date": "2026-12-20",
+     "summary_zh": "康奈尔大学 Juan R Cubillos-Ruiz 团队给小鼠喂食等热量、富含 n-3（鱼油）或 n-6（玉米油）的饲料 9–12 周：n-3 组树突状细胞 NRF2 核转位与谷胱甘肽升高，抑制脂质过氧化与铁死亡，抗原呈递和 T 细胞启动更强。卵巢癌模型中，n-3 组骨髓来源树突状细胞回输使中位生存 92 天对 45.5 天，并增强 PD-1 阻断疗效；敲除 Nfe2l2 则优势消失。属小鼠临床前研究，人群需考虑 FADS 等基因差异。",
+     "summary_en": "Juan R Cubillos-Ruiz's team at Cornell fed mice isocaloric diets rich in n-3 (fish oil) or n-6 (corn oil) fats for 9-12 weeks. In the n-3 group, dendritic cells showed more NRF2 nuclear translocation and glutathione, less lipid peroxidation and ferroptosis, and stronger antigen presentation and T-cell priming. In an ovarian cancer model, n-3 bone-marrow dendritic cells given after cisplatin extended median survival to 92 versus 45.5 days and improved PD-1 blockade; deleting Nfe2l2 abolished the advantage. This is preclinical mouse work, and human responses may vary with genes such as FADS."
+    },
+    {
+     "title_zh": "9.35 万糖尿病患者：内脏脂肪面积每增一个四分位，糖尿病肾病风险升 8%",
+     "title_en": "93,532 patients with diabetes: each quartile of visceral fat area linked to 8% higher diabetic kidney disease risk",
+     "url": "https://www.fmif.com.cn/h-nd-4609.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（MMC / ChinaMAP）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (MMC / ChinaMAP)",
+     "date": "2026-12-21",
+     "summary_zh": "基于全国 640 个中心、93,532 例基线无糖尿病肾病的成年糖尿病患者，中位随访 18.4 个月新发 27,486 例（29.4%）。生物电阻抗测得内脏脂肪面积每增加一个四分位（约 52 cm²），发生风险比 1.08；男性呈 U 形关联，肥胖女性在较低内脏脂肪水平即风险升高。研究为观察性、随访不足 2 年、BIA 测量有误差，提示应结合腰围、尿白蛋白与 eGFR 进行风险分层。",
+     "summary_en": "Across 640 centres in China, 93,532 adults with diabetes and no baseline diabetic kidney disease were followed for a median 18.4 months, during which 27,486 (29.4%) developed it. Each quartile increase in bioelectrical-impedance visceral fat area, about 52 square centimetres, carried an adjusted hazard ratio of 1.08; men showed a U-shaped association and women with obesity had higher risk at lower visceral fat levels. The study is observational, follow-up was under two years and impedance measurement is imprecise, so the authors advise combining waist circumference, urinary albumin and eGFR for risk stratification."
+    },
+    {
+     "title_zh": "The Journal of Nutrition：孕前超重女性 12 周膳食减重，断奶后体脂与炎症仍受益",
+     "title_en": "The Journal of Nutrition: a 12-week dietary weight-loss programme in women with overweight still benefits body fat and inflammation after weaning",
+     "url": "https://www.ebiotrade.com/newsf/2026-12/20261221000618673.htm",
+     "source_zh": "生物通（The Journal of Nutrition）",
+     "source_en": "BioToday (The Journal of Nutrition)",
+     "date": "2026-12-21",
+     "summary_zh": "挪威 EVA 试验以 2×2 析因随机设计纳入 156 名孕前 BMI 25–35 的女性，比较母乳喂养促进、12 周膳食减重（约 500 kcal/日缺口）、两者联合与常规照护。断奶后中位产后 15.8 个月，膳食组体重低 2.8 kg、体脂率低 2.7 个百分点、hs-CRP 低 46%，空腹血糖与胰岛素短期获益未维持；母乳喂养促进未延长哺乳时长。ITT 分析体重效应减弱，且多重比较未校正。",
+     "summary_en": "Norway's EVA trial randomised 156 women with pre-pregnancy BMI 25-35 in a 2x2 factorial design to breastfeeding promotion, a 12-week dietary weight-loss programme with roughly a 500 kcal daily deficit, both, or usual care. At a median 15.8 months after delivery and 1.6 months after weaning, the diet group weighed 2.8 kg less, had 2.7 percentage points less body fat and 46% lower hs-CRP; short-term glucose and insulin gains were not sustained, and breastfeeding promotion did not lengthen lactation. In intention-to-treat analysis the weight effect weakened, and tests were not adjusted for multiple comparisons."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "市场监管总局发布鱼油类保健食品消费提示：认准蓝帽子，警惕「溶栓、替代他汀」话术",
+     "title_en": "China SAMR issues consumer notice on fish-oil supplements: check the blue-hat mark and beware clot-busting or statin-replacement claims",
+     "url": "https://news.qq.com/rain/a/20261220A0DJFU00",
+     "source_zh": "腾讯新闻（市场监管总局）",
+     "source_en": "Tencent News (SAMR)",
+     "date": "2026-12-20",
+     "summary_zh": "市场监管总局提示：鱼油已纳入保健食品原料目录，单方鱼油可依法备案，标签应标示 EPA+DHA 含量，功能声称限于「有助于维持血脂健康水平」「辅助改善记忆」等；没有蓝帽子的鱼油软糖、凝胶糖果属普通食品，不得宣称保健功能。应警惕「清除血管垃圾」「溶解血栓」「替代他汀」「降三高」等表述，不要因「进口高浓度」自行加量或叠加多款鱼油；选购看 EPA+DHA 实际含量而非胶囊大小。",
+     "summary_en": "China's market regulator advises that fish oil is on the permitted raw-material list for health foods, single-ingredient products can be filed accordingly, labels must state EPA plus DHA content, and permitted claims are limited to maintaining healthy blood lipids and supporting memory. Fish-oil gummies or gels without the blue-hat health-food mark are ordinary foods and may not claim health benefits. It warns against claims of clearing vascular debris, dissolving clots, replacing statins or lowering the three highs, urges against self-escalating doses or stacking products, and says the actual EPA plus DHA content matters more than capsule size."
+    },
+    {
+     "title_zh": "Spate 2027 内服美容预测：谷胱甘肽热度涨 120.5%，泛抗衰补剂降 7%",
+     "title_en": "Spate 2027 beauty-from-within forecast: glutathione interest up 120.5%, generic anti-ageing supplements down 7%",
+     "url": "https://www.nutraingredients.com/Article/2026/12/17/spate-forecasts-beauty-from-within-supplement-trends-for-2027/",
+     "source_zh": "NutraIngredients（Spate）",
+     "source_en": "NutraIngredients (Spate)",
+     "date": "2026-12-17",
+     "summary_zh": "基于 2025 年 10 月至 2026 年 9 月美国 Google、TikTok、Instagram 数据，Spate 年度报告显示：泛抗衰补剂热度降 7%，而谷胱甘肽补剂热度升 120.5%，生物素、玻尿酸、胶原分别升 64.3%、42%、31.6%；头发增长补充剂升 47%，头发/皮肤/指甲软糖升 62.6%。皮肤微生态概念热度降 34.7%，但「皮肤屏障修护」升 49.1%，皮肤益生菌搜索量升 1131.8%（低基数）。报告称消费者从笼统抗衰转向可感知的单成分与明确功效，品牌需把社媒热度转成实际购买。",
+     "summary_en": "Drawing on US Google, TikTok and Instagram data from October 2025 to September 2026, Spate's annual report found generic anti-ageing supplements down 7% in popularity while glutathione supplements rose 120.5%, biotin 64.3%, hyaluronic acid 42% and collagen 31.6%. Hair-growth supplements grew 47% and hair, skin and nail gummies 62.6%. The skin-microbiome concept fell 34.7%, yet skin-barrier repair rose 49.1% and searches for skin-health probiotics jumped 1,131.8% from a small base."
+    },
+    {
+     "title_zh": "麒麟投资爱尔兰呼气检测公司 FoodMarble：用肠道气体追踪 GLP-1 副作用与个体化菌群方案",
+     "title_en": "Kirin invests in Ireland's FoodMarble: breath testing to track GLP-1 side effects and personalise microbiome protocols",
+     "url": "https://www.nutraingredients.com/Article/2026/12/17/kirin-invests-irish-digestive-breath-tester-maker/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-17",
+     "summary_zh": "麒麟控股通过 Kirin Ventures 参与爱尔兰 FoodMarble 790 万欧元 A 轮融资，后者生产便携呼气检测仪，测量肠道微生物发酵产生的氢与甲烷，配合 App 关联饮食与症状。资金用于美国团队扩张、传感与 AI 平台及临床研究，包括 GLP-1 用药者与个体化菌群方案；公司称 GLP-1 起始者呼气标志物模式出现明显变化，早期研究还提示部分标志物与细胞衰老相关。",
+     "summary_en": "Kirin Holdings, through Kirin Ventures, joined a 7.9 million euro Series A for Dublin-based FoodMarble, which makes a handheld breath tester measuring hydrogen and methane from gut microbial fermentation and pairs it with an app linking diet to symptoms. The funds will go to US expansion, sensing and AI capability, and clinical work including GLP-1 users and personalised microbiome protocols. FoodMarble says breath-marker patterns shift sharply when people start GLP-1 drugs, and early work hints some markers track cellular ageing."
+    },
+    {
+     "title_zh": "抖音《全球购营养保健品行业内容场管理规范》征求意见：NMN、NR、雌马酚等拟受限",
+     "title_en": "Douyin drafts content rules for cross-border nutrition supplements, proposing restrictions on NMN, NR, equol and more",
+     "url": "https://www.stcn.com/article/detail/4388778.html",
+     "source_zh": "证券时报网（人民财讯）／东吴证券",
+     "source_en": "Securities Times (People's Finance) / Soochow Securities",
+     "date": "2026-12-21",
+     "summary_zh": "抖音电商就《全球购营养保健品行业内容场管理规范》公开征求意见。若羽臣 12 月 20 日回应称，监管对保健品虚假宣传、违规添加与食品安全持续从严，平台此举属正常治理，公司已预判大贸与跨境成分趋同化管理趋势。据东吴证券解读，NMN、NR、雌马酚、亚精胺、非瑟酮、硫辛酸、MSM 等拟列入管控清单，不得进入精选联盟和直播间购物车，限制集中于抖音直播间而非全渠道禁售，规则尚未落地。",
+     "summary_en": "Douyin E-commerce has opened consultation on content rules for cross-border nutrition supplements. Ruoyuchen said on December 20 that tighter enforcement on supplement claims, illegal additives and food safety makes the platform move a normal governance step, and that it had anticipated convergence between domestic and cross-border ingredient rules. Soochow Securities reads the draft as placing NMN, NR, equol, spermidine, fisetin, lipoic acid and MSM on a control list barred from the affiliate alliance and livestream shopping carts. Limits apply to Douyin livestreams rather than a full sales ban, and the rules are not final."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "《国家基层糖尿病防治管理手册（2026）》发布：≥35 岁建议每年筛查，HbA1c 目标分层",
+     "title_en": "China releases 2026 national primary-care diabetes manual: annual screening from age 35, tiered HbA1c targets",
+     "url": "https://news.qq.com/rain/a/20261220A0CH6N00",
+     "source_zh": "腾讯新闻（中华内科杂志）",
+     "source_en": "Tencent News (Chinese Journal of Internal Medicine)",
+     "date": "2026-12-20",
+     "summary_zh": "基本公共卫生服务项目基层糖尿病防治管理办公室与中华医学会糖尿病学分会制定、贾伟平任通信作者，刊于《中华内科杂志》。手册列出 15 项高危因素，建议 ≥35 岁等高危人群每年至少测 1 次空腹血糖；毛细血管血糖仅用于初筛，诊断须靠静脉血浆葡萄糖。多数成人 HbA1c 目标 <7.0%，老年按健康状况分 <7.5%、<8.0%、<8.5%；并给出主食定量、每周约 150 分钟有氧加 2–3 次抗阻、减重 5% 等生活处方。",
+     "summary_en": "Prepared by the primary-care diabetes office under China's basic public health programme with the Chinese Diabetes Society and published in the Chinese Journal of Internal Medicine, with Jia Weiping as corresponding author, the manual lists 15 high-risk factors and advises adults aged 35 or older in those groups to have fasting glucose measured at least once a year. Capillary glucose is for initial screening only; diagnosis needs venous plasma glucose. Most adults should target HbA1c below 7.0%, with older patients tiered at 7.5%, 8.0% or 8.5% by health status, alongside portion-controlled staples, about 150 minutes of aerobic activity plus two to three resistance sessions weekly, and 5% weight loss."
+    },
+    {
+     "title_zh": "北京建成老年护理中心 47 家、安宁疗护中心 31 家，老年友善医疗机构 692 家",
+     "title_en": "Beijing has built 47 geriatric care centres, 31 hospice centres and 692 age-friendly medical institutions",
+     "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261220_5004731.html",
+     "source_zh": "首都之窗（北京市卫健委）",
+     "source_en": "Beijing Municipal Government Portal (Beijing Health Commission)",
+     "date": "2026-12-20",
+     "summary_zh": "北京市卫健委数据：全市推动 19 家公立医疗机构转型康复，建成老年护理中心 47 家、安宁疗护中心（病区）31 家、医养结合机构 205 家，实现区级覆盖；老年友善医疗机构 692 家，二级及以上公立综合医院设老年医学科占比超 90%。对签约老人落实医事服务费减免、长期处方、缺药登记；以 3.2 万名建立家庭养老床位的失能老人为重点补齐居家服务；每年为 65 岁以上常住老人免费体检。",
+     "summary_en": "According to the Beijing Health Commission, 19 public hospitals have converted part of their services to rehabilitation, and the city has 47 geriatric care centres, 31 hospice centres or wards and 205 integrated medical-and-elderly-care institutions, covering every district. There are 692 age-friendly medical institutions, and more than 90% of public general hospitals at grade two or above run geriatrics departments. Older residents who have signed with family doctors get fee waivers, long prescriptions and medicine-registration support; home services target 32,000 disabled older people with family elder-care beds, and residents aged 65 or above get an annual free check-up."
+    },
+    {
+     "title_zh": "杭州「家医有约」：190 万人添加家庭医生，家庭病床超 1 万张",
+     "title_en": "Hangzhou's Family Doctor Appointment platform connects 1.9 million residents and over 10,000 home beds",
+     "url": "https://life.gmw.cn/2026-12/21/content_39162875.htm",
+     "source_zh": "光明网（杭州市卫健委）",
+     "source_en": "Guangming Online (Hangzhou Health Commission)",
+     "date": "2026-12-21",
+     "summary_zh": "杭州依托「家医有约」平台把互联网医院、双向转诊、门诊与健康档案打通，居民微信即可联系签约医生。全市 190 万人已添加家庭医生为「好友」，互动消息超 8246 万条；今年线上加线下服务签约居民 490.67 万人，建立家庭病床超 1 万张，平台累计上门服务超 3.5 万人次，西湖区日均咨询超 3.1 万条。配套「安诊儿」提供挂号、缴费、查报告等全程服务，该模式已推广至多地。",
+     "summary_en": "Hangzhou's Family Doctor Appointment platform links internet hospitals, two-way referrals, clinics and health records, letting residents reach their contracted doctor through WeChat. Across the city 1.9 million people have added a family doctor as a contact and exchanged more than 82.46 million messages; this year 4.9067 million residents were served online and offline, over 10,000 home hospital beds were set up, and the platform has made more than 35,000 home visits, with over 31,000 inquiries a day in Xihu district alone. A companion app handles registration, payment and reports, and the model has spread to other regions."
+    },
+    {
+     "title_zh": "河南郏县慢病智慧管理：3.9 万患者规范化管理，高血压、糖尿病规范管理率 87% 以上",
+     "title_en": "Henan's Jiaxian County: smart chronic-disease management covers 39,000 patients, with hypertension and diabetes control rates above 87%",
+     "url": "https://dzb.henandaily.cn/html5/2026-12/21/content_17_1825134.htm",
+     "source_zh": "河南日报",
+     "source_en": "Henan Daily",
+     "date": "2026-12-21",
+     "summary_zh": "郏县以数字化搭建慢病智慧管理系统，依托大数据与 AI 自动筛查高血压、糖尿病、慢阻肺高危人群并分级建档；县乡村分设慢病管理中心、工作站、服务点，对患者实行红黄绿三色动态管控与「一人一治疗方案」。全县规范化管理慢病患者 3.9 万人，高血压、糖尿病规范管理率分别达 87.87%、87.2%，重点人群签约 21.33 万人、覆盖率 98.47%；2025 年高血压、糖尿病住院人数较 2020 年分别下降 39.09%、15.83%。",
+     "summary_en": "Jiaxian County in Henan has built a digital chronic-disease system that uses big data and AI to flag people at high risk of hypertension, diabetes and COPD and assign risk-graded records. County, township and village levels host management centres, workstations and service points, applying red, amber and green labels plus an individual treatment and follow-up plan. The county manages 39,000 patients routinely, with standardised management rates of 87.87% for hypertension and 87.2% for diabetes, and 213,300 key-group residents signed with a team, a 98.47% coverage rate. In 2025 hypertension admissions fell 39.09% and diabetes admissions 15.83% versus 2020."
+    }
+   ]
+  }
+ ]
+}
