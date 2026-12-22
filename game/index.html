@@ -95,14 +95,24 @@
       <div class="card daily" id="daily"></div>
 
       <div class="card" id="records">
-        <h3>最佳成绩</h3>
+        <div class="records-top">
+          <h3>最佳成绩</h3>
+          <button class="player-chip" id="playerChip" title="点击修改玩家名字">
+            <span class="sync-dot off" id="syncDot"></span><span id="playerName">玩家</span>
+          </button>
+        </div>
         <div id="recordList"></div>
+      </div>
+
+      <div class="card" id="historyCard">
+        <h3>最近战绩</h3>
+        <div id="historyList"></div>
       </div>
     </aside>
   </main>
 
   <footer class="footer">
-    <span>数独 · 无需注册，进度只存在你的浏览器里。</span>
+    <span>数独 · 成绩按玩家存在服务器上，换设备也在。</span>
     <span>made by <a href="https://www.54hrm.com">54hrm.com</a></span>
   </footer>
 </div>

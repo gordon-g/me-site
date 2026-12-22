@@ -23,6 +23,21 @@
   store.best = store.best || {};
   store.daily = store.daily || {};
   store.stats = store.stats || { games: 0, wins: 0, seconds: 0 };
+  store.history = Array.isArray(store.history) ? store.history : [];
+
+  // 玩家身份：匿名 id 存本机，服务器按 id 各存一份记录
+  function newPlayerId() {
+    const chars = 'abcdefghjkmnpqrstuvwxyz23456789';
+    const buf = new Uint8Array(12);
+    if (window.crypto && crypto.getRandomValues) crypto.getRandomValues(buf);
+    else for (let i = 0; i < 12; i++) buf[i] = Math.floor(Math.random() * 256);
+    let id = '';
+    for (let i = 0; i < 12; i++) id += chars[buf[i] % chars.length];
+    return id;
+  }
+  store.player = store.player || {};
+  if (!store.player.id) store.player.id = newPlayerId();
+  if (!store.player.name) store.player.name = '玩家 ' + store.player.id.slice(-4).toUpperCase();
 
   // 旧版本的成绩没有尺寸前缀，默认归入 9 宫
   Object.keys(store.best).forEach((k) => {
@@ -40,13 +55,186 @@
     try {
       const payload = {
         settings,
+        player: store.player,
         best: store.best,
         daily: store.daily,
         stats: store.stats,
+        history: store.history,
         save: serialize()
       };
       localStorage.setItem(KEY, JSON.stringify(payload));
     } catch (e) { /* 隐私模式下忽略 */ }
+  }
+
+  // ---------------- 云端记录（按玩家 id 存服务器） ----------------
+  let syncing = false;
+  let syncOk = null; // null 未同步 / true 已同步 / false 离线
+
+  function setSync(ok) {
+    syncOk = ok;
+    const el = $('syncDot');
+    if (!el) return;
+    el.className = 'sync-dot ' + (ok ? 'ok' : 'off');
+    el.title = ok ? '记录已保存到服务器' : '离线中，记录先存在本机';
+  }
+
+  function apiUrl() {
+    return '/api/player/' + encodeURIComponent(store.player.id);
+  }
+
+  function mergeBestMap(local, remote) {
+    const out = Object.assign({}, local || {});
+    Object.keys(remote || {}).forEach((k) => {
+      const r = remote[k], l = out[k];
+      if (!r || typeof r.time !== 'number') return;
+      if (!l || r.time < l.time) out[k] = r;
+    });
+    return out;
+  }
+
+  function mergeStats(local, remote) {
+    const l = local || {}, r = remote || {};
+    return {
+      games: Math.max(l.games || 0, r.games || 0),
+      wins: Math.max(l.wins || 0, r.wins || 0),
+      seconds: Math.max(l.seconds || 0, r.seconds || 0)
+    };
+  }
+
+  function mergeHistory(local, remote) {
+    const map = {};
+    (remote || []).concat(local || []).forEach((h) => {
+      if (!h || !h.t) return;
+      map[h.t + '|' + h.size + '|' + h.level + '|' + h.time] = h;
+    });
+    return Object.values(map).sort((a, b) => b.t - a.t).slice(0, 40);
+  }
+
+  function pushRecords() {
+    let body;
+    try {
+      body = JSON.stringify({
+        name: store.player.name,
+        best: store.best,
+        daily: store.daily,
+        stats: store.stats,
+        history: store.history
+      });
+    } catch (e) { return Promise.resolve(false); }
+    return fetch(apiUrl(), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body
+    }).then((r) => {
+      if (!r.ok) throw new Error('http ' + r.status);
+      return r.json();
+    }).then(() => { setSync(true); return true; })
+      .catch(() => { setSync(false); return false; });
+  }
+
+  function pullRecords() {
+    return fetch(apiUrl(), { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (!data || !data.player) return null;
+        const p = data.player;
+        store.best = mergeBestMap(store.best, p.best);
+        store.daily = mergeBestMap(store.daily, p.daily);
+        store.stats = mergeStats(store.stats, p.stats);
+        store.history = mergeHistory(store.history, p.history);
+        if (p.name) store.player.name = p.name;
+        setSync(true);
+        return p;
+      })
+      .catch(() => { setSync(false); return null; });
+  }
+
+  function syncCloud() {
+    if (syncing) return Promise.resolve();
+    syncing = true;
+    return pullRecords().then(() => {
+      persist();
+      renderPlayer();
+      renderHistory();
+      if (st) updateMeta();
+      // 把本机有、服务器还没有的内容推上去（首次建档、离线期间的成绩）
+      return pushRecords();
+    }).catch(() => {}).then(() => { syncing = false; });
+  }
+
+  function renderPlayer() {
+    const el = $('playerName');
+    if (el) el.textContent = store.player.name;
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  function renderHistory() {
+    if (!UI.historyList) return;
+    const rows = store.history.slice(0, 8);
+    if (!rows.length) {
+      UI.historyList.innerHTML = '<div class="hist-empty">还没有完成的题，玩完一局就会记在这里。</div>';
+      return;
+    }
+    let html = '';
+    rows.forEach((h) => {
+      const d = new Date(h.t);
+      const p2 = (n) => String(n).padStart(2, '0');
+      const when = (d.getMonth() + 1) + '/' + d.getDate() + ' ' + p2(d.getHours()) + ':' + p2(d.getMinutes());
+      const tag = (h.mode === 'daily' ? '每日 · ' : '') + h.size + ' 宫 ' + (LEVEL_NAME[h.level] || h.level);
+      html += '<div class="hist-row">' +
+        '<span class="hist-when">' + when + '</span>' +
+        '<span class="hist-tag">' + tag + '</span>' +
+        '<span class="hist-time">' + fmt(h.time * 1000) + '</span>' +
+        '</div>';
+    });
+    UI.historyList.innerHTML = html;
+  }
+
+  function openPlayerModal() {
+    const id = store.player.id;
+    UI.modalCard.innerHTML =
+      '<h2>玩家</h2>' +
+      '<p class="lead">记录按玩家分开保存。改个名字，下次好认。</p>' +
+      '<input class="name-input" id="nameInput" maxlength="16" value="' + escapeHtml(store.player.name) + '" placeholder="给自己起个名字">' +
+      '<div class="player-id">玩家编号 <code>' + id + '</code></div>' +
+      '<div class="modal-actions">' +
+        '<button class="btn primary" id="nameSave">保存名字</button>' +
+        '<div class="btn-row">' +
+          '<button class="btn" id="nameClose">取消</button>' +
+          '<button class="btn" id="nameSwitch">换个人玩</button>' +
+        '</div>' +
+      '</div>';
+    openModal();
+    const input = $('nameInput');
+    if (input) {
+      input.onkeydown = (e) => { if (e.key === 'Enter') $('nameSave').click(); };
+    }
+    $('nameSave').onclick = () => {
+      const v = (input.value || '').trim().slice(0, 16);
+      if (v) store.player.name = v;
+      closeModal();
+      persist();
+      renderPlayer();
+      pushRecords().then(() => toast(store.player.name + '，记录已保存'));
+    };
+    $('nameClose').onclick = closeModal;
+    $('nameSwitch').onclick = () => {
+      if (!window.confirm('换个人玩会清空本机记录，重新开始一个新的玩家档案。旧的记录仍保存在服务器上（编号 ' + id + '）。继续吗？')) return;
+      const newId = newPlayerId();
+      store.player = { id: newId, name: '玩家 ' + newId.slice(-4).toUpperCase() };
+      store.best = {};
+      store.daily = {};
+      store.stats = { games: 0, wins: 0, seconds: 0 };
+      store.history = [];
+      closeModal();
+      updateMeta();
+      toast('已换成新玩家：' + store.player.name);
+      newGame('medium', { mode: 'practice', size: (st && st.size) || settings.size || 9 });
+      pushRecords();
+    };
   }
 
   // ---------------- 元素 ----------------
@@ -63,6 +251,8 @@
     levels: $('levels'),
     daily: $('daily'),
     recordList: $('recordList'),
+    historyList: $('historyList'),
+    playerChip: $('playerChip'),
     coach: $('coach'),
     coachTag: $('coachTag'),
     coachText: $('coachText'),
@@ -274,7 +464,6 @@
     if (!st) return;
     const n = st.size;
     const total = n * n;
-    const selVal = st.selected >= 0 ? st.grid[st.selected] : 0;
     // 候选数默认不展开：只有用户主动点了「候选」，才显示当前这一格的可能值
     const revealOn = st.revealIdx >= 0 && st.revealIdx === st.selected && !st.done && !st.paused;
     const cand = revealOn ? S.candidates(st.grid) : null;
@@ -287,13 +476,7 @@
       if (st.puzzle[i]) cls.push('given');
       else if (v) cls.push('user');
       if (st.wrong.has(i)) cls.push('wrong');
-      if (i === st.selected) {
-        cls.push('sel');
-      } else if (st.selected >= 0 &&
-        (S.ROW[i] === S.ROW[st.selected] || S.COL[i] === S.COL[st.selected] || S.BOX[i] === S.BOX[st.selected])) {
-        cls.push('peer');
-      }
-      if (selVal && v === selVal && i !== st.selected) cls.push('samenum');
+      if (i === st.selected) cls.push('sel');
       if (st.hint) {
         if (st.hint.idx === i) cls.push('hint-target');
         else if (st.hint.peers && st.hint.peers.indexOf(i) >= 0) cls.push('hint-peer');
@@ -371,6 +554,8 @@
     renderLevels();
     renderDaily();
     renderRecords();
+    renderHistory();
+    renderPlayer();
   }
 
   function renderSizeChips() {
@@ -816,8 +1001,15 @@
         store.daily[st.dateKey] = { time: seconds, errors: st.errors, hints: st.hints, level: st.level };
       }
     }
+    store.history.unshift({
+      t: Date.now(), size: st.size, level: st.level, mode: st.mode,
+      time: seconds, errors: st.errors, hints: st.hints, perfect
+    });
+    if (store.history.length > 40) store.history.length = 40;
+
     persist();
     updateMeta();
+    pushRecords();
     showWin(seconds, perfect, isBest);
     return true;
   }
@@ -918,7 +1110,7 @@
         '<li><b>候选</b>只在你按下时才展开当前格的可能值，平时不打扰你。</li>' +
         '<li><b>教练模式</b>（右上角星标）会让提示讲得更细，答错时也给思路。</li>' +
         '<li><b>每日挑战</b>每天一道固定的 9 宫题，连胜天数会累积。</li>' +
-        '<li>进度自动保存在本机浏览器，刷新不丢。</li>' +
+        '<li>成绩按玩家保存在服务器上，换设备也不丢；右上角的玩家名可以改。</li>' +
       '</ul>' +
       '<div class="kbd-line">' +
         '<span>数字键 填数</span><span>0 / Backspace 擦除</span><span>方向键移动</span>' +
@@ -1105,6 +1297,8 @@
   function boot() {
     applySize(settings.size || 9);
     bindEvents();
+    if (UI.playerChip) UI.playerChip.onclick = openPlayerModal;
+    window.addEventListener('online', () => { syncCloud(); });
     Sound.setEnabled(settings.sound);
     Sound.setVolume(settings.volume);
     renderSoundIcon();
@@ -1116,6 +1310,7 @@
     if (!settings.welcomed && !store.save) {
       setTimeout(showWelcome, 400);
     }
+    syncCloud();
   }
 
   // 调试/自动化入口（无副作用，仅暴露只读状态与主要动作）
@@ -1125,7 +1320,20 @@
     input: inputValue,
     hint: requestHint,
     newGame,
-    setSize: (n) => newGame(st ? st.level : 'medium', { mode: 'practice', size: n, remember: true })
+    setSize: (n) => newGame(st ? st.level : 'medium', { mode: 'practice', size: n, remember: true }),
+    syncCloud,
+    pushRecords,
+    pullRecords,
+    usePlayer: (id) => {
+      if (!id) return Promise.resolve();
+      store.player.id = String(id);
+      store.best = {};
+      store.daily = {};
+      store.stats = { games: 0, wins: 0, seconds: 0 };
+      store.history = [];
+      persist();
+      return syncCloud();
+    }
   };
 
   boot();
