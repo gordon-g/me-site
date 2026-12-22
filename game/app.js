@@ -159,7 +159,65 @@
       if (st) updateMeta();
       // 把本机有、服务器还没有的内容推上去（首次建档、离线期间的成绩）
       return pushRecords();
-    }).catch(() => {}).then(() => { syncing = false; });
+    }).catch(() => {}).then(() => {
+      syncing = false;
+      return loadLeaderboard();
+    });
+  }
+
+  // ---------------- 排行榜（页底 TOP 10） ----------------
+  let lbSize = 'all';
+  let lbData = null;
+
+  function loadLeaderboard() {
+    const url = '/api/leaderboard?size=' + encodeURIComponent(lbSize) +
+      '&player=' + encodeURIComponent(store.player.id);
+    return fetch(url, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (d && d.ok) { lbData = d; renderLeaderboard(); }
+        else { lbData = null; renderLeaderboard('err'); }
+      })
+      .catch(() => { lbData = null; renderLeaderboard('err'); });
+  }
+
+  function renderLeaderboard(state) {
+    if (!UI.lbList) return;
+    if (state === 'err' || !lbData) {
+      UI.lbList.innerHTML = '<div class="lb-empty">' +
+        (state === 'err' ? '排行榜暂时没加载出来，稍后再试。' : '正在读排行榜…') + '</div>';
+      if (UI.lbFoot) UI.lbFoot.innerHTML = '';
+      return;
+    }
+    const rows = lbData.rows || [];
+    if (!rows.length) {
+      UI.lbList.innerHTML = '<div class="lb-empty">还没有人上榜。' +
+        (lbSize === 'all' ? '完成一局，就是第一个。' : '在 ' + lbSize + ' 宫完成一局，就是第一个。') + '</div>';
+      if (UI.lbFoot) UI.lbFoot.innerHTML = '';
+      return;
+    }
+    let html = '<div class="lb-row lb-head-row">' +
+      '<span>名次</span><span>玩家</span><span>宫数</span><span class="lb-time">成绩</span></div>';
+    rows.forEach((r) => {
+      const cls = 'lb-row' + (r.me ? ' me' : '') + (r.rank <= 3 ? ' r' + r.rank : '');
+      html += '<div class="' + cls + '">' +
+        '<span class="lb-rank">' + r.rank + '</span>' +
+        '<span class="lb-name">' + escapeHtml(r.name) + (r.me ? '<em class="lb-me-tag">你</em>' : '') + '</span>' +
+        '<span class="lb-size">' + r.size + ' 宫 · ' + (LEVEL_NAME[r.level] || r.level) + '</span>' +
+        '<span class="lb-time">' + fmt(r.time * 1000) + '</span>' +
+        '</div>';
+    });
+    UI.lbList.innerHTML = html;
+
+    const foot = ['共 ' + lbData.total + ' 位玩家上榜'];
+    if (lbData.me && lbData.me.rank > 10) {
+      const m = lbData.me;
+      foot.push('你目前第 <b>' + m.rank + '</b> 名 · ' + m.size + ' 宫 ' + (LEVEL_NAME[m.level] || m.level) +
+        ' · ' + fmt(m.time * 1000));
+    } else if (!lbData.me) {
+      foot.push('完成一局就能上榜');
+    }
+    if (UI.lbFoot) UI.lbFoot.innerHTML = foot.map((s) => '<span>' + s + '</span>').join('');
   }
 
   function renderPlayer() {
@@ -218,7 +276,7 @@
       closeModal();
       persist();
       renderPlayer();
-      pushRecords().then(() => toast(store.player.name + '，记录已保存'));
+      pushRecords().then(() => { toast(store.player.name + '，记录已保存'); loadLeaderboard(); });
     };
     $('nameClose').onclick = closeModal;
     $('nameSwitch').onclick = () => {
@@ -233,7 +291,7 @@
       updateMeta();
       toast('已换成新玩家：' + store.player.name);
       newGame('medium', { mode: 'practice', size: (st && st.size) || settings.size || 9 });
-      pushRecords();
+      pushRecords().then(() => loadLeaderboard());
     };
   }
 
@@ -253,6 +311,9 @@
     recordList: $('recordList'),
     historyList: $('historyList'),
     playerChip: $('playerChip'),
+    lbTabs: $('lbTabs'),
+    lbList: $('lbList'),
+    lbFoot: $('lbFoot'),
     coach: $('coach'),
     coachTag: $('coachTag'),
     coachText: $('coachText'),
@@ -983,7 +1044,7 @@
     if (navigator.vibrate) navigator.vibrate([18, 60, 18]);
     render();
 
-    const seconds = Math.round(st.accumulated / 1000);
+    const seconds = Math.max(1, Math.round(st.accumulated / 1000));
     const perfect = st.errors === 0 && st.hints === 0;
     store.stats.games++;
     store.stats.wins++;
@@ -1009,7 +1070,7 @@
 
     persist();
     updateMeta();
-    pushRecords();
+    pushRecords().then(() => loadLeaderboard());
     showWin(seconds, perfect, isBest);
     return true;
   }
@@ -1110,6 +1171,7 @@
         '<li><b>候选</b>只在你按下时才展开当前格的可能值，平时不打扰你。</li>' +
         '<li><b>教练模式</b>（右上角星标）会让提示讲得更细，答错时也给思路。</li>' +
         '<li><b>每日挑战</b>每天一道固定的 9 宫题，连胜天数会累积。</li>' +
+        '<li>页底的<b>排行榜</b>汇总全站玩家的最佳成绩 TOP 10，可以按宫数筛选。</li>' +
         '<li>成绩按玩家保存在服务器上，换设备也不丢；右上角的玩家名可以改。</li>' +
       '</ul>' +
       '<div class="kbd-line">' +
@@ -1218,6 +1280,20 @@
     UI.modal.onclick = (e) => { if (e.target === UI.modal) closeModal(); };
     $('btnHelp').onclick = showHelp;
 
+    if (UI.lbTabs) {
+      UI.lbTabs.querySelectorAll('.lb-tab').forEach((btn) => {
+        btn.onclick = () => {
+          const next = btn.dataset.size || 'all';
+          if (next === lbSize) return;
+          lbSize = next;
+          UI.lbTabs.querySelectorAll('.lb-tab').forEach((b) => b.classList.toggle('active', b === btn));
+          lbData = null;
+          renderLeaderboard();
+          loadLeaderboard();
+        };
+      });
+    }
+
     UI.btnSound.onclick = () => {
       settings.sound = !settings.sound;
       Sound.setEnabled(settings.sound);
@@ -1299,6 +1375,8 @@
     bindEvents();
     if (UI.playerChip) UI.playerChip.onclick = openPlayerModal;
     window.addEventListener('online', () => { syncCloud(); });
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) loadLeaderboard(); });
+    renderLeaderboard();
     Sound.setEnabled(settings.sound);
     Sound.setVolume(settings.volume);
     renderSoundIcon();
@@ -1324,6 +1402,14 @@
     syncCloud,
     pushRecords,
     pullRecords,
+    refreshLeaderboard: loadLeaderboard,
+    leaderboard: () => lbData,
+    setLbSize: (s) => {
+      lbSize = String(s);
+      if (UI.lbTabs) UI.lbTabs.querySelectorAll('.lb-tab').forEach((b) => b.classList.toggle('active', b.dataset.size === lbSize));
+      lbData = null;
+      return loadLeaderboard();
+    },
     usePlayer: (id) => {
       if (!id) return Promise.resolve();
       store.player.id = String(id);

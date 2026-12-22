@@ -111,6 +111,24 @@
     </aside>
   </main>
 
+  <section class="card leaderboard" id="leaderboard" aria-label="排行榜">
+    <div class="lb-top">
+      <div>
+        <h3>排行榜 · TOP 10</h3>
+        <p class="lb-sub">全站玩家的最佳成绩。不同宫数与难度按相对速度折算排名，成绩一栏是实际用时。</p>
+      </div>
+      <div class="lb-tabs" id="lbTabs" role="tablist">
+        <button class="lb-tab active" data-size="all" role="tab">全部</button>
+        <button class="lb-tab" data-size="9" role="tab">9 宫</button>
+        <button class="lb-tab" data-size="6" role="tab">6 宫</button>
+        <button class="lb-tab" data-size="4" role="tab">4 宫</button>
+        <button class="lb-tab" data-size="3" role="tab">3 宫</button>
+      </div>
+    </div>
+    <div class="lb-list" id="lbList"></div>
+    <div class="lb-foot" id="lbFoot"></div>
+  </section>
+
   <footer class="footer">
     <span>数独 · 成绩按玩家存在服务器上，换设备也在。</span>
     <span>made by <a href="https://www.54hrm.com">54hrm.com</a></span>

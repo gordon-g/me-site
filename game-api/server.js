@@ -103,6 +103,84 @@ function cleanName(v, fallback) {
   return s || fallback;
 }
 
+// ---------------- 排行榜 ----------------
+// 不同宫数、不同难度的用时不可直接比较，折算成“相对速度分”（越小越快）：
+// 分数 = 用时 ÷ (该宫数参考用时 × 难度系数)。仅用于排序，展示仍是原始用时。
+const SIZE_BASE = { 3: 8, 4: 18, 6: 70, 9: 240 };
+const LEVEL_MULT = { easy: 1, medium: 1.5, hard: 2.2, expert: 3.2 };
+
+function speedScore(e) {
+  return e.time / ((SIZE_BASE[e.size] || 240) * (LEVEL_MULT[e.level] || 1));
+}
+
+function compareEntry(a, b) {
+  if (a.score !== b.score) return a.score - b.score;
+  if (a.time !== b.time) return a.time - b.time;
+  if (a.errors !== b.errors) return a.errors - b.errors;
+  return a.hints - b.hints;
+}
+
+let lbCache = { at: 0, entries: null };
+const LB_TTL = 15000;
+
+function collectEntries() {
+  const now = Date.now();
+  if (lbCache.entries && now - lbCache.at < LB_TTL) return lbCache.entries;
+  const entries = [];
+  let files = [];
+  try { files = fs.readdirSync(DATA_DIR); } catch (e) { files = []; }
+  files.forEach((f) => {
+    if (!/\.json$/.test(f)) return;
+    const id = f.slice(0, -5);
+    if (!ID_RE.test(id)) return;
+    const p = readJson(path.join(DATA_DIR, f), null);
+    if (!p || typeof p !== 'object') return;
+    const name = cleanName(p.name, '玩家 ' + id.slice(-4).toUpperCase());
+    const best = p.best && typeof p.best === 'object' ? p.best : {};
+    Object.keys(best).forEach((k) => {
+      const m = k.match(/^(3|4|6|9)x(easy|medium|hard|expert)$/);
+      if (!m) return;
+      const v = best[k];
+      if (!v || typeof v.time !== 'number' || !isFinite(v.time) || v.time <= 0) return;
+      entries.push({
+        id,
+        name,
+        size: Number(m[1]),
+        level: m[2],
+        time: Math.round(v.time),
+        errors: toInt(v.errors),
+        hints: toInt(v.hints),
+        date: toInt(v.date)
+      });
+    });
+  });
+  lbCache = { at: now, entries };
+  return entries;
+}
+
+function leaderboard(sizeFilter, playerId) {
+  const entries = collectEntries();
+  const bestById = {};
+  entries.forEach((e) => {
+    if (sizeFilter && e.size !== sizeFilter) return;
+    if (e.score == null) e.score = speedScore(e);
+    const cur = bestById[e.id];
+    if (!cur || compareEntry(e, cur) < 0) bestById[e.id] = e;
+  });
+  const list = Object.values(bestById).sort(compareEntry);
+  const pick = (e) => ({
+    name: e.name, size: e.size, level: e.level, time: e.time,
+    errors: e.errors, hints: e.hints, date: e.date
+  });
+  const rows = list.slice(0, 10).map((e, i) => Object.assign({ rank: i + 1, me: !!playerId && e.id === playerId }, pick(e)));
+  let me = null;
+  if (playerId) {
+    const idx = list.findIndex((e) => e.id === playerId);
+    if (idx >= 0) me = Object.assign({ rank: idx + 1 }, pick(list[idx]));
+  }
+  return { rows, me, total: list.length };
+}
+
 // 同一玩家多条记录合并：最佳取更小用时，历史按 (时间|尺寸|难度|用时) 去重
 function mergeRecords(prev, inc) {
   const cur = prev || {};
@@ -184,6 +262,29 @@ function handleApi(req, res, pathname) {
     sendJson(res, 200, { ok: true, time: Date.now() });
     return true;
   }
+  if (pathname === '/api/leaderboard') {
+    if (req.method !== 'GET') {
+      sendJson(res, 405, { ok: false, error: 'method not allowed' });
+      return true;
+    }
+    let u;
+    try { u = new URL(req.url, 'http://localhost'); } catch (e) { u = null; }
+    const sizeParam = u ? String(u.searchParams.get('size') || 'all') : 'all';
+    const sizeNum = Number(sizeParam);
+    const sizeFilter = SIZES.indexOf(sizeNum) >= 0 ? sizeNum : null;
+    const pidRaw = u ? String(u.searchParams.get('player') || '') : '';
+    const pid = ID_RE.test(pidRaw) ? pidRaw : '';
+    const lb = leaderboard(sizeFilter, pid);
+    sendJson(res, 200, {
+      ok: true,
+      size: sizeFilter || 'all',
+      updatedAt: Date.now(),
+      rows: lb.rows,
+      me: lb.me,
+      total: lb.total
+    });
+    return true;
+  }
   const m = pathname.match(/^\/api\/player\/([A-Za-z0-9_-]{6,40})$/);
   if (!m) return false;
   const id = m[1];
@@ -228,6 +329,7 @@ function handleApi(req, res, pathname) {
         const tmp = playerFile(id) + '.' + process.pid + '.tmp';
         fs.writeFileSync(tmp, JSON.stringify(next));
         fs.renameSync(tmp, playerFile(id));
+        lbCache.entries = null;
       } catch (e) {
         sendJson(res, 500, { ok: false, error: 'write failed' });
         return;
