@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-23",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月17日 — 12月23日（最近 7 天）",
+ "range_en": "Dec 17 – Dec 23, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "斯坦福：衰老肠道菌群经戈氏副拟杆菌与迷走神经削弱小鼠记忆",
+     "title_en": "Stanford: aging gut microbiota impairs mouse memory via Parabacteroides goldsteinii and the vagus nerve",
+     "url": "https://www.fmif.com.cn/h-nd-4721.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-23",
+     "summary_zh": "斯坦福大学在小鼠中发现，衰老肠道菌群经代谢物激活外周髓系炎症，削弱迷走感觉神经向大脑传递肠道信号的能力，进而损害海马记忆；抗菌、抗炎或神经干预均可逆转小鼠表现，但衰老菌群与人类记忆衰退的因果关系仍待验证。",
+     "summary_en": "In aged mice, Stanford researchers found that the aging gut microbiota activates peripheral myeloid inflammation via metabolites, blunting vagal sensory signaling of gut cues to the brain and impairing hippocampal memory; antibiotics, anti-inflammatory or neural interventions reversed the deficits in mice, while human causality remains unproven."
+    },
+    {
+     "title_zh": "没食子酸口服吸收不到 2%，抗结肠炎为何仍依赖肠道菌",
+     "title_en": "Gallic acid is under 2% bioavailable orally — yet its anti-colitis effect still depends on gut bacteria",
+     "url": "https://www.fmif.com.cn/h-nd-4715.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-23",
+     "summary_zh": "一项结肠炎机制研究显示，口服生物利用度不足 2% 的没食子酸在清除肠道菌群后失去作用，而移植经其干预后的菌群可传递改善效果，提示没食子酸依赖菌群重塑、次级胆汁酸与免疫平衡发挥抗炎作用，而非直接吸收入血起效。",
+     "summary_en": "A colitis mechanism study found that gallic acid, whose oral bioavailability is under 2%, lost its effect after gut microbiota depletion, while transplanting microbiota from treated animals transferred the benefit — suggesting it works through microbiome remodeling, secondary bile acids and immune balance rather than direct systemic absorption."
+    },
+    {
+     "title_zh": "晚睡又晚吃，肥胖成人的肠道屏障渗漏更明显",
+     "title_en": "Late to bed and late to eat: gut barrier leakage is more pronounced in obese adults",
+     "url": "https://www.fmif.com.cn/h-nd-4713.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-23",
+     "summary_zh": "一项纳入 87 名肥胖成人的二次分析显示，晚睡且晚进食者的代谢综合征高负担比例更高，口服糖探针提示其肠道屏障渗漏更明显、产短链脂肪酸菌减少；但研究为横断面小样本，尚不能判断晚睡晚吃与肠屏障受损的因果关系。",
+     "summary_en": "A secondary analysis of 87 adults with obesity found that those who stayed up late and ate late had a higher burden of metabolic syndrome, with an oral sugar probe indicating greater gut barrier leakage and fewer short-chain fatty acid producers; the cross-sectional, small-sample design cannot establish causality."
+    },
+    {
+     "title_zh": "从乙肝到肝衰竭，113 名患者的肠道菌群出现「生态锁」",
+     "title_en": "From hepatitis B to liver failure, gut microbiota in 113 patients hit an 'ecological lock'",
+     "url": "https://www.fmif.com.cn/h-nd-4708.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-23",
+     "summary_zh": "天津研究团队分析 113 名乙肝相关肝病患者粪便发现，慢性乙肝与代偿期肝硬化的菌群结构高度重叠，而进展至肝衰竭后菌群多样性骤降、条件致病菌扩张，研究者将这一失衡状态称为「生态锁」，为分期识别肝病微生态失衡提供线索。",
+     "summary_en": "Analyzing stool from 113 patients with hepatitis B-related liver disease, a Tianjin team found that chronic hepatitis B and compensated cirrhosis share highly overlapping microbial communities, whereas liver failure brings a sharp drop in diversity and expansion of opportunistic pathogens — a state the researchers call an 'ecological lock'."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "斯坦福：海鞘来源缩醛磷脂让老年小鼠记忆回春、脑炎减轻并长出黑毛",
+     "title_en": "Stanford: sea squirt-derived plasmalogens rejuvenate memory, quell brain inflammation and regrow black hair in aged mice",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+     "source_zh": "ScienceDaily（斯坦福大学）",
+     "source_en": "ScienceDaily (Stanford University)",
+     "date": "2026-12-22",
+     "summary_zh": "斯坦福等团队给老年雌鼠喂食海鞘提取的缩醛磷脂（富含 DHA/EPA）两个月，其水迷宫学习记忆接近年轻鼠，突触增多、海马神经发生增强、小胶质细胞活化下降，约三周起长出更粗黑的新毛。2026 年 68 名日本中老年服用扇贝缩醛磷脂 12 周的试验也见言语记忆改善，但样本小且由企业资助，尚无证据证明可逆转人类衰老。",
+     "summary_en": "Aged female mice fed purified sea squirt plasmalogens (rich in DHA/EPA) for two months performed like younger animals in the Morris water maze, with more synapses, hippocampal neurogenesis and less microglial activation; thicker black hair regrew within about three weeks. A 2026 trial of scallop plasmalogens in 68 Japanese adults for 12 weeks improved verbal memory, but it was small, industry-funded and cannot show human aging reversal."
+    },
+    {
+     "title_zh": "九百七十名供体、四十种组织：人体衰老并非一条同步的断崖",
+     "title_en": "970 donors, 40 tissues: human aging is not one synchronized cliff",
+     "url": "https://www.fmif.com.cn/h-nd-4703.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-23",
+     "summary_zh": "一项覆盖 970 名供体、2.5 万余份病理样本的研究，用组织形态学方法绘制了 40 种人体组织的衰老轨迹，发现不同组织的退化速度与加速窗口各不相同，并不存在适用于全身的统一年龄节点，提示抗衰评估与干预需要按器官分层看待。",
+     "summary_en": "Using histomorphology on more than 25,000 pathology samples from 970 donors, researchers mapped aging trajectories across 40 human tissues and found each tissue has its own pace and acceleration window — there is no single age threshold for the whole body, implying organ-specific assessment and intervention."
+    },
+    {
+     "title_zh": "三百多位老人两年随访：坚持中高强度力量训练，大脑预测年龄更年轻",
+     "title_en": "Two-year follow-up of 300+ older adults: regular moderate-to-high-intensity strength training linked to younger brain-predicted age",
+     "url": "https://www.fmif.com.cn/h-nd-4705.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-23",
+     "summary_zh": "一项针对 300 多位 62 至 70 岁健康老年人的两年随访显示，坚持中高强度力量训练者的大脑预测年龄较不运动组更年轻，变化涉及整体脑结构状态；研究者同时提醒力量训练应循序渐进、规范呼吸，避免运动损伤。",
+     "summary_en": "In a two-year follow-up of more than 300 healthy adults aged 62–70, those who maintained moderate-to-high-intensity strength training had a younger brain-predicted age than non-exercisers, with changes involving global brain structural state; the authors stress gradual progression and proper breathing to avoid injury."
+    },
+    {
+     "title_zh": "血浆置换与部分重编程能否合流？《衰老研究评论》梳理两条抗衰路线",
+     "title_en": "Could plasma exchange and partial reprogramming converge? A review weighs two anti-aging strategies",
+     "url": "https://www.fmif.com.cn/h-nd-4719.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-23",
+     "summary_zh": "一篇发表于《衰老研究评论》的综述比较了系统重校准（如治疗性血浆置换）与细胞表观重置（如部分重编程）两类抗衰策略，认为二者可能互补，但部分细胞对系统信号并不敏感，联合方案仍需机制澄清与可靠的疗效标志物，现阶段不宜高估。",
+     "summary_en": "A review in Ageing Research Reviews compares systemic recalibration (such as therapeutic plasma exchange) with cellular epigenetic reset (partial reprogramming), arguing the two may complement each other; yet some cells respond poorly to systemic signals, and combined regimens still need mechanistic clarity and validated biomarkers."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "葛根异黄酮经肠道菌代谢物 S-equol 改善心衰小鼠左室舒张功能",
+     "title_en": "Pueraria isoflavones improve diastolic function in heart-failure mice via gut microbial metabolite S-equol",
+     "url": "https://www.fmif.com.cn/h-nd-4714.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-23",
+     "summary_zh": "药理学研究显示，葛根异黄酮提取物、葛根素及其菌群代谢物 S-equol 均可改善心衰小鼠左室舒张功能；抗生素清除肠道菌后效果消失，粪菌移植可传递获益，并伴随丁酸升高与有害代谢物下降，提示其疗效部分由肠道菌介导。",
+     "summary_en": "A pharmacology study found that kudzu (Pueraria) isoflavone extract, puerarin and their microbial metabolite S-equol improved left ventricular diastolic function in mice with heart failure; antibiotics abolished the benefit while fecal transplant transferred it, alongside higher butyrate and fewer harmful metabolites."
+    },
+    {
+     "title_zh": "五周多组分合生元试点：体重、内脏脂肪与 GLP-1 同时出现变化",
+     "title_en": "Five-week multi-component synbiotic pilot: body weight, visceral fat and GLP-1 all shifted",
+     "url": "https://www.fmif.com.cn/h-nd-4711.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-23",
+     "summary_zh": "一项为期五周的多组分合生元试点试验观察到受试者体重、内脏脂肪、糖化血红蛋白与血脂下降，短链脂肪酸和色氨酸代谢物升高，人与小鼠的 GLP-1 分泌均增加；但该研究样本量小、属探索性设计，结论仍需更大规模随机对照试验验证。",
+     "summary_en": "A five-week multi-component synbiotic pilot saw reductions in body weight, visceral fat, HbA1c and blood lipids, rises in short-chain fatty acids and tryptophan metabolites, and increased GLP-1 secretion in both humans and mice; the small exploratory sample means the findings need larger randomized trials."
+    },
+    {
+     "title_zh": "《Cell Host & Microbe》：膳食纤维的益处不止靠发酵，菌群决定个体反应",
+     "title_en": "Cell Host & Microbe: fiber benefits go beyond fermentation, and the microbiome predicts who responds",
+     "url": "https://www.nutraingredients.com/Article/2026/12/18/the-key-to-fibers-health-benefits-may-lie-beyond-fermentation/",
+     "source_zh": "NutraIngredients（Cell Host & Microbe）",
+     "source_en": "NutraIngredients (Cell Host & Microbe)",
+     "date": "2026-12-18",
+     "summary_zh": "科克大学团队在 195 名超重成人中开展六周随机对照试验，比较阿拉伯胶、IV 型抗性淀粉与不可发酵的微晶纤维素：三者均降低肠屏障标志物并增强饱腹感，微晶纤维素虽不改变菌群和短链脂肪酸，仍使粪钙卫蛋白降约 34%。机器学习提示菌群可预测个体反应差异，但纤维补充剂未带来整体心血管代谢改善。",
+     "summary_en": "In a six-week RCT of 195 overweight adults, University College Cork researchers compared acacia gum, resistant starch type IV and non-fermentable microcrystalline cellulose: all lowered a gut-barrier marker and raised satiety, and microcrystalline cellulose cut fecal calprotectin by about 34% without altering the microbiome or short-chain fatty acids. Machine learning suggested the microbiome predicts individual responses, yet supplements did not improve overall cardiometabolic markers."
+    },
+    {
+     "title_zh": "肠易激综合征微生态处方：含双歧杆菌或乳杆菌的益生菌与合生元证据更一致",
+     "title_en": "Microbial prescriptions for IBS: probiotics with Bifidobacterium or Lactobacillus and synbiotics show the most consistent evidence",
+     "url": "https://www.fmif.com.cn/h-nd-4712.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-23",
+     "summary_zh": "一篇肠易激综合征微生态治疗综述梳理了益生菌、益生元与合生元试验，发现含双歧杆菌或乳杆菌的益生菌以及合生元在腹痛、排便习惯和肠道相关焦虑上的获益更为一致，但长期效果、最佳菌株组合与疗程仍未确定，临床选用仍需个体化。",
+     "summary_en": "A review of microbiota-directed therapies for irritable bowel syndrome found that probiotics containing Bifidobacterium or Lactobacillus, and synbiotics, gave more consistent benefits for abdominal pain, bowel habits and gut-related anxiety; long-term effects, optimal strains and duration remain unresolved, so choices should be individualized."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "日本团队《Cell Metabolism》：陈年大蒜中的 S1PC 经脂肪—脑—肌肉轴增强老年小鼠肌力",
+     "title_en": "Cell Metabolism: S1PC in aged garlic extract boosts muscle strength in aged mice via a fat–brain–muscle axis",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
+     "source_zh": "ScienceDaily（Cell Metabolism）",
+     "source_en": "ScienceDaily (Cell Metabolism)",
+     "date": "2026-12-19",
+     "summary_zh": "东京健康长寿研究机构与涌永制药发现，陈年大蒜提取物中的 S-1-丙烯基-L-半胱氨酸（S1PC）可激活 LKB1–SIRT1，促脂肪组织释放携带 eNAMPT 的细胞外囊泡并作用于下丘脑，经交感神经改善老年小鼠肌力、降低衰弱评分并恢复体温；人体研究仅显示其升高循环 eNAMPT，能否改善老年人肌力仍待验证，且研究由企业资助。",
+     "summary_en": "Tokyo's IRPA and Wakunaga Pharmaceutical found that S-1-propenyl-L-cysteine (S1PC) from aged garlic extract activates LKB1–SIRT1, prompting fat tissue to release eNAMPT-carrying extracellular vesicles that act on the hypothalamus and, via sympathetic signaling, raise muscle force, lower frailty scores and restore body temperature in aged mice. Human data show only higher circulating eNAMPT; muscle benefits remain unproven, and the work was industry-sponsored."
+    },
+    {
+     "title_zh": "维 D 不足或让人少睡 23 分钟：约翰霍普金斯研究提示夜间易醒与此有关",
+     "title_en": "Low vitamin D linked to about 23 fewer minutes of sleep: Johns Hopkins study ties deficiency to night waking",
+     "url": "https://www.chinatimes.com/realtimenews/20261220001029-260418",
+     "source_zh": "中时新闻网（约翰霍普金斯大学 / 美国国家老化研究所）",
+     "source_en": "China Times (Johns Hopkins University / NIA)",
+     "date": "2026-12-20",
+     "summary_zh": "约翰霍普金斯大学彭博公共卫生学院与美国国家老化研究所合作，对认知正常中老年人采血测维生素 D 并用体动记录仪监测睡眠，发现血中维生素 D 最高者比最低者每晚多睡近 20 分钟，缺乏者每晚少睡约 23 分钟，夜间不易醒。研究为观察性设计不能证明因果；台湾调查显示 16–18 岁女性 89.1% 维生素 D 不足。",
+     "summary_en": "Johns Hopkins Bloomberg School of Public Health and the US National Institute on Aging measured blood vitamin D and used actigraphy in cognitively normal older adults: those with the highest levels slept nearly 20 minutes longer per night than those with the lowest, while deficient participants slept about 23 minutes less and woke more at night. The design is observational; a Taiwan survey found 89.1% of girls aged 16–18 were deficient."
+    },
+    {
+     "title_zh": "乐敦制药入局运动营养：METAP GEAR 两款粉剂以球蛋白肽为主打",
+     "title_en": "Rohto enters sports nutrition with METAP GEAR powders built around globin peptide",
+     "url": "https://www.nutraingredients.com/Article/2026/12/22/rohto-group-debuts-sports-nutrition-range/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-22",
+     "summary_zh": "以眼药水闻名的日本乐敦制药于 12 月 14 日在官方网店上线 METAP GEAR 运动营养粉剂，这是其首个运动营养系列，含 ONMODE（一水肌酸、丙氨酸）与 RESTMODE（GABA、精氨酸）两款，核心原料为子公司 MG Pharma 的球蛋白肽混合物 METAP。早期小规模研究显示 1 克球蛋白肽可降低餐后残余脂蛋白样颗粒，但目前人体证据仍有限。",
+     "summary_en": "Japan's Rohto Pharmaceutical launched METAP GEAR, its first sports nutrition line, on its online store Dec. 14. The two powder SKUs — ONMODE (creatine monohydrate, alanine) and RESTMODE (GABA, arginine) — feature METAP, a globin peptide mixture from subsidiary MG Pharma. Early small studies suggest 1 g globin peptide lowers post-meal remnant-like particles, though human evidence remains limited."
+    },
+    {
+     "title_zh": "加州孕期补充剂重金属披露新规将生效，业界担忧铁钙镁被「优化掉」",
+     "title_en": "California's prenatal heavy-metal disclosure rule nears effect, sparking fears iron, calcium and magnesium get dropped",
+     "url": "https://www.nutraingredients.com/Article/2026/12/22/could-heavy-metal-disclosures-drive-prenatal-reformulation/",
+     "source_zh": "NutraIngredients（美国负责任营养委员会 CRN）",
+     "source_en": "NutraIngredients (Council for Responsible Nutrition)",
+     "date": "2026-12-22",
+     "summary_zh": "加州 SB 646 要求孕期复合维生素品牌自 1 月起公开重金属检测结果、成分表及「可能含痕量重金属」声明，并附 FDA 相关资料。美国负责任营养委员会主席 Steve Mister 担忧，当消费者可横向比较重金属数值时，部分企业可能删去铁、钙、镁等矿物质；他呼吁 NIH 制定孕期补充剂专论并给出营养素推荐范围。",
+     "summary_en": "California's SB 646, effective in January, requires prenatal multivitamin brands to publish heavy-metal test results, supplement facts and a statement that products may contain trace heavy metals, plus a link to FDA information. CRN president Steve Mister worries some firms may drop iron, calcium and magnesium once consumers can compare heavy-metal levels, and urges NIH to develop a prenatal supplement monograph with nutrient ranges."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "全国首例肌少症干细胞新药完成首例输注：拟招 30 例，先看安全性",
+     "title_en": "China's first stem-cell trial for sarcopenia completes first infusion: 30 patients planned, safety first",
+     "url": "https://www.fmif.com.cn/h-nd-4706.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-23",
+     "summary_zh": "广东省人民医院牵头的异体人骨髓间充质干细胞注射液 CG-BM1 治疗肌少症的早期探索性临床试验于 12 月 14 日完成首例静脉输注，拟招募 30 例，主要评价多次给药的安全性与耐受性。我国 60 岁及以上人群肌少症患病率约 18.6%–20.7%，80 岁以上达 38.1%–52%，目前尚无获批特效药，运动与营养仍是基础。",
+     "summary_en": "A first-in-China early-phase trial led by Guangdong Provincial People's Hospital infused its first patient on Dec. 14 with CG-BM1, an allogeneic bone-marrow mesenchymal stem cell injection for sarcopenia; it plans to enroll 30 participants and primarily assess safety and tolerability of repeated dosing. Sarcopenia affects roughly 18.6%–20.7% of Chinese adults aged 60+, rising to 38.1%–52% after 80, with no approved drug; exercise and nutrition remain the mainstay."
+    },
+    {
+     "title_zh": "六千九百名老人长期随访：超重者死亡风险反而更低，腰围才是关键",
+     "title_en": "Long-term study of 6,900 older adults: overweight linked to lower mortality, but waist size tells the story",
+     "url": "https://www.fmif.com.cn/h-nd-4707.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-23",
+     "summary_zh": "一项针对 6900 余名 65 岁以上老年人的长期研究发现，超重组全因死亡风险低于正常体重组，而腰围过大与更高死亡风险相关；老年营养指南因此不建议对超重老人常规安排减重饮食，管理重点应落在腹型肥胖、肌肉量与功能状态上。",
+     "summary_en": "A long-term study of more than 6,900 adults over 65 found that overweight participants had lower all-cause mortality than those of normal weight, whereas a large waist circumference was tied to higher risk; geriatric nutrition guidelines therefore do not advise routine weight-loss diets for overweight older adults, focusing instead on central obesity, muscle mass and function."
+    },
+    {
+     "title_zh": "老人变瘦该补蛋白粉还是全营养配方粉？先弄清缺的是蛋白还是热量",
+     "title_en": "Protein powder or complete formula for a thinning older adult? First determine whether protein or calories are lacking",
+     "url": "https://www.fmif.com.cn/h-nd-4720.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-23",
+     "summary_zh": "针对老人饭量下降与体重减轻，文章指出蛋白粉主要补充蛋白质，而全营养配方粉同时覆盖能量与多种营养素，两者适用场景不同；持续且非主动的体重下降应先就医排查病因，特殊医学用途配方食品须在医生或临床营养师指导下使用，不能自行乱补。",
+     "summary_en": "For older adults eating less and losing weight, the article notes protein powder mainly supplies protein while complete nutrition formulas cover energy plus multiple nutrients — so the choice depends on what is missing. Persistent unintentional weight loss warrants medical evaluation first, and foods for special medical purposes should be used under medical or dietitian guidance."
+    },
+    {
+     "title_zh": "甜菜根汁或让慢性肾病孕妇严重并发症减少约七成",
+     "title_en": "Beetroot juice may cut serious complications by about 70% in pregnant women with chronic kidney disease",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
+     "source_zh": "ScienceDaily（伦敦国王学院 / Kidney International Reports）",
+     "source_en": "ScienceDaily (King's College London / Kidney International Reports)",
+     "date": "2026-12-20",
+     "summary_zh": "伦敦国王学院团队在《Kidney International Reports》发表早期试验：108 名 2–5 期慢性肾病孕妇（英国 8 家医院）在孕 25 周前随机接受常规护理或每日甜菜根汁。补充组严重不良事件较对照组减少约 70%，未见安全信号，高钾血症未增加；研究为探索性，仍需更大规模试验确认。",
+     "summary_en": "In an early-phase trial published in Kidney International Reports, King's College London researchers randomized 108 pregnant women with stage 2–5 chronic kidney disease at eight UK hospitals before 25 weeks to standard care or daily beetroot juice. Serious adverse events were about 70% lower with the supplement, with no safety signals and no rise in hyperkalemia; larger trials are needed."
+    }
+   ]
+  }
+ ]
+}
