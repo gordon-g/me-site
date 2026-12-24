@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-24",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月18日 — 12月24日（最近 7 天）",
+ "range_en": "Dec 18 – Dec 24, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "皮肤上的「抗光老化工厂」：表皮葡萄球菌代谢物经 GPR109A 护住线粒体",
+     "title_en": "An anti-photoaging factory on the skin: a Staphylococcus epidermidis metabolite protects mitochondria via GPR109A",
+     "url": "https://news.qq.com/rain/a/20261223A0HDD600",
+     "source_zh": "热心肠日报 / 腾讯新闻",
+     "source_en": "Gut Microbiota Daily / Tencent News",
+     "date": "2026-12-23",
+     "summary_zh": "中国医学科学院皮肤病医院团队从 120 名健康人面部皮肤分离 1658 株共生菌，筛出表皮葡萄球菌 CGMCC 26640。其代谢物反式肉桂酸以约 37.8 微摩尔/升亲和力结合角质形成细胞 GPR109A，抑制 cAMP—PKA、激活 AMPK—PGC-1α 改善线粒体功能；UVB 照射裸鼠经皮给药后皱纹、表皮增厚与胶原降解均减轻，敲低 Gpr109a 后效应消失。",
+     "summary_en": "From 1,658 commensal strains isolated from the facial skin of 120 healthy volunteers, a Chinese Academy of Medical Sciences dermatology team identified Staphylococcus epidermidis CGMCC 26640. Its metabolite trans-cinnamic acid binds keratinocyte GPR109A (affinity about 37.8 µmol/L), suppresses cAMP-PKA and activates AMPK-PGC-1α to improve mitochondrial function; topical trans-cinnamic acid reduced wrinkles, epidermal thickening and collagen loss in UVB-irradiated nude mice, and Gpr109a knockdown abolished the effect."
+    },
+    {
+     "title_zh": "斯氏梭菌重塑胆汁酸、守住肠道「脂质分区」，高脂饮食也不易胖",
+     "title_en": "Clostridium scindens remodels bile acids and preserves gut lipid zoning, blunting diet-induced obesity",
+     "url": "https://m.thepaper.cn/newsDetail_forward_34760545",
+     "source_zh": "澎湃新闻",
+     "source_en": "The Paper",
+     "date": "2026-12-22",
+     "summary_zh": "《细胞·代谢》刊出的小鼠研究显示，具胆汁酸 7α-脱羟基能力的共生菌斯氏梭菌定植后，可在不改变胆汁酸总量的前提下重塑其组成，经 TGR5 维持空肠绒毛—隐窝轴上脂质代谢基因的空间分区与杯状细胞数量，12 周高脂饮食后体重与脂肪增长更少；敲除 TGR5 后保护完全消失，且不伴棕色脂肪激活或米色化。",
+     "summary_en": "A mouse study in Cell Metabolism shows that colonizing with Clostridium scindens, a bile acid 7α-dehydroxylating commensal, reshapes bile acid composition without changing total bile acid levels. Via TGR5 it preserves the spatial zonation of lipid-handling genes along the jejunal crypt-villus axis and goblet cell numbers, so mice gain less weight and fat on 12 weeks of high-fat diet; TGR5 knockout abolished the benefit, with no brown fat activation or beiging."
+    },
+    {
+     "title_zh": "母亲孕早期受寒，乳汁里的石胆酸经菌群「改写」子代终生代谢",
+     "title_en": "Maternal cold in early pregnancy: milk lithocholic acid and gut bacteria reprogram offspring metabolism for life",
+     "url": "https://news.bioon.com/article/78119e0459f4.html",
+     "source_zh": "生物谷",
+     "source_en": "Bioon",
+     "date": "2026-12-22",
+     "summary_zh": "《npj Biofilms and Microbiomes》研究显示，母鼠孕早期短期寒冷使乳汁石胆酸升高，经子代肠道菌群转化为 3-氧代石胆酸，抑制 Th17 分化、减轻肝脏炎症，子代终身抵御高脂高糖饮食引起的血糖异常与脂肪肝；交叉抚育证实母乳为传递媒介，抗生素清菌后失效。英国生物样本库中冬季受孕者代谢相关脂肪性肝病风险更低，CHARLS 队列该关联仅见于北方。",
+     "summary_en": "In npj Biofilms and Microbiomes, brief cold exposure of mice in early pregnancy raised lithocholic acid in milk; offspring gut bacteria converted it into 3-oxo-lithocholic acid, curbing Th17 differentiation and liver inflammation so the pups resisted high-fat, high-sugar diet-induced dysglycemia and fatty liver for life. Cross-fostering confirmed milk as the vehicle, and antibiotics abolished the benefit. In UK Biobank, winter conception linked to lower MASLD risk; in CHARLS the link held only in northern China."
+    },
+    {
+     "title_zh": "生物钟坏掉后，肠道菌群的「作息」随之崩盘，且男女老少各不相同",
+     "title_en": "When the clock breaks, gut microbes lose their daily rhythm — differently by sex and age",
+     "url": "https://news.bioon.com/article/4e1e9e125219.html",
+     "source_zh": "生物谷",
+     "source_en": "Bioon",
+     "date": "2026-12-23",
+     "summary_zh": "《npj Biofilms and Microbiomes》的 Bmal1 敲除小鼠研究显示，生物钟失效会缩短寿命、降低体重并损害糖代谢；Muribaculaceae、梭菌 UCG-014、双歧杆菌等原本昼升夜降的菌属节律消失，Allobaculum 近乎耗竭。雌性胰岛素敏感性下降更明显，血脂、短链脂肪酸与菌群—代谢物联动随性别与年龄呈不同模式，提示节律干预须分层。",
+     "summary_en": "In Bmal1-knockout mice reported in npj Biofilms and Microbiomes, a broken circadian clock shortened lifespan, lowered body weight and impaired glucose metabolism; the daily rises and falls of Muribaculaceae, Clostridium UCG-014 and Bifidobacterium vanished, and Allobaculum nearly disappeared. Females lost more insulin sensitivity, while lipids, short-chain fatty acids and microbe-metabolite links shifted differently by sex and age, implying rhythm-based interventions must be stratified."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "瑞金团队绘出骨髓空间代谢组：油酸耗竭让造血干细胞先老，口服 8 周可逆转",
+     "title_en": "A spatial metabolome map of bone marrow: oleic acid depletion drives HSC aging, and 8 weeks of oral oleic acid reverses it",
+     "url": "https://news.qq.com/rain/a/20261222A07K9100",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-22",
+     "summary_zh": "上海交大医学院附属瑞金医院陈赛娟、陈竺团队在《自然·衰老》发表研究，用骨髓质谱成像绘出小鼠股骨空间代谢组，将骨髓分为 MD1—MD3 三区。衰老并非均匀推进：MD1 区油酸耗竭、多不饱和脂肪酸堆积并引发脂质活性氧爆发，驻留的造血干细胞优先耗竭。老年小鼠口服油酸 8 周可经过氧化物酶体轴恢复其干性、定植能力并逆转髓系偏向。",
+     "summary_en": "Chen Saijuan and Chen Zhu's team at Ruijin Hospital, Shanghai Jiao Tong University School of Medicine, used bone marrow mass spectrometry imaging to map the mouse femur metabolome in situ, delineating MD1–MD3 zones. Aging was spatially uneven: in MD1, oleic acid depletion and polyunsaturated fatty acid accumulation triggered lipid ROS bursts and preferentially exhausted resident hematopoietic stem cells. Eight weeks of oral oleic acid restored stemness, engraftment and reversed myeloid bias via a peroxisomal axis."
+    },
+    {
+     "title_zh": "四种热门抗衰药物打进小鼠不同器官：脑看 D+Q、心看 D+Q、肾看亚精胺、肝看二甲双胍",
+     "title_en": "Four popular anti-aging drugs act differently across mouse organs: brain and heart favour D+Q, kidney spermidine, liver metformin",
+     "url": "https://news.qq.com/rain/a/20261222A0E9A200",
+     "source_zh": "生物谷 / 腾讯新闻",
+     "source_en": "Bioon / Tencent News",
+     "date": "2026-12-22",
+     "summary_zh": "北京大学陶伟团队联合华大等在《Genome Medicine》报告：对 16 月龄雄性小鼠干预 3 个月，并以单核转录组解析脑、心、肾、肝。二甲双胍、烟酰胺核糖、亚精胺、达沙替尼联合槲皮素在各器官响应有别：脑内 D+Q 与亚精胺削弱衰老相关变化，心脏 D+Q 反向基因最多，肾脏亚精胺组老龄样细胞最少，肝脏二甲双胍使代谢谱最接近年轻组。MEF2C 为核心转录因子，联用方案在脑内逆向改变更多，肝肾应激信号仍待评估。",
+     "summary_en": "Peking University's Tao Wei and BGI colleagues reported in Genome Medicine that 16-month-old male mice given metformin, NR, spermidine or dasatinib plus quercetin for three months were profiled by single-nucleus transcriptomics across brain, heart, kidney and liver. All drugs reached the four organs; responses differed — D+Q and spermidine blunted aging-related changes in brain, D+Q reversed most genes in heart, spermidine left the fewest aged-like cells in kidney, metformin shifted liver metabolism closest to young. MEF2C emerged as a core transcription factor; combinations reversed more brain genes, yet liver and kidney stress signals warrant caution."
+    },
+    {
+     "title_zh": "哥大把果蝇肠道菌「定向进化」25 代，育出能延寿约两成的长寿菌",
+     "title_en": "Columbia directed-evolution of the fruit fly microbiome for 25 generations yields a longevity bacterium",
+     "url": "https://www.163.com/dy/article/LERN9NM705525F0T.html",
+     "source_zh": "医诺维 / 网易号",
+     "source_en": "Yinuowei / NetEase",
+     "date": "2026-12-23",
+     "summary_zh": "哥伦比亚大学团队在《PLOS Biology》报告，把果蝇肠道菌放在逐代升高的百草枯中定向进化 25 代，得到的抗氧化菌群回植后使雌蝇寿命延长约 20%、雄蝇约 12%，肠道活性氧降低、屏障渗漏减轻、干细胞过度增殖受抑。延寿关键是占比 59% 的植物乳杆菌，其 ywnA-pox5-hmo 操纵子突变使乙酸盐分泌约为对照 5 倍，膳食补乙酸盐可复制效果，但过量反而有害，提示阈值效应。",
+     "summary_en": "Reporting in PLOS Biology, Columbia University researchers passaged fly gut bacteria for 25 generations under rising paraquat stress to select antioxidant strains; re-inoculated flies lived about 20% longer if female and 12% longer if male, with less gut ROS, leakier-barrier repair and curbed stem cell overproliferation. Lactiplantibacillus plantarum, 59% of the community, drove the benefit: a ywnA-pox5-hmo operon mutation boosted acetate output roughly fivefold, and dietary acetate reproduced the effect but harmed at high doses, hinting at a threshold."
+    },
+    {
+     "title_zh": "《自然·衰老》：DNA 甲基化衰老跨毫秒到数十年三层时间尺度",
+     "title_en": "Nature Aging: epigenetic aging unfolds across three time tiers from milliseconds to decades",
+     "url": "https://news.bioon.com/article/1b769e14843c.html",
+     "source_zh": "生物谷",
+     "source_en": "Bioon",
+     "date": "2026-12-23",
+     "summary_zh": "《自然·衰老》研究结合体外克隆细胞测序与小鼠多组织长期追踪，把 DNA 甲基化衰老拆成三层时间层级：毫秒级甲基转移酶与 TET 酶随机改写 CpG，数天至数周相邻 CpG 互相牵制而趋稳，数年至数十年出现无规律甲基化漂移。作者认为甲基化衰老并非外部指令启动，而是细胞内部大量快速分子事件自我组织累积的结果，为表观时钟补上动力学解释。",
+     "summary_en": "Using clonal cell sequencing in vitro plus long-term multi-tissue tracking in mice, a Nature Aging study resolves DNA methylation aging into three temporal tiers: at milliseconds, methyltransferases and TET enzymes randomly rewrite CpG sites; over days to weeks, neighbouring CpGs constrain each other into stable states; over years to decades, methylation drifts irregularly. The authors argue epigenetic aging is not launched by an external command but self-organizes from countless fast molecular events, giving clocks a mechanistic basis."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "大模型加知识图谱生成「菌群靶向」食谱：16 人 12 周，减重效果在停期后仍稳住",
+     "title_en": "An LLM plus knowledge graph generates microbiota-targeted menus: 16 adults, 12 weeks, weight loss sustained after intervention",
+     "url": "https://www.nutraingredients.com/Article/2026/12/23/ai-driven-diet-recommendations-show-promise-for-weight-loss/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-23",
+     "summary_zh": "《Nutrients》刊出中国团队的探索性随机对照试验：以大型语言模型结合含 2196 条食物—菌群—代谢关联的知识图谱构建智能膳食推荐模型。16 名 BMI 高于 24 的成人分两组，干预 8 周、随访 4 周；推荐组重点提高 β-葡聚糖与槲皮素。12 周时推荐组体重、BMI、腰围与腰臀比仍显著低于基线，对照组已回弹，Lachnoclostridium 持续富集，研究者称样本小需更大试验验证。",
+     "summary_en": "In Nutrients, a Chinese team built an intelligent dietary recommendation model pairing a large language model with a knowledge graph of 2,196 food-microbiota-metabolism associations. Sixteen adults with BMI above 24 were randomized to 8 weeks of intervention plus 4 weeks of observation; the active group's menus emphasized β-glucan and quercetin. At week 12 weight, BMI, waist circumference and waist-to-hip ratio stayed significantly below baseline in the active group while controls regained weight, and Lachnoclostridium remained enriched; the authors call for larger trials."
+    },
+    {
+     "title_zh": "肠道菌产琥珀酸直接「敲开」结肠 L 细胞的 GLP-1 开关，肥胖时失灵",
+     "title_en": "Microbial succinate directly switches on GLP-1 release from colonic L cells — and the signal fails in obesity",
+     "url": "https://www.fmif.com.cn/h-nd-4796.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-24",
+     "summary_zh": "西班牙塔拉戈纳若望二十三世大学医院团队发现，膳食纤维经菌群发酵产生的琥珀酸可经结肠 L 细胞受体 SUCNR1 促 GLP-1 分泌：一条经 Gq 调动钙离子，使预存激素约 30 分钟内快速释放；另一条经 cAMP—PKA 推动基因转录以补充合成。无菌鼠只有移植产琥珀酸菌才恢复餐后 GLP-1 峰值；长期高脂饮食肥胖小鼠该上调消失，研究者认为肥胖造成局部信号抵抗。",
+     "summary_en": "A team at Joan XXIII University Hospital in Tarragona, Spain, found that succinate from microbial fibre fermentation triggers GLP-1 secretion through the SUCNR1 receptor on colonic L cells: one Gq-calcium branch releases stored hormone within about 30 minutes, a second cAMP-PKA branch drives transcription of new hormone. Germ-free mice only regained postprandial GLP-1 peaks after receiving succinate-producing bacteria, and in diet-induced obese mice the post-meal succinate rise disappeared, suggesting local signal resistance."
+    },
+    {
+     "title_zh": "卵巢提前退休的营养感知线路：WDR24 失守、mTORC1 失灵，支链氨基酸在小鼠中部分挽回",
+     "title_en": "The nutrient-sensing wiring behind premature ovarian failure: WDR24 loss impairs mTORC1, and branched-chain amino acids partly rescue mice",
+     "url": "https://www.fmif.com.cn/h-nd-4797.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-24",
+     "summary_zh": "山东大学郭婷、秦莹莹、杨亚娟等团队在早发性卵巢功能不全队列中锁定 WDR24 功能缺失变异：患者变异削弱 mTORC1 激活，杂合缺失小鼠卵泡闭锁加速、生育力下降；机制上 WDR24 缺失降低 mTORC1 依赖的蛋白合成及 Rho 家族 GTP 酶、能量代谢因子表达。卵母细胞特异性敲除小鼠口服支链氨基酸可部分挽救代谢缺陷与生育表现，但属动物证据，不能外推为人体补充剂量。",
+     "summary_en": "Shandong University researchers led by Guo Ting, Qin Yingying and Yang Yajuan identified loss-of-function WDR24 variants in a premature ovarian insufficiency cohort: patient variants weakened mTORC1 activation, and heterozygous mice showed faster follicle atresia and reduced fertility. WDR24 loss lowered mTORC1-dependent protein synthesis, Rho-family GTPases and energy metabolic factors. Oral branched-chain amino acids partly rescued oocyte metabolic defects and fertility in oocyte-specific knockout mice, but this remains animal evidence and not a human dosing guide."
+    },
+    {
+     "title_zh": "2026 上海国际功能食品产业大会开幕：AI 精准营养从概念走向临床与货架",
+     "title_en": "Shanghai functional food congress opens: AI-enabled precision nutrition moves from concept to clinic and shelf",
+     "url": "https://news.foodmate.net/2026/12/wap_759790.html",
+     "source_zh": "食品伙伴网",
+     "source_en": "Foodmate.net",
+     "date": "2026-12-23",
+     "summary_zh": "2026 上海国际功能食品产业大会 12 月 23—24 日举行，主题「AI 智启生态，赋能精准营养」，设 1 场院士主论坛与 6 场垂直论坛。陈君石任大会主席，孙宝国、宁光、陈坚分别就食品工业转型、代谢健康与生物制造报告；上海君石生命科学研究院发布功能食品产业集群调研报告，上海昌进发布发酵法 β-乳球蛋白，24 日论坛聚焦出海与 AI 在精准营养研发、临床管理中的应用。",
+     "summary_en": "The 2026 Shanghai International Functional Food Industry Conference (FFG 2026) opened on December 23–24 under the theme 'AI builds the ecosystem, empowering precision nutrition', with one academician plenary and six vertical forums. Chen Junshi chairs the congress; Sun Baoguo, Ning Guang and Chen Jian speak on food industry transformation, metabolic health and biomanufacturing. The Shanghai Junshi Institute released a cluster study report, Changjin Biotech launched China's first fermentation-derived β-lactoglobulin, and Dec 24 sessions address overseas markets and AI in precision nutrition R&D and clinical use."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "汤臣倍健推出 GLPXTRA 正肌能复合蛋白粉：单份 70 千卡、15 克双蛋白，瞄准体重管理期营养缺口",
+     "title_en": "By-Health launches GLPXTRA high-protein powder: 70 kcal and 15 g dual protein per serving for weight-management gaps",
+     "url": "https://www.china.com.cn/mts/2026-12/23/content_118825147.htm",
+     "source_zh": "中国网",
+     "source_en": "China.com.cn",
+     "date": "2026-12-23",
+     "summary_zh": "汤臣倍健推出体重管理营养新品 GLPXTRA 正肌能复合蛋白营养粉，属 GB 24154 运动营养食品。每份 25 克仅 292 千焦、碳水 0.1 克、脂肪 0.3 克，供 15.0 克双蛋白，并复配肌酸 1 克、胶原蛋白肽 3000 毫克、膳食纤维 3 克与短双歧杆菌 207-1 后生元 400 亿。550 克装售价 498 元，先经授权连锁药店发售，定位膳食补充，不替代正餐或药物，慢病人群需先咨询。",
+     "summary_en": "By-Health launched GLPXTRA, a compound protein powder positioned for weight-management nutrition and registered as a GB 24154 sports nutrition food. Each 25 g serving supplies only 292 kJ (70 kcal) with 0.1 g carbohydrate and 0.3 g fat, 15.0 g dual protein, plus 1 g creatine, 3,000 mg collagen peptides, 3 g fibre and 40 billion postbiotic Bifidobacterium breve 207-1. A 550 g can costs 498 yuan and debuts through authorized pharmacies; it is a dietary supplement, not a meal or drug substitute."
+    },
+    {
+     "title_zh": "海南首例特膳成果转化：三款院内配方食品进入临床试用",
+     "title_en": "Hainan's first translated special dietary foods: three hospital-formulated products enter clinical use",
+     "url": "https://www.hinews.cn/page?n=2852531",
+     "source_zh": "南海网",
+     "source_en": "Hinews.cn",
+     "date": "2026-12-23",
+     "summary_zh": "海南大学第一附属医院与海南天壮营养联合研发的 3 款特膳食品进入临床试用，为海南首个实现成果转化的特膳项目。产品包括面向围手术期人群的复合营养粉、低糖特膳营养粉与双蛋白特膳营养粉，双方共同起草 3 项省级食品安全企业标准并完成备案，标签按 GB 13432—2013 标示适宜人群与食用方法，须在医生或临床营养师指导下使用。",
+     "summary_en": "Three special dietary foods developed by Hainan University's First Affiliated Hospital and Hainan Tianzhuang Nutrition have entered clinical trial use, Hainan's first translated medical food project. The line includes a compound nutrition powder for perioperative patients, a low-sugar medical nutrition powder and a dual-protein powder. The partners drafted three provincial food-safety enterprise standards, filed them, and label the products under GB 13432-2013 with target groups and directions; use should be supervised by physicians or clinical dietitians."
+    },
+    {
+     "title_zh": "BAPP 成立 15 年：约九成受访企业承认因植物药掺假报告改过质控",
+     "title_en": "BAPP at 15: about 90% of industry respondents say they changed quality controls because of its adulteration reports",
+     "url": "https://www.nutraingredients.com/Article/2026/12/23/bapp-at-15-90-of-industry-respondents-report-changes-to-quality-control-practices/",
+     "source_zh": "NutraIngredients",
+     "source_en": "NutraIngredients",
+     "date": "2026-12-23",
+     "summary_zh": "美国植物药委员会 BAPP 成立 15 周年调查显示，约 90% 行业受访者称曾据其出版物调整质控：修订原料规格、更换供应商、改用新检测方法，锯棕榈与玫瑰油被举例。BAPP 由 ABC、AHPA 与密西西比大学国家天然产品研究中心 2011 年共同设立，已发布 106 份关于植物原料真实性、掺假与检测方法的出版物，累计阅读逾 10 万次、被引逾 600 次。",
+     "summary_en": "A survey marking the 15th anniversary of the Botanical Adulterants Prevention Program found about 90% of industry respondents had changed quality control based on its publications — revising ingredient specifications, switching suppliers or adopting new analytical methods, with saw palmetto and rose oil cited as examples. Founded in 2011 by ABC, AHPA and the University of Mississippi's NCNPR, BAPP has issued 106 publications on botanical authenticity, adulteration and testing, read over 100,000 times and cited more than 600 times."
+    },
+    {
+     "title_zh": "获批不到一个月：华熙生物联手上京东健康首发国内首款麦角硫因细胞饮",
+     "title_en": "Under a month after approval: Bloomage and JD Health debut China's first ergothioneine cell drink",
+     "url": "https://www.foodscn.cn/zixun/15675",
+     "source_zh": "中国食品报",
+     "source_en": "China Food Newspaper",
+     "date": "2026-12-23",
+     "summary_zh": "12 月 21 日，华熙生物旗下华熙当康与京东健康首发国内首款麦角硫因细胞饮「美丽肌因 L-麦角硫因燕窝酸饮」。L-麦角硫因于 11 月 23 日经国家卫健委公告获批新食品原料，华熙天津公司取得国内首张该成分食品生产许可证。产品以 MitoEGT 麦角硫因搭配口服级透明质酸钠、鱼胶原三肽、弹性蛋白肽与燕窝酸，距获批不足一月即上市。",
+     "summary_en": "On December 21 Bloomage Biotech's Huaxi Dangkang and JD Health launched China's first ergothioneine cell drink, featuring MitoEGT L-ergothioneine alongside oral-grade sodium hyaluronate, fish collagen tripeptide, elastin peptides and sialic acid. L-ergothioneine was cleared as a new food ingredient by the National Health Commission on November 23, and Bloomage's Tianjin unit obtained the country's first production licence for the ingredient — taking the product from policy approval to shelf in under a month."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "卫健委发布会：郏县红黄绿三色管慢病，新源县智能辅助诊断一年给 93.7 万次建议",
+     "title_en": "NHC briefing: Jiaxian manages chronic disease in red-yellow-green tiers; Xinyuan's AI triage gave 937,000 diagnostic prompts",
+     "url": "https://wsjsj.weinan.gov.cn/xwzx/zsyw/2135675051639508993.html",
+     "source_zh": "国家卫生健康委",
+     "source_en": "National Health Commission",
+     "date": "2026-12-23",
+     "summary_zh": "国家卫健委 12 月 23 日发布会介绍基层卫生健康综合试验区经验。河南郏县薛店镇卫生院设慢病一体化门诊，按红黄绿三色分级随访，今年承接县级下转慢病患者 357 人，村卫生室已服务 9200 多人；新疆新源县智能辅助诊断系统 2026 年为基层医师提供 93.7 万次诊断建议，处方前置审核使基层处方合格率升至 96.7%。",
+     "summary_en": "At a December 23 National Health Commission briefing on primary-care pilot zones, Jiaxian county's Xuedian township hospital in Henan described an integrated chronic disease clinic that sorts patients into red, yellow and green tiers for follow-up; it took 357 patients down-referred from the county this year, and village clinics served over 9,200 residents. Xinjiang's Xinyuan county said its AI-assisted diagnostic system gave primary doctors 937,000 diagnostic prompts in 2026, while pre-prescription review lifted prescription qualification to 96.7%."
+    },
+    {
+     "title_zh": "梧州把慢病管理做成闭环：居家血压一超标，家庭医生先动、绿色通道再转",
+     "title_en": "Wuzhou closes the chronic care loop: a home blood pressure spike alerts the family doctor, then the fast track",
+     "url": "https://www.jkb.com.cn/hyfzh/2026/1222/516441.html",
+     "source_zh": "健康报",
+     "source_en": "Health News (Jiankangbao)",
+     "date": "2026-12-22",
+     "summary_zh": "《健康报》报道梧州市人民医院以医防融合构建全周期慢病管理：平台打通体检与就诊数据，自动识别慢病及高危人群并分层，大塘社区卫生服务中心提供 4 至 12 周长处方；家庭医生配物联网血压计，异常指标自动预警。已筛查高血压 1.87 万人、4300 余人纳入规范管理，肺结节初筛 1.78 万人，基层用药目录扩至 280 种，下转人数增长 147.48%。",
+     "summary_en": "Health News reports that Wuzhou People's Hospital built a full-cycle chronic disease system by merging prevention and clinical care: a platform links physical-exam and visit data to flag and stratify patients, and the Datang community health centre issues 4- to 12-week prescriptions. Family doctors hand out internet-connected blood pressure cuffs that auto-alert on abnormal readings. Over 18,700 people were screened for hypertension with more than 4,300 enrolled in managed care, 17,800 had lung nodule screening, the primary formulary grew to 280 drugs and down-referrals rose 147.48%."
+    },
+    {
+     "title_zh": "上海首家设在社区医院的产医融合平台启用：六大特色门诊补上「医」的承接",
+     "title_en": "Shanghai's first community-hospital industry-medicine platform opens, adding six specialty clinics to bridge prevention and care",
+     "url": "https://news.qq.com/rain/a/20261223A0GZUE00",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-23",
+     "summary_zh": "12 月 23 日，上海首家设在基层社区医院的产医融合平台——虹桥医谷新优药械展示中心在闵行区华漕社区卫生服务中心启用。该院在慢性病健康管理支持中心基础上，增设体重管理、代谢管理、呼吸睡眠、糖尿病护理、药学联合与心理健康六大特色门诊，引入上级医院专家下沉，并推动华山医院全科医生加入社区家庭医生团队，还把台胞群体纳入签约管理。",
+     "summary_en": "On December 23 the Hongqiao Medical Valley new-drug and device showcase, Shanghai's first industry-medicine platform inside a community hospital, opened at Huacao Community Health Service Centre in Minhang. Building on an existing chronic disease support centre, the hospital added six specialty clinics — weight, metabolic, sleep and respiratory, diabetes nursing, pharmacy and mental health — brought in senior specialists, and had Huashan Hospital general practitioners join community family doctor teams; Taiwanese residents were also enrolled in contracted care."
+    },
+    {
+     "title_zh": "动态血糖监测走进医保：36 张注册证、23 家企业，集采中位价 450 元",
+     "title_en": "Continuous glucose monitoring enters reimbursement: 36 licences, 23 firms, median pooled price 450 yuan",
+     "url": "https://www.fmif.com.cn/h-nd-4804.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress",
+     "date": "2026-12-24",
+     "summary_zh": "截至 2026 年 12 月，国内已获批持续葡萄糖监测系统三类注册证 36 张、涉及 23 家企业；两项省区集采中选 52 条，最低约 293 元、最高 1080 元，中位价 450 元、均价 494 元，350 至 550 元区间占约六成。国产旗舰产品误差指标进入 8% 至 9%，国产品牌份额突破七成。国家医保局已将连续动态血糖监测纳入价格规范重点，截至 2025 年底多省纳入门诊慢特病报销，比例不低于 50%，但各省口径仍不统一。",
+     "summary_en": "As of December 2026 China had approved 36 class III licences for continuous glucose monitoring systems from 23 companies. Two provincial pooled procurements selected 52 products at roughly 293 to 1,080 yuan, median 450 yuan and average 494 yuan, with about 60% falling between 350 and 550 yuan. Domestic flagships reached mean absolute relative error of 8-9% and domestic brands now hold over 70% share. The medical insurance authority has prioritised CGM price governance, and by end-2025 several provinces reimbursed it at 50% or more, though criteria still vary."
+    }
+   ]
+  }
+ ]
+}
