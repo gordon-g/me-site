@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-25",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月19日 — 12月25日（最近 7 天）",
+ "range_en": "Dec 19 – Dec 25, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "热灭活加氏乳杆菌 28 人交叉试验：单次摄入后脑电 α 波增强、副交感活性上升",
+     "title_en": "Heat-inactivated Lacticaseibacillus gasseri in a 28-person crossover trial: a single dose boosts EEG alpha power and parasympathetic activity",
+     "url": "https://www.fmif.com.cn/h-nd-4880.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（Frontiers in Nutrition）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (Frontiers in Nutrition)",
+     "date": "2026-12-25",
+     "summary_zh": "一项双盲、随机、交叉、安慰剂对照试验纳入 28 名 20–44 岁健康成人，单次口服热灭活加氏乳杆菌片剂后 60 分钟内，脑电 α 功率相对基线的增幅大于安慰剂，心率变异性中反映副交感活性的 RMSSD 也呈增强方向；体外肠嗜铬细胞实验显示血清素分泌发生变化。作者强调这只是单次、1 小时的小样本替代终点结果，未评估焦虑量表或睡眠等临床结局。",
+     "summary_en": "In a double-blind, randomized, crossover, placebo-controlled trial of 28 healthy adults aged 20–44, a single dose of heat-inactivated Lacticaseibacillus gasseri tablets produced a larger increase in EEG alpha power from baseline than placebo within 60 minutes, with the parasympathetic HRV index RMSSD also trending higher; in vitro enterochromaffin cells showed altered serotonin release. The authors stress this is a one-dose, one-hour surrogate-endpoint study in a small sample that did not assess clinical outcomes such as anxiety scores or sleep."
+    },
+    {
+     "title_zh": "甲硫氨酸循环给蛋白「贴标签」：甲基化状态决定结直肠癌抑制蛋白能否被降解",
+     "title_en": "The methionine cycle tags proteins: methylation status gates degradation of a colorectal cancer suppressor",
+     "url": "https://www.fmif.com.cn/h-nd-4873.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（Cancer Research，哈尔滨工业大学）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (Cancer Research, Harbin Institute of Technology)",
+     "date": "2026-12-25",
+     "summary_zh": "哈尔滨工业大学胡颖团队在结直肠癌模型中发现，一个在肿瘤中显著下调、低表达者分期更晚的抑制蛋白，可促干性核心蛋白泛素化并经蛋白酶体降解，且不依赖经典 Hippo 通路；前提是靶蛋白特定位点先完成去甲基化。甲硫氨酸循环代谢物经甲基转移酶给靶蛋白加甲基、阻断结合而稳定致癌蛋白，药理抑制该酶可恢复降解并抑制肿瘤生长。",
+     "summary_en": "In colorectal cancer models, Hu Ying's team at Harbin Institute of Technology found that a suppressor protein markedly downregulated in tumours — and linked to later stage and worse prognosis when low — promotes ubiquitination and proteasomal degradation of a core stemness protein independently of the classic Hippo pathway, but only after the target is demethylated at a specific site. Methionine-cycle metabolites act through a methyltransferase to methylate the target, blocking the interaction and stabilizing the oncoprotein; pharmacologically inhibiting the enzyme restored degradation and curbed tumour growth."
+    },
+    {
+     "title_zh": "iMeta 综述：短链脂肪酸、次级胆汁酸与一碳底物如何改写肿瘤「基因开关」",
+     "title_en": "iMeta review: how short-chain fatty acids, secondary bile acids and one-carbon substrates rewrite cancer's epigenetic switches",
+     "url": "https://www.fmif.com.cn/h-nd-4875.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（iMeta 综述）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (iMeta review)",
+     "date": "2026-12-25",
+     "summary_zh": "2026 年发表于 iMeta 的综述梳理了肠道菌群代谢物影响肿瘤表观遗传的三条路径：丁酸抑制组蛋白去乙酰化酶、使染色质更开放；次级胆汁酸经胆汁酸受体信号牵动 DNA 甲基化重塑；叶酸与维生素 B12 经一碳代谢提供甲基供体。综述同时强调菌群—代谢物—表观调控是双向放大的回路而非单向因果，不能据此宣称某种食物或益生菌可防癌。",
+     "summary_en": "A 2026 review in iMeta maps three routes by which gut microbial metabolites shape cancer epigenetics: butyrate inhibits histone deacetylases to keep chromatin more open; secondary bile acids drive DNA methylation remodelling through bile-acid receptor signalling; and folate and vitamin B12 supply methyl donors via one-carbon metabolism. The authors stress that the microbiota–metabolite–epigenetics relationship is a bidirectionally amplifying circuit rather than a one-way cause, so it cannot be used to claim that a food or probiotic prevents cancer."
+    },
+    {
+     "title_zh": "膳食纤维降压机制揭晓：结肠酸化被杀伤性 T 细胞「感知」，炎症随之收敛",
+     "title_en": "How fiber lowers blood pressure: killer T cells sense colonic acidity and dial down inflammation",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+     "source_zh": "ScienceDaily（Nature Cardiovascular Research，莫纳什大学）",
+     "source_en": "ScienceDaily (Nature Cardiovascular Research, Monash University)",
+     "date": "2026-12-20",
+     "summary_zh": "莫纳什大学与维多利亚心脏研究所团队在《自然·心血管研究》报告：膳食纤维被菌群发酵使大肠变酸，杀伤性 T 细胞表面的特化酸度感受器据此调节炎症输出。临床前模型中，高纤维饮食一周即测得结肠酸度上升；缺失该受体的模型不待其他诱因即高血压，心肾增大并瘢痕化，高纤维保护大打折扣；回输缺失受体的 T 细胞可直接升压，人群遗传证据亦支持。",
+     "summary_en": "Reporting in Nature Cardiovascular Research, Monash University and Victorian Heart Institute researchers show that bacterial fermentation of dietary fibre acidifies the colon, and a specialised acid sensor on killer T cells uses that signal to regulate inflammatory output. In preclinical models, one week of a high-fibre diet measurably raised colonic acidity; models lacking the receptor developed hypertension without any other trigger, with heart and kidney enlargement and scarring, and lost much of fibre's protection. Transferring receptor-deficient killer T cells raised blood pressure, and human genetic evidence supports the pathway."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "内在能力评分越高，表观遗传年龄越年轻、三年衰弱风险越低",
+     "title_en": "Higher intrinsic capacity scores track younger epigenetic age and lower three-year frailty risk",
+     "url": "https://www.fmif.com.cn/h-nd-4876.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（巴塞尔大学 / 新加坡国立大学，老年学期刊）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (University of Basel / NUS, gerontology journal)",
+     "date": "2026-12-25",
+     "summary_zh": "瑞士巴塞尔大学、新加坡国立大学与加州大学团队把世界卫生组织「内在能力」框架（行动、营养、认知、心理、感官与社交功能）与多套表观遗传时钟对照：内在能力评分越高者，一项表观年龄指标更年轻、另一项衰老速度评分更慢，未来三年发生衰弱的风险也更低。作者强调这属于关联证据，不足以证明单靠某种营养方案就能逆转表观年龄。",
+     "summary_en": "Researchers from the University of Basel, National University of Singapore and the University of California compared the WHO 'intrinsic capacity' framework — locomotion, nutrition, cognition, psychological, sensory and social function — with several epigenetic clocks. Higher intrinsic capacity scores tracked a younger value on one epigenetic age measure, a slower pace of ageing on another, and lower three-year frailty risk. The authors caution this is associative evidence and cannot show that any single nutrition regimen reverses epigenetic age."
+    },
+    {
+     "title_zh": "脂肪线粒体 DsbA-L 经脂肪因子 Serpina3m 重塑全身衰老，小鼠寿命延长",
+     "title_en": "Adipose mitochondrial DsbA-L rewires systemic aging via the adipokine Serpina3m and extends mouse lifespan",
+     "url": "https://k.sina.cn/article_5953466483_162dab073019020rht.html",
+     "source_zh": "新浪网（中南大学湘雅二医院，Nature Aging）",
+     "source_en": "Sina (Second Xiangya Hospital, Central South University, Nature Aging)",
+     "date": "2026-12-23",
+     "summary_zh": "中南大学湘雅二医院张晶晶、刘峰团队在《自然·衰老》报道，小鼠脂肪组织特异性上调线粒体伴侣蛋白 DsbA-L 后，脂肪基因表达重编程、循环脂肪因子 Serpina3m 升高，代谢与认知功能改善、寿命延长；果蝇中敲低其同源基因 Spn42De 缩短寿命、过表达则延长。人类同源基因 SERPINA3 在百岁老人中富集，小檗碱可上调 DsbA-L，提示该通路可被药物干预，且雌雄两性均获益。",
+     "summary_en": "Zhang Jingjing and Liu Feng's team at the Second Xiangya Hospital of Central South University reported in Nature Aging that raising the mitochondrial chaperone DsbA-L specifically in mouse adipose tissue reprogrammed fat gene expression, elevated circulating Serpina3m, improved metabolic and cognitive function and extended lifespan. Knocking down its Drosophila orthologue Spn42De shortened lifespan, while overexpression extended it. The human orthologue SERPINA3 is enriched in centenarians, and berberine upregulates DsbA-L, suggesting the pathway is druggable; benefits appeared in both sexes."
+    },
+    {
+     "title_zh": "NMRK2 介导的 NAD⁺ 补救合成是心肌再生代谢开关，补烟酰胺核糖可促成年心梗修复",
+     "title_en": "NMRK2-driven NAD⁺ salvage is a metabolic switch for heart regeneration; nicotinamide riboside boosts repair after adult MI",
+     "url": "https://news.bioon.com/article/9cdb9e16091f.html",
+     "source_zh": "生物谷（Cell Stem Cell，中山大学 / 深圳湾实验室）",
+     "source_en": "Bioon (Cell Stem Cell, Sun Yat-sen University / Shenzhen Bay Laboratory)",
+     "date": "2026-12-24",
+     "summary_zh": "中山大学曹楠与深圳湾实验室张喆团队 12 月 22 日在《细胞·干细胞》在线发表研究：新生小鼠心脏再生依赖烟酰胺核糖激酶 2（NMRK2）介导的 NAD⁺ 补救合成，后者驱动糖酵解—乙酰辅酶 A 通量及核柠檬酸穿梭依赖的蛋白乙酰化，使转录因子 MEF2 乙酰化并激活促再生基因网络。敲除 Nmrk2 损害新生心脏修复；成年心梗小鼠补充烟酰胺核糖并激活心肌 NMRK2，可见心肌细胞增殖、组织重建与心功能恢复。",
+     "summary_en": "Cao Nan of Sun Yat-sen University and Zhang Zhe of Shenzhen Bay Laboratory reported online in Cell Stem Cell on December 22 that neonatal mouse heart regeneration depends on NMRK2-mediated NAD⁺ salvage, which drives glycolytic acetyl-CoA flux and nuclear citrate-shuttle-dependent protein acetylation, acetylating the transcription factor MEF2 and switching on pro-regenerative gene networks. Deleting Nmrk2 impaired neonatal repair; in adult mice after myocardial infarction, nicotinamide riboside plus myocardial NMRK2 activation stimulated cardiomyocyte proliferation, tissue reconstruction and functional recovery."
+    },
+    {
+     "title_zh": "减重进入「复方时代」：平均减 22.7%，瘦体重流失把功能指标推上台面",
+     "title_en": "Weight loss enters the combination era: 22.7% average loss, but lean-mass loss puts physical function on the label",
+     "url": "https://www.fmif.com.cn/h-nd-4865.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（FDA 批准与三期试验综述）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (FDA approval and phase 3 review)",
+     "date": "2026-12-25",
+     "summary_zh": "据公开审批与三期数据梳理，诺和诺德胰淀素类似物与肠促胰岛素复方获 FDA 批准，68 周平均减重约 22.7%、逾三成受试者减重超 30%，身体功能评分改善 25.9 分（安慰剂 14 分）；三靶点药物头对头 80 周减重 28.9% 对 23.5%。但覆盖 262 项试验、近 10 万人的网络荟萃分析显示，减重越强、瘦体重丢失越多，中老年人需把握力、步速、抗阻训练与蛋白摄入一并纳入评估。",
+     "summary_en": "Reviewing approvals and phase 3 data, the piece notes that Novo Nordisk's amylin analogue plus incretin combination won FDA approval, with roughly 22.7% average weight loss at 68 weeks and more than 30% of participants losing over 30%; physical function scores improved by 25.9 points versus 14 on placebo. A triple agonist lost 28.9% versus 23.5% at 80 weeks in a head-to-head study. But a network meta-analysis of 262 trials and nearly 100,000 patients shows greater weight loss tracks greater lean-mass loss, so older adults should also track grip strength, gait speed, resistance training and protein intake."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "10 人四天中午限时进食：夜间血糖波动指标下降，平均血糖未变",
+     "title_en": "Four days of midday time-restricted eating in 10 adults: night-time glucose variability falls, average glucose does not",
+     "url": "https://www.fmif.com.cn/h-nd-4872.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（预印本，探索性研究）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (preprint, exploratory study)",
+     "date": "2026-12-25",
+     "summary_zh": "一项预印本探索性研究纳入 10 名超重或肥胖成人，先记录习惯进食窗口，再连续四天把窗口收窄至 11:00–19:00，随后恢复原状，全程佩戴持续葡萄糖监测。实际中位进食窗口由 10.4 小时缩至 6.9 小时；夜间血糖变异系数下降约 4.7 个百分点、平均日内差值下降约 5.2 mg/dL，撤除后部分改善仍持续；24 小时与夜间平均血糖均无显著变化。样本小、未随机、未经同行评议。",
+     "summary_en": "In a preprint exploratory study, 10 overweight or obese adults recorded their habitual eating window, narrowed it to 11:00–19:00 for four days, then returned to baseline, wearing continuous glucose monitors throughout. Median eating window fell from 10.4 to 6.9 hours; night-time glucose coefficient of variation dropped about 4.7 percentage points and mean intra-day difference about 5.2 mg/dL, with some improvement persisting after withdrawal. Neither 24-hour nor night-time average glucose changed significantly; the sample is small, non-randomised and not peer-reviewed."
+    },
+    {
+     "title_zh": "PREDIMED-Plus 六年：强化地中海饮食加运动与行为支持，2 型糖尿病风险降 31%",
+     "title_en": "PREDIMED-Plus at six years: energy-reduced Mediterranean diet plus activity and support cuts type 2 diabetes risk by 31%",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+     "source_zh": "ScienceDaily（Annals of Internal Medicine，PREDIMED-Plus）",
+     "source_en": "ScienceDaily (Annals of Internal Medicine, PREDIMED-Plus)",
+     "date": "2026-12-22",
+     "summary_zh": "欧洲最大营养试验 PREDIMED-Plus 在西班牙 100 余家基层卫生中心纳入 4,746 名 55–75 岁超重或肥胖伴代谢综合征成人，随访六年。干预组在传统地中海饮食基础上每日减少约 600 千卡、增加快走与力量平衡训练并接受持续专业指导，2 型糖尿病发病风险较仅接受传统地中海饮食建议组降低 31%，结果发表于《内科学年鉴》。",
+     "summary_en": "PREDIMED-Plus, Europe's largest nutrition trial, enrolled 4,746 overweight or obese adults aged 55–75 with metabolic syndrome across more than 100 Spanish primary care centres and followed them for six years. The intervention group followed a traditional Mediterranean diet with about 600 fewer kcal per day, added brisk walking and strength and balance training, and received ongoing professional guidance; their type 2 diabetes risk was 31% lower than that of participants given only traditional Mediterranean diet advice, the results published in Annals of Internal Medicine."
+    },
+    {
+     "title_zh": "特医食品新国标一周年：糖尿病、肥胖症、肌肉衰减症、炎性肠病 4 项特定全营养标准征求意见",
+     "title_en": "One year of China's new FSMP standards: four disease-specific standards in consultation, covering diabetes, obesity, muscle wasting and IBD",
+     "url": "http://www3.xinhuanet.com/health/20261222/bb04f587cb2648b7a1b47e11970c4828/c.html",
+     "source_zh": "新华网（国家卫生健康委在线访谈）",
+     "source_en": "Xinhua (National Health Commission online interview)",
+     "date": "2026-12-22",
+     "summary_zh": "国家卫健委在线访谈介绍，GB 29922—2025 新增部分营养调整型全营养、膳食纤维组件、术前碳水配方等类别，并在特定全营养与非全营养项下开放「其他」类；GB 31662—2025 肿瘤全营养已发布，糖尿病、肥胖症及减重手术、肌肉衰减症、炎性肠病 4 项特定全营养国标正在公开征求意见，肾病、肝病、呼吸系统疾病标准继续推进；江苏、山东已全省统一使用临时医保编码。",
+     "summary_en": "An online interview hosted by the National Health Commission explains that GB 29922—2025 adds partially nutrient-adjusted complete formulas, dietary fibre components and preoperative carbohydrate formulas, and opens an 'other' category under both disease-specific and non-disease-specific complete formulas. GB 31662—2025 for oncology is already published, while drafts for diabetes, obesity and bariatric surgery, sarcopenia and inflammatory bowel disease are out for public comment, with kidney, liver and respiratory standards still in progress; Jiangsu and Shandong use a unified temporary reimbursement code."
+    },
+    {
+     "title_zh": "《2027 中国肌肉健康消费市场白皮书》调研：49% 减重人群精力下降，72% 用 AI 了解肌肉健康",
+     "title_en": "China muscle-health white paper survey: 49% of weight-loss consumers report low energy and 72% use AI to learn about muscle health",
+     "url": "https://www.nhnexpo.com/News/View/1486",
+     "source_zh": "NHNE 健康营养行业日报（意略明）",
+     "source_en": "NHNE Health Nutrition Industry Daily (Illuminera)",
+     "date": "2026-12-24",
+     "summary_zh": "意略明披露《2027 中国肌肉健康消费市场白皮书》调研数据：49% 减重人群感到精力下降，31% 提物或爬楼更费力，43% 非常认同「保持肌肉力量与减轻体重同样重要」；买过蛋白粉的减重人群中 63% 曾因没胃口、恶心而少喝或没喝。同等效果与月支出下 27% 愿长期用冲调粉剂，免冲调形态合计 57%；72% 受访者通过 AI 工具了解肌肉健康信息。",
+     "summary_en": "Illuminera released survey data from its forthcoming 2027 China Muscle Health Consumer Market white paper: 49% of people losing weight felt less energetic, 31% found lifting or climbing stairs harder, and 43% strongly agreed that preserving muscle strength matters as much as weight loss; among protein-powder buyers, 63% had drunk less or none because of poor appetite or nausea. At equal effect and monthly cost, 27% would use shake mixes long-term versus 57% for ready-to-drink formats; 72% turn to AI tools for muscle-health information."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "甘肃药店医保个账「白名单」：蓝帽子保健食品不得入列，特医食品单独成类",
+     "title_en": "Gansu's pharmacy reimbursement whitelist: 'blue-hat' health foods excluded, FSMP listed as its own category",
+     "url": "https://ylbz.gansu.gov.cn/ylbzj/c105248/202612/174445642.shtml",
+     "source_zh": "甘肃省医疗保障局",
+     "source_en": "Gansu Provincial Healthcare Security Administration",
+     "date": "2026-12-24",
+     "summary_zh": "甘肃省医保局 12 月 24 日公布《关于建立甘肃省定点零售药店职工医保个人账户支付范围管理清单制度的通知》，2027 年 1 月 1 日起施行、有效期五年。白名单含药品、医疗器械、医用耗材、体外诊断试剂、特殊医学用途配方食品、医用消毒用品六类；带「蓝帽子」标识的保健食品、养生保健产品、智能穿戴设备及「械字号马甲」一律不得纳入，白名单外产品不得使用个账支付。",
+     "summary_en": "Gansu's healthcare security bureau published a notice on December 24 establishing a whitelist for what retail pharmacies may bill to employees' individual medical accounts, effective January 1, 2027 for five years. The list covers six categories — drugs, medical devices, consumables, in-vitro diagnostics, foods for special medical purposes and medical disinfectants. 'Blue-hat' health foods, wellness products, smart wearables and devices posing as registered medical products are all excluded, and anything off the list cannot be paid for from individual accounts."
+    },
+    {
+     "title_zh": "国内首项预包装食品数字标签国标发布：一码对应一款食品，2027 年 4 月 1 日实施",
+     "title_en": "China issues its first national standard for digital food labels: one code per product, effective April 1, 2027",
+     "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_7bf1e6d0342a4527af02d469d829066d.html",
+     "source_zh": "国家市场监督管理总局",
+     "source_en": "State Administration for Market Regulation",
+     "date": "2026-12-23",
+     "summary_zh": "市场监管总局 12 月 23 日批准发布《预包装食品数字标签二维码通用技术要求》（GB/T 48291—2026），2027 年 4 月 1 日实施。标准要求把商品条码与产品身份标识编入二维码，一个码唯一对应一款食品；内容须存于管理平台，操作日志与维护记录保存至保质期满后至少六个月、修改历史可追溯，不得设置影响阅读的弹窗；数字标签支持页面放大、语音播报及按份量换算的营养标示。",
+     "summary_en": "SAMR approved and issued the General Technical Requirements for QR Codes in Digital Labels of Prepackaged Foods (GB/T 48291—2026) on December 23, effective April 1, 2027. The standard encodes the product barcode and identity into one QR code uniquely tied to a single food; content must sit on a management platform, with operation logs kept at least six months past shelf life, traceable edit history, and no pop-ups that interfere with reading. Digital labels must support zooming, voice read-out and nutrition declarations converted per serving."
+    },
+    {
+     "title_zh": "浙大智慧绿洲与华润三九共研多孔淀粉递送益生菌：模拟胃酸 3 小时存活率近 100%",
+     "title_en": "Zhejiang University and CR Sanjiu use porous starch to deliver probiotics, with nearly 100% survival after 3 hours in simulated gastric acid",
+     "url": "https://tidenews.com.cn/news.html?id=3649490",
+     "source_zh": "潮新闻（浙江大学长三角智慧绿洲创新中心、华润三九）",
+     "source_en": "Tidenews (Zhejiang University Innovation Center / CR Sanjiu)",
+     "date": "2026-12-23",
+     "summary_zh": "浙江大学长三角智慧绿洲创新中心与华润三九联合研发的活性乳酸菌粉 12 月 23 日上线销售。团队以食品级多孔淀粉为载体，把微孔孔径控制在约 1.5 微米，让菌体嵌入淀粉骨架、再以磷酸盐原位交联封存；模拟胃酸浸泡 3 小时后存活率接近 100%，同类产品多数不足 30%。双方 2024 年 5 月共建创新递送技术联合研究院，技术已申请发明专利 2 件。",
+     "summary_en": "An active lactic-acid bacteria powder co-developed by Zhejiang University's Yangtze Delta Innovation Center and CR Sanjiu went on sale on December 23. Using food-grade porous starch with pores of about 1.5 micrometres, bacteria are embedded in the starch scaffold and sealed by in-situ phosphate cross-linking; survival was close to 100% after three hours in simulated gastric acid, versus under 30% for most comparable products. The partners founded a joint delivery-technology institute in May 2024; two invention patents have been filed."
+    },
+    {
+     "title_zh": "睡眠补充剂市场报告：2025 年 78.5 亿美元，2036 年将达 171.5 亿美元",
+     "title_en": "Sleep supplement market report: $7.85 billion in 2025, heading to $17.15 billion by 2036",
+     "url": "https://www.researchandmarkets.com/reports/6300405/sleep-supplements-market-global-forecast",
+     "source_zh": "Research and Markets（全球睡眠补充剂市场预测 2026–2036）",
+     "source_en": "Research and Markets (Global Sleep Supplements Market Forecast 2026–2036)",
+     "date": "2026-12-22",
+     "summary_zh": "Research and Markets 12 月 22 日发布《2026–2036 年全球睡眠补充剂市场预测》：2025 年市场规模为 78.5 亿美元，预计 2036 年增至 171.5 亿美元，年复合增长率 7.4%。报告把镁元素与无褪黑素产品列为需求增长最显著的品类，并指出亚太地区将成为加速增长的核心动力，反映消费者对低依赖风险睡眠方案的偏好正在上升。",
+     "summary_en": "Research and Markets released its Global Sleep Supplements Market Forecast 2026–2036 on December 22: the market was worth $7.85 billion in 2025 and is projected to reach $17.15 billion by 2036, a compound annual growth rate of 7.4%. The report flags magnesium and melatonin-free products as the fastest-growing categories in demand, and names Asia-Pacific as the core engine of accelerating growth."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "血糖血压「抬腕同看」：腕式动态血压获二类证、CGM 获三类证，MARD 7.06%",
+     "title_en": "Blood pressure and glucose on the wrist: 24-hour wrist BP monitor and CGM (MARD 7.06%) clear Chinese registration",
+     "url": "https://www.fmif.com.cn/h-nd-4871.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（行业峰会新品）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (industry summit products)",
+     "date": "2026-12-25",
+     "summary_zh": "12 月下旬一场行业峰会亮相两款连续监测产品：腕部动态血压记录仪获国家药监局二类证，支持 24 小时动态血压与夜间自动静默测量；持续葡萄糖监测系统获三类证，佩戴后 30 分钟出值、每分钟刷新、最长 16 天，临床试验平均绝对相对误差 7.06%，传感器重约 1.56 克、厚 2.9 毫米。报道强调组织间液滞后、夜间测量可能干扰睡眠、数据须进入随访流程三条边界。",
+     "summary_en": "At a late-December industry summit two continuous-monitoring products debuted: a wrist-worn ambulatory blood pressure recorder cleared as a Class II device for 24-hour monitoring with silent night-time readings, and a continuous glucose monitor cleared as Class III that reports within 30 minutes, refreshes every minute for up to 16 days and showed a MARD of 7.06% in trials, in a sensor weighing about 1.56 g and 2.9 mm thick. The piece flags interstitial-fluid lag, sleep disturbance from night measurements, and the need for data to feed follow-up."
+    },
+    {
+     "title_zh": "GluCoCare 整群随机试验：基层诊所加用 CGM，糖化血红蛋白多降 0.33 个百分点",
+     "title_en": "GluCoCare cluster-randomised trial: CGM in primary care adds a modest 0.33 percentage-point HbA1c reduction",
+     "url": "https://www.fmif.com.cn/h-nd-4869.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（GluCoCare 整群随机试验）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (GluCoCare cluster-randomised trial)",
+     "date": "2026-12-25",
+     "summary_zh": "2026 年 12 月发表的 GluCoCare 试验把美国明尼苏达与威斯康星 50 家基层诊所整群随机分组，纳入 360 名使用胰岛素的成人，基线糖化血红蛋白约 8.8%。12 个月后 CGM 组下降 0.80 个百分点、指尖血组下降 0.47 个百分点，组间差 0.33 个百分点，作者称之为温和增益；糖尿病痛苦评分无差异，随访中跨组使用监测方式亦稀释了组间差别。ADA 2027 标准已扩大 CGM 推荐范围。",
+     "summary_en": "Published in December 2026, the GluCoCare trial randomised 50 primary care clinics in Minnesota and Wisconsin and enrolled 360 insulin-using adults with a mean baseline HbA1c of about 8.8%. At 12 months HbA1c fell 0.80 percentage points with CGM versus 0.47 with fingerstick testing, a 0.33-point between-group difference the authors call modest. Diabetes distress scores did not differ, and crossover between testing methods diluted the contrast. The ADA's 2027 standards have broadened CGM recommendations."
+    },
+    {
+     "title_zh": "两例 1 型糖尿病患儿在乐城装上闭环胰岛素系统：算法接手基础率，家庭仍需估算进餐",
+     "title_en": "Two children with type 1 diabetes receive closed-loop insulin systems in Lecheng: the algorithm takes over basals, families still count carbs",
+     "url": "https://www.fmif.com.cn/h-nd-4870.html",
+     "source_zh": "亚太功能医学暨长寿科技创新大会（瑞金医院海南医院 / 博鳌乐城）",
+     "source_en": "Asia-Pacific Functional Medicine & Longevity Congress (Ruijin Hainan Hospital / Boao Lecheng)",
+     "date": "2026-12-25",
+     "summary_zh": "12 月 21 日，两名长期每日多次注射的 1 型糖尿病患儿在上海交大医学院附属瑞金医院海南医院完成闭环胰岛素输注系统装戴。系统由持续葡萄糖监测、无管路贴片式胰岛素泵与自学习控制算法构成，适用 2–75 岁。报道援引 NEJM 2020 试验：6–13 岁患儿使用 16 周后目标范围内时间由 53% 升至 67%，每日多出约 2.6 小时且未增加低血糖。项目依托博鳌乐城临床急需进口药械特许政策。",
+     "summary_en": "On December 21 two children with type 1 diabetes, previously on multiple daily injections, received closed-loop insulin delivery systems at Ruijin Hospital's Hainan campus. The system combines a continuous glucose monitor, a tubeless patch pump and a self-learning control algorithm, and is indicated for ages 2–75. The report cites a 2020 NEJM trial in which children aged 6–13 spent 53% to 67% of time in range after 16 weeks, about 2.6 more hours per day without extra hypoglycaemia. The case relies on Boao Lecheng's special import policy for urgently needed devices."
+    },
+    {
+     "title_zh": "两部门发文推进医疗健康数智化：智能辅助诊疗、智能健康助手、电子健康档案向个人开放",
+     "title_en": "China's NDRC and data authority push health digitalisation: AI diagnosis support, health assistants and personal access to electronic records",
+     "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410783.html",
+     "source_zh": "国家发展改革委 / 国家数据局（发改数据〔2026〕1801 号）",
+     "source_en": "National Development and Reform Commission / National Data Administration",
+     "date": "2026-12-23",
+     "summary_zh": "国家发展改革委、国家数据局 12 月 23 日公布《关于开展数据赋能服务业扩能提质行动的通知》：推动数智技术赋能医疗、医保、医药「三医」协同，加快医学影像、诊疗记录、连续用药信息合规融合，提高检查检验结果互认便利化水平；打造智能辅助诊疗系统、推广智能健康助手，创新居家诊疗与个性化药械；推进电子健康档案向个人开放，并探索智慧养老院与健康监测设备。",
+     "summary_en": "On December 23 the NDRC and the National Data Administration published a notice on data-empowered service upgrading: digital technologies should support coordination of healthcare, insurance and pharmaceuticals, enable compliant integration of medical imaging, consultation records and continuous medication data, and make mutual recognition of test results easier. It calls for AI-assisted diagnosis systems and health assistants, home-based care and personalised devices, opening electronic health records to individuals, and piloting smart nursing homes equipped with health-monitoring devices."
+    }
+   ]
+  }
+ ]
+}
