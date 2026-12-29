@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-29",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月23日 — 12月29日（最近 7 天）",
+ "range_en": "Dec 23 – Dec 29, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "皮质醇看曲线不看单点：4047 人日间六次唾液，夜间偏高与死亡风险相关",
+     "title_en": "Read the cortisol curve, not a single number: six daily saliva samples in 4,047 adults link flatter decline to higher mortality",
+     "url": "http://www.fmif.com.cn/h-nd-5015.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-29",
+     "summary_zh": "Whitehall II 队列让 4047 名英国公务员在一个工作日采集六次唾液皮质醇，平均随访约六年、139 人死亡。日间下降越平缓，全因死亡风险越高（斜率每减少一个标准差风险比 1.30，心血管死亡 1.87），推力来自夜间皮质醇偏高而非晨起偏低。研究为观察性关联，无公认个人切点，「肾上腺疲劳」缺乏证据。",
+     "summary_en": "In the Whitehall II cohort, 4,047 British civil servants gave six saliva samples across one working day and were followed for about six years, during which 139 died. Flatter daytime decline tracked higher all-cause mortality (HR 1.30 per SD of slope, 1.87 for cardiovascular death), driven by elevated evening rather than low morning cortisol. The data are observational, with no agreed individual cut-off, and \"adrenal fatigue\" lacks supporting evidence."
+    },
+    {
+     "title_zh": "头发皮质醇不是万能压力计：302 名青少年双生子，关联仅见于特定亚组",
+     "title_en": "Hair cortisol is no universal stress meter: in 302 adolescent twins, links appeared only in specific subgroups",
+     "url": "http://www.fmif.com.cn/h-nd-5017.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-29",
+     "summary_zh": "昆士兰双生子青少年脑项目对 302 名青少年间隔约两年两次采集 3 厘米头发（反映约三个月累积皮质醇），同期填写抑郁、焦虑、压力与童年不良经历量表。平均浓度两次间显著下降，无性别或青春期主效应；仅男孩较高浓度对应广泛焦虑、女孩对应重度终生应激，与童年不良经历无关联。作者称其不能作为泛化的慢性压力筛查工具。",
+     "summary_en": "The Queensland Twin Adolescent Brain project collected 3 cm hair samples twice, about two years apart, from 302 adolescents to capture roughly three months of cumulative cortisol, alongside scales for depression, anxiety, stress and adverse childhood experiences. Mean concentrations fell between samplings with no sex or pubertal main effect; only boys showed a link to generalised anxiety and girls to severe lifetime stress, with none to childhood adversity. The authors say it is not a general screening tool for chronic stress."
+    },
+    {
+     "title_zh": "轻度睡眠限制就会推高皮质醇并诱发内皮氧化应激，疲劳感滞后于这些变化",
+     "title_en": "Mild sleep restriction already raises cortisol and triggers endothelial oxidative stress, with fatigue lagging behind",
+     "url": "http://www.fmif.com.cn/h-nd-5016.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-29",
+     "summary_zh": "媒体解读的《Scientific Reports》研究观察的是轻度睡眠限制而非严重失眠人群：睡眠不足推高皮质醇，同时诱发血管内皮氧化应激；受试者为女性，其下丘脑—垂体—肾上腺轴对睡眠扰动相对更敏感。研究还提示主观疲劳感往往出现在激素与血管指标变化之后，周末集中补觉难以完全抵消工作日持续缺觉的累积应激。",
+     "summary_en": "Coverage of a Scientific Reports study examined mild sleep restriction rather than severe insomnia: short sleep raised cortisol and induced endothelial oxidative stress. Participants were women, whose hypothalamic-pituitary-adrenal axis is relatively more sensitive to sleep disturbance. Fatigue tended to appear after the hormonal and vascular changes, and weekend catch-up sleep could not fully offset the accumulated stress of repeated weekday sleep loss."
+    },
+    {
+     "title_zh": "骨量流失的表观开关：ATF3–DNMT1–THBS1 轴经 DNA 甲基化调控破骨分化",
+     "title_en": "An epigenetic switch for bone loss: the ATF3-DNMT1-THBS1 axis regulates osteoclast differentiation via DNA methylation",
+     "url": "http://www.fmif.com.cn/h-nd-5014.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-29",
+     "summary_zh": "海安市人民医院与苏州大学附属第一医院团队在《Advanced Science》报告，ATF3、DNMT1 与 THBS1 构成的调控轴通过 DNA 甲基化调控破骨细胞分化，影响骨质疏松进展。研究以多组学手段提出机制框架，提示骨重建除激素、营养与机械负荷外还受表观遗传约束；目前属基础发现，不等于可用的检测或补充方案。",
+     "summary_en": "A team from Hai'an People's Hospital and the First Affiliated Hospital of Soochow University reported in Advanced Science that an axis formed by ATF3, DNMT1 and THBS1 regulates osteoclast differentiation through DNA methylation, shaping osteoporosis progression. The multi-omics work proposes a mechanistic framework suggesting bone remodelling is constrained epigenetically as well as by hormones, nutrition and mechanical load; it remains basic research, not a test or supplement regimen."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "同一天采血，生物学年龄可差出数年：34 套衰老时钟出现昼夜振荡",
+     "title_en": "Same-day blood draws can differ by years in biological age: 34 aging clocks show circadian oscillation",
+     "url": "http://www.fmif.com.cn/h-nd-5011.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-29",
+     "summary_zh": "研究汇总七组人类队列逾 2000 份时序血样（每 2–4 小时采血、至少 24 小时），测试 31 种表观遗传与 3 种转录组衰老时钟：15 个表观遗传时钟呈 24 小时节律，白天估值偏高并与中性粒细胞日间升高同步，部分时钟同日估值最大相差 3.5–7.1 岁；校正血细胞构成后振荡消失。单次检测不宜当作干预有效与否的证据。",
+     "summary_en": "Pooling more than 2,000 time-series blood samples from seven human cohorts (drawn every 2-4 hours for at least 24 hours), researchers tested 31 epigenetic and three transcriptomic aging clocks. Fifteen epigenetic clocks showed 24-hour rhythms, reading higher by day in step with daytime rises in neutrophils, with same-day estimates differing by up to 3.5-7.1 years for some clocks; the oscillation vanished after adjusting for blood cell composition. A single test should not be read as proof an intervention works."
+    },
+    {
+     "title_zh": "灵长类 40 个月热量限制：肝脏分泌的 AHSG 被提名为内源性抗衰模拟物",
+     "title_en": "40 months of calorie restriction in primates: liver-derived AHSG nominated as an endogenous geroprotective mimetic",
+     "url": "https://news.bioon.com/article/6f0d9e204010.html",
+     "source_zh": "生物谷（iNature）",
+     "source_en": "Bioon (iNature)",
+     "date": "2026-12-28",
+     "summary_zh": "中科院动物所刘光慧、曲静与北京基因组所张维琦团队 12 月 24 日在《细胞·代谢》报告：24 只 13–16 岁食蟹猴接受 30% 热量限制 40 个月，血浆蛋白组、组织 DNA 甲基化与转录组等多维时钟放缓；肝脏 FOXO3 程序活化，随年龄下降的分泌蛋白 AHSG（胎球蛋白 A）回升。老年小鼠肝脏 AHSG 基因治疗减轻衰老、炎症与衰弱。人类证据仅体外肝细胞。",
+     "summary_en": "Liu Guanghui, Qu Jing and Zhang Weiqi reported on 24 December in Cell Metabolism that 24 cynomolgus monkeys aged 13-16 years on 30% calorie restriction for 40 months showed slower plasma proteomic, tissue DNA methylation and transcriptomic aging clocks. Hepatic FOXO3 programmes were activated and AHSG (fetuin-A), a secreted protein that declines with age, rose. Liver AHSG gene therapy in aged mice reduced senescence, inflammation and frailty. Human evidence is limited to cultured hepatocytes."
+    },
+    {
+     "title_zh": "《卫报》：减重降糖药或延缓衰老，司美格鲁肽让小鼠中位寿命多 92 天",
+     "title_en": "The Guardian: weight-loss drugs may slow ageing, with semaglutide extending mouse median lifespan by 92 days",
+     "url": "https://news.qq.com/rain/a/20261229A04ZX700",
+     "source_zh": "卫报（腾讯新闻编译）",
+     "source_en": "The Guardian (via Tencent News)",
+     "date": "2026-12-29",
+     "summary_zh": "《卫报》12 月 28 日报道：加州大学伯克利分校团队此前给 20 月龄健康小鼠每日注射司美格鲁肽，中位寿命 834 天对 742 天，热量匹配的节食组在记忆与血糖调节上未获同等改善；一项 32 周 HIV 感染者随机试验中用药与表观遗传衰老放缓相关；诺和诺德未发表数据显示心脏生物学年龄低 2–4 岁。机制未明，不建议体重正常者仅为抗衰用药。",
+     "summary_en": "The Guardian reported on 28 December that UC Berkeley researchers gave healthy 20-month-old mice daily semaglutide, extending median lifespan to 834 days versus 742, while calorie-matched dieting mice did not gain the same memory and glucose benefits. A 32-week randomised trial in people with HIV linked the drug to slower epigenetic ageing, and unpublished Novo Nordisk data put heart biological age 2-4 years lower. Mechanisms are unclear and normal-weight people are not advised to use it for longevity."
+    },
+    {
+     "title_zh": "棕色脂肪与冷暴露：被低估的产热通路，随年龄增长而减少",
+     "title_en": "Brown fat and cold exposure: an overlooked thermogenic pathway that fades with age",
+     "url": "http://www.fmif.com.cn/h-nd-4953.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-28",
+     "summary_zh": "成人棕色脂肪多分布于锁骨上、颈部、脊柱旁与肾周，靠解偶联蛋白产热而非把能量存成 ATP，活性与体重指数、血糖呈负相关；年龄增长、体重上升与长期恒温环境都会让它减少。轻度冷暴露经交感 β3 受体启动产热并摄取葡萄糖与脂肪酸，但长期冷压力会推高皮质醇，心血管病或甲状腺异常者不宜自行冷疗。",
+     "summary_en": "Adult brown fat sits mainly above the clavicles, in the neck, beside the spine and around the kidneys, burning fuel for heat via uncoupling proteins instead of storing ATP, and its activity correlates inversely with BMI and glucose. Ageing, weight gain and constant indoor temperatures all reduce it. Mild cold activates thermogenesis through sympathetic beta-3 receptors and takes up glucose and fatty acids, but chronic cold stress raises cortisol, and people with cardiovascular or thyroid disease should not self-treat with cold therapy."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "2942 人队列：植物雌激素与脂肪肝的关联，由宿主 UGT1A1 与肠菌 β-葡萄糖醛酸酶共同决定",
+     "title_en": "In 2,942 adults, the plant-oestrogen and fatty liver link depends on host UGT1A1 and bacterial beta-glucuronidase",
+     "url": "http://www.fmif.com.cn/h-nd-5003.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-29",
+     "summary_zh": "安徽医科大学团队依托安徽肝病队列 2942 名成人随访近 5 年，膳食与尿液植物雌激素最高三分位者代谢相关脂肪肝风险分别低 23% 与 26%。单看 UGT1A1 rs887829-T 或肠菌 β-葡萄糖醛酸酶均无显著调节作用，二者与暴露的三者交互显著，酶丰度高且携带该变异者风险比降至 0.60。属观察性队列，不能推导为异黄酮补充剂可预防脂肪肝。",
+     "summary_en": "Using the Anhui Liver Disease cohort of 2,942 adults followed nearly five years, Anhui Medical University researchers found metabolic dysfunction-associated fatty liver risk 23% and 26% lower in the top tertiles of dietary and urinary plant oestrogens. Neither UGT1A1 rs887829-T alone nor bacterial beta-glucuronidase abundance alone modified the link, but their three-way interaction with exposure was significant, with a hazard ratio of 0.60 when enzyme abundance was high and the variant present. This is observational and does not justify isoflavone supplements for fatty liver."
+    },
+    {
+     "title_zh": "95 天周期性菊粉干预：肠菌、炎症蛋白与外周血甲基化同步改变",
+     "title_en": "95 days of cyclic inulin: gut bacteria, inflammatory proteins and blood-cell methylation shifted together",
+     "url": "http://www.fmif.com.cn/h-nd-5012.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-29",
+     "summary_zh": "《Molecular Nutrition & Food Research》第 70 卷第 24 期（12 月 16 日）一项肥胖成人纵向研究：95 天内设四个各 5 天、每日 20 克菊粉的补充阶段，伴随胰岛素敏感性改善与体重下降，同时肠道菌群、粪便代谢物、循环炎症蛋白与外周血单个核细胞 DNA 甲基化均出现改变。同期出现的多层变化不等于因果，也不构成个体补充处方。",
+     "summary_en": "A longitudinal study in obese adults published in Molecular Nutrition & Food Research (vol. 70, no. 24, 16 December) used four five-day blocks of 20 g daily inulin over 95 days. Insulin sensitivity improved and body weight fell, while gut microbiota, faecal metabolites, circulating inflammatory proteins and peripheral blood mononuclear cell DNA methylation all changed. Simultaneous changes across layers are not causal, and do not amount to an individual supplement prescription."
+    },
+    {
+     "title_zh": "先吃蔬菜、后吃主食：进餐顺序可让餐后血糖峰值降两到三成",
+     "title_en": "Vegetables first, starch last: meal sequencing can cut post-meal glucose peaks by 20-30%",
+     "url": "http://www.fmif.com.cn/h-nd-4951.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-28",
+     "summary_zh": "多项临床研究观察到，把进餐顺序改为先蔬菜、再蛋白质类、最后主食，餐后血糖峰值可下降两到三成：纤维吸水延缓胃排空，蛋白与脂肪促肠道激素分泌，让胰岛素不必短时大量释放。落地约为每餐先两拳头蔬菜、一掌鱼蛋肉豆，主食放最后并把三分之一白米白面换成全谷杂豆；但不能替代总量控制与用药。",
+     "summary_en": "Several clinical studies found that eating vegetables first, then protein, and starch last cut post-meal glucose peaks by 20-30%: fibre slows gastric emptying while protein and fat trigger gut hormones, so insulin need not surge. In practice that means two fists of vegetables, a palm of fish, egg, meat or beans, then staples, replacing a third of white rice and flour with whole grains and legumes. It does not replace portion control or medication."
+    },
+    {
+     "title_zh": "餐后八成葡萄糖由骨骼肌处置：控糖不能只盯着嘴",
+     "title_en": "Muscle handles about 80% of post-meal glucose: glucose control is not only about the plate",
+     "url": "http://www.fmif.com.cn/h-nd-4950.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-28",
+     "summary_zh": "综述指出餐后约八成葡萄糖由骨骼肌摄取处置，肌肉量越足，餐后高峰越容易被平稳接住；骨骼肌摄糖分胰岛素依赖与非依赖两条通路，后者在肌肉收缩时启动，这正是餐后散步与起身活动能压血糖的原因。建议蛋白质按每公斤体重 1.2–1.6 克分三餐、每周两到三次抗阻训练、约 150 分钟中等强度有氧。",
+     "summary_en": "A review notes that skeletal muscle disposes of about 80% of post-meal glucose, so more muscle means a larger buffer for glucose peaks. Muscle takes up glucose through an insulin-dependent route and an insulin-independent one switched on by contraction, which explains why post-meal walks and standing up lower glucose. It recommends 1.2-1.6 g protein per kg body weight split across meals, resistance training two to three times weekly, and about 150 minutes of moderate aerobic activity."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "人参皂苷 Rc 配银杏叶提取物：细胞促分泌与小鼠降糖之间隔着多远",
+     "title_en": "Ginsenoside Rc plus Ginkgo extract: how far apart are cell-level insulin secretion and mouse glucose data",
+     "url": "http://www.fmif.com.cn/h-nd-5006.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-29",
+     "summary_zh": "《Frontiers in Endocrinology》12 月 28 日发表大鼠 INS-1E 胰岛细胞与高脂加链脲佐菌素糖尿病小鼠实验：人参皂苷 Rc 联合银杏叶提取物增强葡萄糖刺激的胰岛素释放，钙电流以 L 型钙通道为主；小鼠仅见空腹血糖变化，空腹胰岛素差异未达显著，且未做糖耐量试验，给药为注射而非口服。",
+     "summary_en": "Published on 28 December in Frontiers in Endocrinology, the study used rat INS-1E insulinoma cells and high-fat, streptozotocin-treated diabetic mice: ginsenoside Rc plus Ginkgo biloba extract enhanced glucose-stimulated insulin release, with calcium currents mainly through L-type channels. In mice only fasting glucose changed, fasting insulin differences were not significant, no glucose tolerance test was run, and dosing was by injection rather than oral."
+    },
+    {
+     "title_zh": "市场监管总局发布磷虾油类保健食品消费提示：每日不超过 3 克，不能替代降脂药",
+     "title_en": "SAMR consumer notice on krill oil supplements: no more than 3 g a day, and no substitute for lipid-lowering drugs",
+     "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_cc8f7160e72d4fe4bcc3727c1e13b07c.html",
+     "source_zh": "国家市场监督管理总局",
+     "source_en": "State Administration for Market Regulation (SAMR)",
+     "date": "2026-12-28",
+     "summary_zh": "市场监管总局 12 月 28 日发布磷虾油类保健食品消费提示：磷虾油 2013 年获批新食品原料，推荐食用量每日不超过 3 克，婴幼儿、孕妇、哺乳期妇女与海鲜过敏者不宜；只有带「蓝帽子」的产品才能按注册内容声称保健功能，普通食品不得宣称降血脂，警惕「溶栓」「清血管」话术，也不建议与鱼油等 Ω-3 产品叠加。",
+     "summary_en": "SAMR issued a consumer notice on 28 December for krill oil health foods: krill oil became a new food raw material in 2013, the recommended intake is no more than 3 g per day, and infants, pregnant or breastfeeding women and people with seafood allergy should avoid it. Only products carrying the \"blue hat\" registration may claim health functions, ordinary foods cannot claim to lower blood lipids, claims about dissolving clots or clearing vessels should be treated with suspicion, and stacking with fish oil or other omega-3 products is discouraged."
+    },
+    {
+     "title_zh": "欧盟红曲米莫纳可林禁令今日生效，已上市产品可售至 2027 年 12 月 29 日",
+     "title_en": "EU ban on monacolins from red yeast rice takes effect today, with existing stock saleable until 29 December 2027",
+     "url": "https://swj.ningbo.gov.cn/col/col1229031552/art/2026/art_671fa5524610406fb4816abf96070ec4.html",
+     "source_zh": "宁波市商务局（转载预警通报）",
+     "source_en": "Ningbo Municipal Bureau of Commerce (trade alert reprint)",
+     "date": "2026-12-28",
+     "summary_zh": "欧盟委员会条例 (EU) 2026/2677 修订 (EC) 1925/2006 附件三，把红曲米来源的莫纳可林从限制使用与联盟审查清单移入禁用物质清单，12 月 29 日起生效；生效前已合法上市的含莫纳可林食品可销售至 2027 年 12 月 29 日。出口欧盟的功能食品与膳食补充剂需立即核对配方、调整库存安排。",
+     "summary_en": "EU Commission Regulation (EU) 2026/2677 amends Annex III of Regulation (EC) 1925/2006, moving monacolins from red yeast rice off the restricted and Union-review lists and onto the prohibited list, effective 29 December. Foods legally on the market before that date may be sold until 29 December 2027. Exporters of functional foods and dietary supplements to the EU should review formulations and manage stock immediately."
+    },
+    {
+     "title_zh": "蟑螂粉成了蛋白粉「平替」？专家：病媒生物不宜食用，营养也相去甚远",
+     "title_en": "Cockroach powder as a cheap protein powder substitute? Experts warn it is unsafe and nutritionally far off",
+     "url": "http://www.ce.cn/xwzx/kj/202612/t20261229_3345638.shtml",
+     "source_zh": "中国经济网",
+     "source_en": "China Economic Net",
+     "date": "2026-12-29",
+     "summary_zh": "中国经济网 12 月 29 日报道，电商与社交平台出现以美洲大蠊等烘干粉碎的「蟑螂粉」，宣称蛋白含量 70%–80%、价格仅为乳清蛋白粉十分之一。专家指出美洲大蠊是病媒生物，可携带约 40 种对脊椎动物致病的细菌，简单高温烘干难以彻底杀灭，还可能富集农残与重金属；多数人并不需要额外补蛋白。",
+     "summary_en": "China Economic Net reported on 29 December that e-commerce and social platforms are promoting \"cockroach powder\" made from dried, ground Periplaneta americana, claiming 70-80% protein at one-tenth the price of whey. Experts note the species is a disease vector carrying about 40 bacteria pathogenic to vertebrates that simple heat drying may not kill, and it can accumulate pesticide residues and heavy metals. Most people do not need extra protein at all."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "《中国糖尿病防治指南（2026 版）》见刊：器官保护优先，TIR 目标 70% 以上",
+     "title_en": "China's 2026 diabetes guideline is published: organ protection first, TIR target above 70%",
+     "url": "http://www.fmif.com.cn/h-nd-5007.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-29",
+     "summary_zh": "《中国糖尿病防治指南（2026 版）》12 月 28 日见刊《中华糖尿病杂志》：诊断仍以空腹血糖、OGTT 2 小时血糖与糖化血红蛋白为主，无典型症状者需两项达标；治疗强调心肾等靶器官保护优先的起始联合，减重 5% 为基础目标、争取 10% 以上；一般成人 TIR 目标超过 70%、TBR 低于 4%、TAR 低于 25%，老年及高危人群另行放宽。",
+     "summary_en": "China's 2026 diabetes prevention and treatment guideline appeared in the Chinese Journal of Diabetes on 28 December. Diagnosis still rests on fasting glucose, 2-hour OGTT glucose and HbA1c, with two criteria needed absent classic symptoms. Treatment prioritises initial combination therapy for cardiac and renal organ protection, sets 5% weight loss as the base goal and 10% or more for remission. For general adults, TIR should exceed 70%, TBR stay below 4% and TAR below 25%, with separate relaxed targets for older and high-risk patients."
+    },
+    {
+     "title_zh": "久坐的伤害不看总时长，而看一次连续坐多久",
+     "title_en": "Sitting harms depend less on total hours than on how long you sit at a stretch",
+     "url": "http://www.fmif.com.cn/h-nd-4952.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-28",
+     "summary_zh": "队列研究提示久坐时长最长者糖尿病风险约为最短者两倍，关键在单次连续坐多久：连续静坐三小时餐后血糖与胰岛素反应明显变差，中途起身走两分钟可部分抵消，当天已运动也不能全额抵消。机制上骨骼肌不工作使非胰岛素依赖的摄糖通路关闭、脂蛋白脂肪酶活性下降。建议每坐 60–75 分钟起身活动 3–5 分钟。",
+     "summary_en": "Cohort data suggest the longest sitters have roughly twice the diabetes risk of the shortest, with the key variable being uninterrupted sitting: three hours continuous sitting clearly worsens post-meal glucose and insulin responses, partly offset by a two-minute walk, and a workout later that day does not fully cancel it. Idle muscle shuts the insulin-independent glucose uptake route and lipoprotein lipase activity falls. Standing and moving for 3-5 minutes every 60-75 minutes is advised."
+    },
+    {
+     "title_zh": "睡眠白皮书：大学生平均睡 7.2 小时，仅约 26% 入睡规律",
+     "title_en": "Sleep white paper: Chinese students average 7.2 hours, yet only about 26% keep a regular bedtime",
+     "url": "http://www.fmif.com.cn/h-nd-5002.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-29",
+     "summary_zh": "《2026 中国睡眠健康研究白皮书》显示，受访大学生九成在零点后入睡、七成在早八点后起床，平均睡眠 7.2 小时却仅约 26% 入睡规律；北大六院门诊中 18–30 岁患者占比超过 35%，其中六成以上与作息不规律、熬夜、昼夜颠倒相关。建议先固定起床时间、周末偏差不超一小时，问题持续三周以上应就诊，褪黑素不作熬夜补救。",
+     "summary_en": "The 2026 China Sleep Health White Paper found 90% of surveyed university students go to bed after midnight and 70% get up after 8 am, averaging 7.2 hours yet with only about 26% keeping regular bedtimes. At Peking University Sixth Hospital, patients aged 18-30 make up over 35% of the sleep clinic, and more than 60% of their problems relate to irregular schedules and late nights. Fixing wake time, keeping weekend drift within an hour, and seeking care after three weeks are advised; melatonin is not a remedy for late nights."
+    },
+    {
+     "title_zh": "CGM 接上 12 周移动生活方式干预：三层人群糖化血红蛋白都下降，但无对照组",
+     "title_en": "CGM plus a 12-week mobile lifestyle programme: HbA1c fell in all three risk tiers, but with no control group",
+     "url": "http://www.fmif.com.cn/h-nd-5010.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-29",
+     "summary_zh": "《Journal of Clinical Medicine》一项韩国单臂分层研究：100 名受试者分为医院员工、糖尿病患者与脑血管病患者三层，接受 12 周干预（起始两周佩戴 CGM，随后一对一电话与 App 指导）。三层糖化血红蛋白均下降，脑血管病组降 0.30 个百分点；但无对照组、随访不完整率 22%（该组 38%），仅属假设生成。基线糖化更高、早期血糖变异更低者更易应答。",
+     "summary_en": "A single-arm stratified study in the Journal of Clinical Medicine enrolled 100 participants in three tiers — hospital staff, people with diabetes, and patients with cerebrovascular disease — in a 12-week programme starting with two weeks of CGM and then one-to-one phone and app coaching. HbA1c fell in all tiers, by 0.30 percentage points in the cerebrovascular group. With no control arm and 22% incomplete follow-up (38% in that group), the findings are hypothesis-generating; higher baseline HbA1c and lower early glucose variability predicted response."
+    }
+   ]
+  }
+ ]
+}
