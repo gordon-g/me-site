@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-30",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月24日 — 12月30日（最近 7 天）",
+ "range_en": "Dec 24 – Dec 30, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "GDF-15 不是又一个炎症指标：细胞应激派出的「前哨激素」如何牵动压力轴",
+     "title_en": "GDF-15 is not just another inflammation marker: how a cellular-stress 'sentinel hormone' tugs at the stress axis",
+     "url": "http://www.fmif.com.cn/h-nd-5056.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-30",
+     "summary_zh": "《内分泌评论》2026 年综述梳理生长分化因子 15：细胞在能量不足、氧化或炎症应激时分泌，经脑干受体抑制摄食并诱发恶心，还与下丘脑—垂体—肾上腺轴互为回路，糖皮质激素信号可解释其部分心血管与代谢关联。作者强调这是机制框架，单项升高不能诊断压力轴异常，须结合症状、时点与动态变化判断。",
+     "summary_en": "A 2026 review in Endocrine Reviews examines GDF-15: secreted by cells under energy deficit, oxidative or inflammatory stress, it acts on brainstem receptors to suppress food intake and trigger nausea, and forms a reciprocal loop with the hypothalamic-pituitary-adrenal axis, with glucocorticoid signalling explaining some of its cardiovascular and metabolic links. The authors stress this is a mechanistic framework: one elevated value cannot diagnose a broken stress axis and must be read alongside symptoms, sampling time and trajectory."
+    },
+    {
+     "title_zh": "皮质醇与认知的关系要看采样时点：12 项研究、940 人，下午傍晚偏高只牵涉执行功能",
+     "title_en": "Cortisol and cognition depend on sampling time: 12 studies, 940 people, higher afternoon-evening cortisol tied only to executive function",
+     "url": "http://www.fmif.com.cn/h-nd-5066.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-30",
+     "summary_zh": "《心理学医学》汇总 12 项研究、940 名参与者发现，采样时点显著调节皮质醇与执行功能的关联：下午与傍晚皮质醇偏高与执行功能较差呈负相关（相关系数约负零点二七），其余认知域未见稳健关联。敏感性分析提示剔除一项高影响研究后，清晨皮质醇与注意、工作记忆呈负向关联。作者认为基础皮质醇不宜当作认知功能的通用标志物。",
+     "summary_en": "A synthesis of 12 studies in 940 participants found that sampling time significantly moderates the cortisol-cognition link: higher afternoon and evening cortisol correlated with poorer executive function (r about -0.27), while other domains showed no robust association. Sensitivity analysis suggested a negative morning-cortisol link with attention and working memory after removing one influential study. The authors conclude basal cortisol is not a universal biomarker of cognition."
+    },
+    {
+     "title_zh": "经前情绪低落不等于黄体素不足：PMS、PMDD 与「经前加重」要先分清",
+     "title_en": "Premenstrual low mood is not automatically low progesterone: separate PMS, PMDD and premenstrual exacerbation first",
+     "url": "http://www.fmif.com.cn/h-nd-5047.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-30",
+     "summary_zh": "2026 年 12 月一篇内分泌临床综述指出，经前症候群、经前不悦症与「经前加重」时间线不同：PMDD 以情绪症状为核心，经前最后一周明显、经后缓解；原有抑郁或偏头痛在经前变重属另一类。确诊靠连续两个周期逐日记录而非单次抽血，汇总分析显示确诊患病率约 3.2%，机制更可能是大脑对正常激素波动的敏感性差异。",
+     "summary_en": "A December 2026 endocrine review argues that PMS, PMDD and premenstrual exacerbation follow different timelines: PMDD centres on mood symptoms peaking in the final premenstrual week and easing after menses, while pre-existing depression or migraine that worsens before menses is a separate category. Diagnosis rests on daily records across at least two cycles rather than a single blood draw; pooled data put confirmed prevalence near 3.2%, with mechanism more likely differential brain sensitivity to normal hormonal swings."
+    },
+    {
+     "title_zh": "免疫衰老与炎症老化互相「喂养」：单靠抗炎或单靠增强免疫都难打断循环",
+     "title_en": "Immunosenescence and inflammaging feed each other: neither anti-inflammation nor immune boosting alone breaks the loop",
+     "url": "http://www.fmif.com.cn/h-nd-5019.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-29",
+     "summary_zh": "综述指出免疫衰老是免疫组成、多样性与调控的年龄相关重塑，并非所有免疫反应一律下降；炎症老化则是无急性感染的持续低度炎症。衰老细胞分泌表型、线粒体 DNA 与活性氧、内脏脂肪慢性炎症、巨细胞病毒潜伏感染及髓系偏造血共同推高炎症，又反过来损害免疫清除。干预以睡眠、运动、膳食纤维、抗炎脂肪与牙周健康为基础。",
+     "summary_en": "The review describes immunosenescence as age-related remodelling of immune composition, diversity and regulation rather than a uniform decline, and inflammaging as persistent low-grade inflammation without acute infection. Senescent-cell secretions, mitochondrial DNA and reactive oxygen species, visceral fat inflammation, latent cytomegalovirus and myeloid-skewed haematopoiesis all raise inflammation, which in turn impairs immune clearance. Sleep, exercise, fibre, anti-inflammatory fats and periodontal health remain the foundations."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "21 点至 23 点入睡，多模态衰老时钟测出的生理年龄比同龄人年轻约 3 岁",
+     "title_en": "Bedtime between 9 and 11 pm linked to a multimodal aging clock reading about three years younger",
+     "url": "http://www.fmif.com.cn/h-nd-5028.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-30",
+     "summary_zh": "多家媒体转述的一项 2026 年细胞研究把入睡时间与多模态衰老时钟并列：常在二十一点至二十三点入睡者，核心能力时钟读出的生理年龄比同龄人年轻约三岁。该时段对应褪黑素上升、核心体温下行的修复窗口。作者强调相关不等于因果，反向因果、共同生活方式与自报误差难排除，固定起床时间与逐步前移更可行。",
+     "summary_en": "A 2026 Cell study cited by several outlets lined up bedtime against multimodal aging clocks: those who usually fell asleep between 9 and 11 pm read about three years younger than their peers on a core-capability clock. That window matches rising melatonin and falling core temperature. The authors stress association is not causation: reverse causality, shared lifestyle and self-report error remain, and fixing wake time while shifting bedtime earlier by steps is more workable."
+    },
+    {
+     "title_zh": "12 周运动加膳食与发酵乳干预：衰老速度指标放缓约 2.2%，绝对年龄时钟未过多重校正",
+     "title_en": "12 weeks of exercise, diet and fermented yoghurt: aging-pace marker slowed about 2.2%, absolute clocks did not survive correction",
+     "url": "http://www.fmif.com.cn/h-nd-5061.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-30",
+     "summary_zh": "《衰老》期刊随机对照试验纳入 50 岁以上超重男性，12 周多模式干预（运动、膳食指导加每日含长双歧杆菌特定菌株的酸奶）后，反映衰老速度的甲基化指标放缓约百分之二点二，对照组无变化；但控制多重比较后各项生物年龄时钟均未保持显著。样本小、周期短，作者视之为方向性信号，不能换算成个人年轻几岁。",
+     "summary_en": "In an Aging randomized controlled trial of overweight men aged 50 and over, 12 weeks of multimodal intervention (exercise, dietary guidance plus daily yoghurt with a specific Bifidobacterium longum strain) slowed a methylation-based pace-of-aging marker by about 2.2%, with no change in controls; after false-discovery-rate correction, none of the absolute biological-age clocks stayed significant. Small and short, the study suggests direction rather than personal years reversed."
+    },
+    {
+     "title_zh": "面部皱纹与血液甲基化：700 余名波兰参与者，表观时钟与皱纹面积、光老化相关",
+     "title_en": "Facial wrinkles and blood methylation: in 700-plus Polish participants, epigenetic clocks tracked wrinkle area and photoaging",
+     "url": "http://www.fmif.com.cn/h-nd-5062.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-30",
+     "summary_zh": "《老年学》整合分析纳入 700 余名波兰参与者，全表观组扫描找到映射至 151 个位点的差异甲基化胞嘧啶，含 EDAR、NRG1 等皱纹相关候选基因。控制主要遗传变异后关联仅轻微减弱；加速表观衰老与皱纹面积、光老化、毛细血管扩张及主观感知年龄相关。甲基化与遗传联合对皱纹面积解释度约百分之五十九，属统计拟合而非个人判决。",
+     "summary_en": "An integrative Gerontology analysis of over 700 Polish participants identified differentially methylated cytosines mapping to 151 loci, including wrinkle-linked candidates such as EDAR and NRG1. Associations barely weakened after controlling for major genetic variants; accelerated epigenetic aging tracked wrinkle area, photoaging, telangiectasia and perceived age. Combined methylation and genetic data explained about 59% of wrinkle-area variance in the model, which is statistical fit, not a personal verdict."
+    },
+    {
+     "title_zh": "167 篇动物研究荟萃：雷帕霉素延寿幅度与饮食限制相当，二甲双胍未见显著效应",
+     "title_en": "Meta-analysis of 167 animal studies: rapamycin matches dietary restriction on lifespan, metformin shows no clear effect",
+     "url": "https://biocracked.com/zh/article/rapamycin-beat-metformin-shengming-zhangkuo",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-29",
+     "summary_zh": "《Aging Cell》荟萃分析汇总 167 篇文献、八类脊椎动物，比较雷帕霉素、二甲双胍与饮食限制的寿命效应：雷帕霉素延寿幅度与饮食限制相当，二甲双胍未显示显著延寿，且未见可靠性别模式。作者提醒证据仅限动物，异质性与发表偏倚明显；雷帕霉素是免疫抑制剂与处方药，不能据此自行用药。",
+     "summary_en": "An Aging Cell meta-analysis pooled 167 papers across eight vertebrate classes to compare rapamycin, metformin and dietary restriction: rapamycin matched dietary restriction for lifespan extension, metformin showed no significant effect, and no reliable sex pattern emerged. The authors caution the evidence is animal-only with high heterogeneity and publication bias, and that rapamycin is an immunosuppressant prescription drug that must not be self-used on this basis."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "48.9 万人中国队列：青春期严重食物短缺与成年后癌症风险相关，胃癌胰腺癌点估计最高",
+     "title_en": "In a 489,000-person Chinese cohort, severe food shortage in adolescence tracked higher adult cancer risk",
+     "url": "http://www.fmif.com.cn/h-nd-5063.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-30",
+     "summary_zh": "基于中国慢性病前瞻性研究，纳入 48.97 万名成人，早期严重食物短缺经标准化访谈回顾，癌症结局经死亡登记与医保理赔随访至 2018 年底。结果显示青春期暴露的校正风险比最高，男性与农村居民关联更强，胃癌与胰腺癌点估计最高。作者提出表观遗传、代谢激素与免疫发育三条机制，并强调自报暴露与残余混杂的限制。",
+     "summary_en": "Drawing on the China Kadoorie Biobank of 489,665 adults, early severe food shortage was recalled through standardised interviews and cancer outcomes were followed to end-2018 via death registries and insurance claims. Adjusted risk ratios were highest for adolescent exposure, stronger in men and rural residents, with gastric and pancreatic cancer point estimates highest. The authors propose epigenetic, metabolic-hormonal and immune-development pathways while stressing recall and residual-confounding limits."
+    },
+    {
+     "title_zh": "BRAVO 试验 337 人：每日 1 克小檗碱半年，内脏脂肪与肝脂肪均未下降",
+     "title_en": "BRAVO trial in 337 adults: one gram of berberine daily for six months did not cut visceral or liver fat",
+     "url": "https://biocracked.com/zh/article/xiao-bo-jian-nature-ozempic-wei-neng-jiang-di-bu-fu-he-gan-zhang-zhifang",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-29",
+     "summary_zh": "中国 11 家医院多中心双盲随机试验纳入 337 名无糖尿病、肥胖伴代谢相关脂肪性肝病的成人，每日 1 克小檗碱 6 个月。CT 测定的内脏脂肪面积组间差 1.4%、肝脂肪差 0.9%，置信区间均跨零；仅 LDL、载脂蛋白 B 与高敏 C 反应蛋白轻微下降。作者认为「天然 Ozempic」说法站不住脚，小檗碱不能替代已证实的减重降脂治疗。",
+     "summary_en": "A multicentre, double-blind randomized trial across 11 Chinese hospitals gave 337 adults with obesity, MASLD and no diabetes one gram of berberine daily for six months. CT-measured visceral fat area differed by 1.4% and liver fat by 0.9%, with confidence intervals crossing zero; only LDL, apolipoprotein B and hs-CRP fell slightly. The authors say the 'natural Ozempic' label does not hold and berberine cannot replace proven weight-loss and lipid care."
+    },
+    {
+     "title_zh": "HYDRAPPET 试验 36 人：每天 1 升富氢水 8 周，GLP-1 与渴求感恰好压在 p=0.05",
+     "title_en": "HYDRAPPET trial in 36 adults: one litre of hydrogen-rich water daily for 8 weeks moved GLP-1 and cravings at exactly p=0.05",
+     "url": "https://biocracked.com/zh/article/qing-shui-ti-gao-glp-1-jian-shao-yaoqiu",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-29",
+     "summary_zh": "随机双盲对照试验让 36 名肥胖成人（平均 BMI 约 30.8）每天饮用 1 升富氢水（含 15 毫克溶解氢）8 周。氢水组血浆 GLP-1 升高、渴求感下降，睡眠与胆固醇亦有改善，但多项 p 值恰好 0.05；体成分、血糖与体重无显著变化，且一位作者来自供货方。作者视其为试点信号，远不等同 GLP-1 药物效应。",
+     "summary_en": "A double-blind randomized trial gave 36 adults with obesity (mean BMI about 30.8) one litre a day of hydrogen-rich water (15 mg dissolved H2) for eight weeks. The hydrogen group saw higher plasma GLP-1 and lower cravings, with better sleep and cholesterol, but several p values sat at exactly 0.05; body composition, glucose and weight did not change, and one author works for the supplier. The authors call it a pilot signal, far from GLP-1 drug effects."
+    },
+    {
+     "title_zh": "牙周致病菌经肠道加重肝纤维化：口—肠—肝轴的动物与队列证据",
+     "title_en": "Oral pathogen worsens liver fibrosis via the gut: evidence for an oral-gut-liver axis",
+     "url": "http://www.fmif.com.cn/h-nd-5022.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-29",
+     "summary_zh": "研究发现在牙周炎合并肝纤维化患者中，肠道福赛斯坦纳菌丰度升高且与纤维化评分正相关。小鼠口服活菌后肠道紧密连接蛋白下降、通透性增加，肝内脂多糖与中性粒细胞浸润上升，肿瘤坏死因子 α 激活肝星状细胞 PI3K-AKT-mTOR 通路促胶原分泌，中和 TNF 可阻断。证据仍来自动物与关联队列，但提示牙周健康是低成本干预点。",
+     "summary_en": "Among patients with periodontitis and liver fibrosis, gut abundance of Fusobacterium nucleatum was elevated and correlated with fibrosis scores. In mice, oral live bacteria reduced tight-junction proteins and raised gut permeability, liver lipopolysaccharide and neutrophil infiltration; TNF-alpha activated PI3K-AKT-mTOR in hepatic stellate cells to drive collagen, and blocking TNF interrupted the chain. Evidence remains animal and associational, yet periodontal health looks like a cheap lever."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "NMN 250 毫克 12 周：主要终点步行测试未胜出，步速、血 NAD⁺ 与睡眠评分只是次要获益",
+     "title_en": "NMN 250 mg for 12 weeks: primary walking endpoint missed; gait speed, blood NAD+ and sleep scores were secondary gains",
+     "url": "https://biocracked.com/zh/article/nmn-cuoshi-zhuyao-mubiao-que-tisheng-busu-yu-shuimian",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-28",
+     "summary_zh": "明治控股与东京诊所团队的随机双盲试验让 60 名老年人每日服 250 毫克 NMN 或安慰剂 12 周。预设主要终点步行测试在第 4、12 周均无组间差异；次要终点中 4 米步行时间缩短、血 NAD⁺ 及代谢物升高、PSQI 白天功能障碍与总分更低。三位作者为明治员工，样本仅 60 人，结果只能用于提出假设。",
+     "summary_en": "A double-blind randomized trial from Meiji's wellness lab and a Tokyo clinic gave 60 older adults 250 mg NMN or placebo daily for 12 weeks. The prespecified primary walking endpoint showed no group difference at weeks 4 or 12; among secondary endpoints, 4-metre walk time shortened, blood NAD+ and metabolites rose, and PSQI daytime dysfunction and total scores were lower. Three authors work for Meiji and n is only 60, so the data generate hypotheses."
+    },
+    {
+     "title_zh": "77 名女性 12 周每日 5 克胶原蛋白肽：皮肤水合与屏障改善，停药 4 周仍在",
+     "title_en": "Five grams of collagen peptides daily for 12 weeks in 77 women: hydration and barrier gains persisted four weeks after stopping",
+     "url": "https://biocracked.com/zh/article/jiao-yuan-dan-pi-wen-ting-ting-chi-4-zhou",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-28",
+     "summary_zh": "《美容皮肤病学杂志》随机安慰剂对照试验纳入 77 名女性，每日 5 克活性胶原蛋白肽 12 周，皮肤水合度、经皮水分流失与真皮密度均显著优于安慰剂，且停药后第 4 周（第 16 周）改善仍存在。试验已在 ClinicalTrials.gov 登记，但五位作者中三位为企业员工，且唯一被测配方不能推及所有胶原蛋白产品。",
+     "summary_en": "A randomized placebo-controlled trial in the Journal of Cosmetic Dermatology gave 77 women 5 g of a specific collagen peptide daily for 12 weeks; skin hydration, transepidermal water loss and dermal density all beat placebo, and gains persisted at week 16, four weeks after stopping. Registered on ClinicalTrials.gov, the trial still has three of five authors employed by the company, and one tested formulation does not generalise to all collagen products."
+    },
+    {
+     "title_zh": "105 名低睾酮老年男性 12 周：Tongkat Ali 200 毫克提升总睾酮，游离睾酮无组间差异",
+     "title_en": "In 105 older men with low testosterone, 12 weeks of Tongkat Ali 200 mg raised total but not free testosterone",
+     "url": "https://biocracked.com/zh/article/tongkat-ali-200mg-ti-sheng-lao-nian-nanxing-gaotong-dan-wei-wei-youli-gaotong",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-28",
+     "summary_zh": "试验纳入 105 名 50 至 70 岁血清睾酮偏低男性，每日 200 毫克或 100 毫克标准化 Physta® 提取物 12 周。200 毫克组总睾酮自第 4 周起显著高于安慰剂，症状与疲劳评分下降；但被视为关键的游离睾酮无组间差异，肌肉力量等多数改善只见于组内比较。试验由产品制造商资助，两位作者为其员工。",
+     "summary_en": "The trial enrolled 105 men aged 50 to 70 with low serum testosterone, giving 200 mg or 100 mg of a standardised Physta extract daily for 12 weeks. Total testosterone in the 200 mg arm was significantly above placebo from week 4, with lower symptom and fatigue scores; free testosterone, seen as the key fraction, showed no between-group difference, and most other gains such as strength were within-group only. The maker funded the study and two authors are its employees."
+    },
+    {
+     "title_zh": "均瑶润盈动物双歧杆菌乳亚种 BL-G101 获 FDA GRAS 无异议函",
+     "title_en": "BioGrowing's Bifidobacterium animalis subsp. lactis BL-G101 receives FDA GRAS no-objection letter",
+     "url": "https://www.nhnexpo.com/News/View/1489",
+     "source_zh": "NHNE 健康营养行业日报（国药励展）",
+     "source_en": "NHNE Health & Nutrition Industry Daily (Reed Sinopharm)",
+     "date": "2026-12-29",
+     "summary_zh": "据瑞旭集团十二月二十五日披露，均瑶润盈申报的动物双歧杆菌乳亚种 CCTCC M 2013336（即 Flora-Focus® 系列 BL-G101）获 FDA GRAS 无异议函（GRN 001359），审评约三个月。该菌株源自健康人肠道，此前已通过 Self-GRAS，此次形成专家背书与官方审查双重确认。适用范围为饮料、乳制品等常规食品，不含婴儿配方。",
+     "summary_en": "Disclosed by CIRS on December 25, BioGrowing's Bifidobacterium animalis subsp. lactis CCTCC M 2013336, marketed as Flora-Focus BL-G101, received an FDA GRAS no-objection letter (GRN 001359) after about three months of review. Sourced from healthy human gut and previously self-affirmed GRAS, the strain now has both expert and agency confirmation. It is cleared for beverages, dairy and other conventional foods, excluding infant formula."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "2027 版糖尿病标准四处变化：启动两种降压药门槛降到 140/90，明确不推荐补剂减重",
+     "title_en": "Four changes in the 2027 diabetes standard: dual antihypertensive threshold falls to 140/90, supplements not recommended for weight loss",
+     "url": "http://www.fmif.com.cn/h-nd-5059.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-30",
+     "summary_zh": "刊于《糖尿病关怀》2027 年 1 月增刊的新版标准把心肾代谢干预整体前移：成人 2 型糖尿病应早期使用 SGLT2 抑制剂、GLP-1 受体激动剂或联用，慢性肾病一级预防首次写入（A 级）；启动两种降压药的阈值由 150/90 降至 140/90 毫米汞柱；引入十年心血管风险方程与脂蛋白 a、载脂蛋白 B；减重初始目标 5% 至 7%，不推荐补剂减重。",
+     "summary_en": "Published in the January 2027 supplement of Diabetes Care, the new standard moves cardiorenal-metabolic intervention earlier: adults with type 2 diabetes should receive SGLT2 inhibitors, GLP-1 receptor agonists or both early, with primary prevention of CKD newly included at level A; the threshold for starting two antihypertensives drops from 150/90 to 140/90 mmHg; a 10-year cardiovascular risk equation plus Lp(a) and apoB are added; initial weight-loss goals are 5% to 7%, and supplements are not recommended for weight loss."
+    },
+    {
+     "title_zh": "周末与工作日睡眠中点相差超过 1 小时：三条标准自测「社会时差」",
+     "title_en": "Sleep midpoint drifting more than an hour between weekends and weekdays: three criteria to self-check 'social jet lag'",
+     "url": "http://www.fmif.com.cn/h-nd-5030.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-30",
+     "summary_zh": "《2026 中国睡眠健康研究白皮书》显示约 48% 的中国人存在睡眠焦虑，学生睡眠最不规律（69.6%），夜间睡不足 5 小时者肥胖比例 41.4%。专家给出三条判断标准：两周内工作日与周末入睡起床相差常超 1 至 2 小时、日间功能受损、长期靠周末补觉；三条中两条持续两周即应按节律紊乱干预。更简便的算法是睡眠中点差超过 1 小时。",
+     "summary_en": "The 2026 China Sleep Health White Paper reports about 48% of Chinese people feel sleep anxiety, students are the least regular (69.6%), and 41.4% of those sleeping under five hours a night have obesity. Experts offer three criteria: a two-week pattern of weekday-weekend bed and wake times differing by one to two hours, impaired daytime function, and chronic reliance on weekend catch-up sleep; two of three lasting two weeks warrant intervention. A simpler gauge: sleep midpoint differing by more than an hour."
+    },
+    {
+     "title_zh": "住院戴动态血糖仪，出院后结局会不同吗：160 人试验次级分析，趋势有但未达显著",
+     "title_en": "Does inpatient CGM change post-discharge outcomes? A 160-patient secondary analysis finds trends without significance",
+     "url": "http://www.fmif.com.cn/h-nd-5057.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-30",
+     "summary_zh": "一项随机试验的次级分析纳入 160 名出院的 2 型糖尿病成人，比较住院期间连续血糖监测与床边指尖检测：30 天死亡率 4.9% 对 12.7%（p=0.085），90 天 11.1% 对 19.0%（p=0.188），一年 22.2% 对 24.1%；再住院率区间均跨一。样本小、置信区间宽，作者认为只能提示方向，住院监测优势不能顺推为出院获益。",
+     "summary_en": "A secondary analysis of a randomized trial followed 160 adults with type 2 diabetes after discharge, comparing inpatient continuous glucose monitoring with bedside fingersticks: 30-day mortality was 4.9% versus 12.7% (p=0.085), 90-day 11.1% versus 19.0% (p=0.188), and one-year 22.2% versus 24.1%; readmission intervals all crossed one. Small and wide-interval, the data suggest direction only, and inpatient advantages cannot be extended to post-discharge outcomes."
+    },
+    {
+     "title_zh": "第三届银发经济大会：发布《2027 银发产业洞察蓝皮书》，启动「2027 银发科学营养促进行动」",
+     "title_en": "Third Silver Economy Conference releases 2027 silver-industry blueprint and launches a 2027 scientific-nutrition action",
+     "url": "https://news.qq.com/rain/a/20261229A0DNU900",
+     "source_zh": "腾讯新闻（转载）",
+     "source_en": "Tencent News (syndicated)",
+     "date": "2026-12-29",
+     "summary_zh": "十二月二十七日第三届银发经济高质量发展大会·紫金山大会在南京举行，主题「长寿时代×AI 时代」，一千六百余位代表参会。主论坛发布《2027 中国银发产业洞察蓝皮书》，并启动「2027 银发科学营养促进行动」，提出以精准营养助力主动健康。石汉平在会上指出，营养是被严重低估的现代医学「第一线治疗」，强调营养评估与出院后管理。",
+     "summary_en": "The third Silver Economy High-Quality Development Conference opened in Nanjing on December 27 under the theme 'longevity era meets AI era', with over 1,600 delegates. The main forum released the 2027 China Silver Industry Insight Blueprint and launched a 2027 silver scientific-nutrition action promoting precision nutrition for proactive health. Shi Hanping told the forum that nutrition is a seriously underrated 'first-line treatment' in modern medicine, urging nutrition assessment and post-discharge management."
+    }
+   ]
+  }
+ ]
+}
