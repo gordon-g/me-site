@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-31",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月25日 — 12月31日（最近 7 天）",
+ "range_en": "Dec 25 – Dec 31, 2026 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "体检 B12 正常仍可能是功能性缺乏：可结合甲基丙二酸、同型半胱氨酸与全钴胺素",
+     "title_en": "Normal serum B12 can still mask functional deficiency — MMA, homocysteine and holotranscobalamin as adjunct markers",
+     "url": "http://www.fmif.com.cn/h-nd-5122.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-31",
+     "summary_zh": "《埃及内科学杂志》一篇覆盖 1950—2024 年研究的叙述性综述指出，维生素 B12 缺乏的神经、认知与情绪表现可在没有巨幼细胞贫血时出现，血清值落在参考范围内也可能存在功能性缺乏；甲基丙二酸、同型半胱氨酸与全钴胺素可作辅助标志物，但受肾功能与检测方法影响需组合判读。持续 B12 偏高更应排查系统性疾病。",
+     "summary_en": "A narrative review in the Egyptian Journal of Internal Medicine, covering human studies from 1950 to 2024, notes that neurological, cognitive and mood manifestations of B12 deficiency can appear without megaloblastic anemia, and that functional deficiency may exist even when serum levels fall within the reference range. Methylmalonic acid, homocysteine and holotranscobalamin can serve as adjunct markers, though interpretation is affected by kidney function and assay methods; persistently high B12 warrants investigation for underlying systemic disease."
+    },
+    {
+     "title_zh": "耳廓迷走神经刺激对不同人方向相反：110 人交叉试验按基线心率变异分层",
+     "title_en": "Transcutaneous auricular vagus stimulation acts in opposite directions — 110-person crossover trial stratified by baseline HRV",
+     "url": "http://www.fmif.com.cn/h-nd-5127.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-31",
+     "summary_zh": "一项 110 人（51 名健康对照、59 名重性抑郁）单盲交叉试验显示，按诊断分组时耳廓迷走神经刺激与假刺激在情绪、心率变异与炎症指标上均无显著差异；但事后按基线 RMSSD 分层后方向相反——低 RMSSD 组原本钝化的心脏应激反应得到恢复，高 RMSSD 组心率与肿瘤坏死因子反而升高。分层属事后分析，不能据此给出操作规则。",
+     "summary_en": "In a single-blind crossover trial of 110 participants (51 healthy controls, 59 with major depression), auricular vagus nerve stimulation did not differ from sham on mood, heart rate variability or inflammatory markers when analysed by diagnosis. Yet after post-hoc stratification by baseline RMSSD, responses diverged: the low-RMSSD group regained a blunted cardiac stress response, while the high-RMSSD group showed higher heart rate and TNF. The stratification is exploratory and cannot yet guide practice."
+    },
+    {
+     "title_zh": "45 人 6 周试验：长双歧杆菌 NCC3001 改善主观压力与睡眠评分，唾液皮质醇未同步",
+     "title_en": "45-person, 6-week trial: Bifidobacterium longum NCC3001 eases perceived stress and sleep scores, but salivary cortisol does not follow",
+     "url": "http://www.fmif.com.cn/h-nd-5126.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-31",
+     "summary_zh": "一项纳入 45 名轻中度压力健康成人的随机双盲安慰剂对照试验中，每日补充长双歧杆菌 NCC3001 六周后，主观感知压力与睡眠质量评分显著改善；但唾液皮质醇觉醒反应未受影响，急性应激后皮质醇降幅反以安慰剂组更大。作者强调肠—脑轴与迷走通路仍属机制假说，结果不能推及其他菌株或临床焦虑抑郁人群。",
+     "summary_en": "In a randomized, double-blind, placebo-controlled trial of 45 healthy adults with mild-to-moderate stress, six weeks of daily Bifidobacterium longum NCC3001 significantly lowered perceived stress and improved subjective sleep quality. Salivary cortisol awakening response was unchanged, and cortisol decline after acute stress was actually larger in the placebo group. The authors stress that gut–brain and vagal mechanisms remain hypothetical and results cannot be extended to other strains or clinical populations."
+    },
+    {
+     "title_zh": "冬天犯困又想吃甜：日照变短同时牵动褪黑素、血清素与维生素 D",
+     "title_en": "Winter drowsiness and sugar cravings: shorter daylight shifts melatonin, serotonin and vitamin D together",
+     "url": "http://www.fmif.com.cn/h-nd-5108.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-31",
+     "summary_zh": "冬季白天变短、户外活动减少，早晨见光不足使生物钟相位后移、褪黑素退潮变慢，上午发沉、夜间入睡推迟；研究观察到健康男性冬季脑内血清素周转较低并与日照时长相关。维生素 D 需皮肤经紫外线合成，冬季条件变差；叶酸与 B6、B12 只是神经递质合成的辅酶支持，不等于服用即起效。优先固定晨间户外光照，持续情绪低落超过两周应就医。",
+     "summary_en": "Shorter winter days and less time outdoors mean weaker morning light signals, delaying the body clock so melatonin recedes more slowly, leaving people groggy in the morning and sleepy later at night. Studies have observed lower brain serotonin turnover in healthy men in winter, correlated with bright daylight hours. Vitamin D synthesis depends on UV exposure through the skin and drops in winter, while folate and vitamins B6/B12 only provide cofactor support for neurotransmitter synthesis. Fixing morning outdoor light is the first step; low mood lasting over two weeks warrants medical care."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "40 人 40 周随机试验：二甲双胍「保留」胰岛素抵抗老年人的脑葡萄糖摄取与脑体积",
+     "title_en": "40-person, 40-week trial: metformin preserves brain glucose uptake and volume in insulin-resistant older adults",
+     "url": "https://biocracked.com/zh/article/erjishuanggua-zhong-meiao-shiyan-baohu-laonian-danao-nengliang-gongyi",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-30",
+     "summary_zh": "《临床研究杂志》一项 40 名有胰岛素抵抗老年人的随机试验显示，二甲双胍 40 周后大脑葡萄糖摄取、局部脑体积与功能连通性等指标得到保留，作者用词是「防止缺陷」而非逆转或提升；小鼠敲除神经元胰岛素受体为机制提供线索。样本小、随访短，二甲双胍是处方药，不能当作长寿补剂自行服用。",
+     "summary_en": "A randomized trial of 40 insulin-resistant older adults in the Journal of Clinical Investigation found that 40 weeks of metformin preserved brain glucose uptake, regional brain volume and functional connectivity — the authors describe this as preventing deficits rather than reversing or improving them. Neuron-specific insulin receptor knockout mice offered mechanistic support. With a small sample and short follow-up, and metformin being a prescription drug, it should not be self-used as a longevity supplement."
+    },
+    {
+     "title_zh": "60 名绝经后女性二期试验：达沙替尼加槲皮素未达骨吸收主要终点，高衰老负荷亚组现例外",
+     "title_en": "Phase II trial in 60 postmenopausal women: dasatinib plus quercetin misses the bone resorption endpoint, with an exception in the highest senescent-cell subgroup",
+     "url": "https://biocracked.com/zh/article/dasatinib-quercetin-骨质流失失利-但在此人群",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-30",
+     "summary_zh": "梅奥诊所二期试验在 60 名绝经后女性中检验间歇性达沙替尼加槲皮素，随访 20 周后骨吸收标志物 CTx 无显著变化，骨形成标志物早期升高 16% 但第 20 周回落至基线，主要终点未达成；仅在衰老细胞负荷最高三分位亚组观察到桡骨密度升高 2.7%，属探索性分析。达沙替尼为处方抗癌药，绝非可自行服用的保健品。",
+     "summary_en": "A Mayo Clinic phase II trial tested intermittent dasatinib plus quercetin in 60 postmenopausal women. Over 20 weeks, the bone resorption marker CTx did not change significantly and a 16% early rise in a bone formation marker returned to baseline by week 20, so the primary endpoint was missed; only in the top tertile of senescent-cell burden was a 2.7% rise in radial bone density seen, an exploratory finding. Dasatinib is a prescription anticancer drug and never a self-administered supplement."
+    },
+    {
+     "title_zh": "Urolithin A 提升中年人肌肉力量约 12%，但主要终点未达、试验由厂商资助",
+     "title_en": "Urolithin A raises muscle strength by about 12% in middle-aged adults, but the primary endpoint was missed and the trial was industry-funded",
+     "url": "https://biocracked.com/zh/article/urolithin-a-ti-sheng-ji-rou-li-liang-yue-12dan-wei-wei-zhu-yao-mu-biao",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-30",
+     "summary_zh": "对《Cell Reports Medicine》2022 年随机试验的解读指出，约 66 名 40—64 岁中年人每日补充 500 或 1000 毫克 Urolithin A 四个月，肌肉力量提升约 12%、峰值摄氧量与线粒体相关标志物改善，但预设主要终点未达；试验由生产商 Amazentis 资助，样本偏小。作者认为这是值得关注的早期信号，尚非「每日一粒逆转肌肉老化」的定论。",
+     "summary_en": "Reviewing a 2022 randomized trial in Cell Reports Medicine, this analysis notes that about 66 adults aged 40–64 taking 500 or 1,000 mg of Urolithin A daily for four months gained roughly 12% in muscle strength and showed improvements in VO2peak and mitochondrial markers, yet missed the prespecified primary endpoint. The trial was funded by manufacturer Amazentis and was small. The authors call it an early signal, not proof that a daily pill reverses muscle aging."
+    },
+    {
+     "title_zh": "同样少吃三成热量，把进食安排在活动期延寿幅度更高：节律同步与 SIRT1–mTOR 通路",
+     "title_en": "Same 30% calorie cut, bigger lifespan gain when eating aligns with the active phase: circadian synchrony and SIRT1–mTOR",
+     "url": "http://www.fmif.com.cn/h-nd-5110.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-31",
+     "summary_zh": "综述援引 2022 年《科学》小鼠研究：在减少约三成热量摄入的条件下，把进食时间放在夜行性小鼠的自然活动期，延寿效应进一步增强，不同实验的延寿幅度可差出一大截。机制上进食时间是外周生物钟的授时信号，CLOCK/BMAL1 环路经 NAMPT 影响 NAD⁺ 节律波动，SIRT1 与 AKT–mTOR 再把饮食信号传回生物钟。动物结果不能换算成人类进食时刻表。",
+     "summary_en": "A review cites a 2022 Science mouse study in which restricting calories by about 30% produced a larger lifespan extension when feeding was timed to the animals' natural active phase, with lifespan gains varying widely across experiments. Mechanistically, meal timing is a zeitgeber for peripheral clocks: the CLOCK/BMAL1 loop drives rhythmic NAD+ via NAMPT, while SIRT1 and AKT–mTOR feed nutrient signals back to the clock. Rodent findings cannot be translated into a human eating schedule."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "100 人 12 周试验：灭活 AKK 后生元在口服避孕药之上让体重与睾酮降幅更大，血糖未变",
+     "title_en": "100-person, 12-week trial: inactivated Akkermansia postbiotic added to oral contraceptives lowers weight and testosterone more, but not blood glucose",
+     "url": "http://www.fmif.com.cn/h-nd-5113.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-31",
+     "summary_zh": "《临床营养》一项在赣州市人民医院开展的随机对照试验纳入 100 名肥胖、伴胰岛素抵抗的多囊卵巢综合征女性（18—40 岁），两组均服口服避孕药，加服灭活 AKK 后生元 12 周后体重平均降 1.92 公斤（安慰剂 0.37）、黄体生成素与睾酮降幅更大，但空腹血糖与糖化血红蛋白无显著差异；部分胰岛素与血脂细节仅见于专利材料，未经同行评审。",
+     "summary_en": "A randomized controlled trial in Clinical Nutrition at Ganzhou People's Hospital enrolled 100 women aged 18–40 with obesity, insulin resistance and PCOS. Both arms took oral contraceptives; adding an inactivated Akkermansia postbiotic for 12 weeks produced a mean weight loss of 1.92 kg versus 0.37 kg and greater declines in LH and testosterone, but no significant difference in fasting glucose or HbA1c. Some insulin and lipid details come only from patent filings, not peer review."
+    },
+    {
+     "title_zh": "MTHFR C677T 与脑白质高信号：近 2800 人荟萃分析显示证据质量很低",
+     "title_en": "MTHFR C677T and white matter hyperintensities: a meta-analysis of nearly 2,800 people finds very low-quality evidence",
+     "url": "http://www.fmif.com.cn/h-nd-5123.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-31",
+     "summary_zh": "《神经学前沿》汇总 6 项研究、近 2800 人的荟萃分析检验 MTHFR C677T 与血管源性脑白质高信号的关系：主分析比值比约 1.30，95% 置信区间 0.96—1.77 跨过 1，剔除单项研究后次级结果减弱，证据总体质量被判很低。作者提醒基因型是遗传序列、同型半胱氨酸是代谢结果，后者受叶酸、B12、B6 与肾功能影响。",
+     "summary_en": "A meta-analysis in Frontiers in Neurology pooling six studies and nearly 2,800 participants examined MTHFR C677T and vascular white matter hyperintensities. The main odds ratio was about 1.30 with a 95% confidence interval of 0.96–1.77, crossing 1; secondary estimates weakened after removing single studies, and overall evidence quality was rated very low. The authors note genotype is inherited sequence while homocysteine is a metabolic result shaped by folate, B12, B6 and kidney function."
+    },
+    {
+     "title_zh": "废弃草莓叶提取物在帕金森样小鼠中改善运动、减轻神经损伤：大阪公立大学团队",
+     "title_en": "Discarded strawberry leaf extract improves movement and limits nerve damage in Parkinson's-like mice: Osaka Metropolitan University team",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+     "source_zh": "ScienceDaily",
+     "source_en": "ScienceDaily",
+     "date": "2026-12-30",
+     "summary_zh": "大阪公立大学 Akiko Kojima-Yuasa 团队发现，草莓叶的多酚含量高于果实，其提取物在帕金森样小鼠中改善运动表现并减轻神经细胞损伤；实验显示提取物激活抗氧化通路 Nrf2，从氧化应激等环节发挥保护作用。研究者称这种农业废弃物或可成为预防线索，但目前仅为动物实验，尚未进入人体验证。",
+     "summary_en": "A team led by Akiko Kojima-Yuasa at Osaka Metropolitan University found that strawberry leaves contain more polyphenols than the fruit, and that leaf extract improved movement and reduced nerve cell damage in mice with Parkinson's-like symptoms. Experiments showed the extract activated the antioxidant pathway Nrf2. The researchers suggest this farm waste could be a preventive lead, but the work is animal-only and not yet tested in humans."
+    },
+    {
+     "title_zh": "绝经前、围绝经期与绝经后：STEP 合并分析中司美格鲁肽 2.4 毫克平均减重均超一成半",
+     "title_en": "Premenopause, perimenopause, postmenopause: pooled STEP analysis shows average weight loss above 15% with semaglutide 2.4 mg in all three groups",
+     "url": "http://www.fmif.com.cn/h-nd-5114.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-31",
+     "summary_zh": "《柳叶刀·妇产科学与女性健康》刊出的探索性事后分析合并 STEP 系列试验中不伴糖尿病的超重或肥胖女性数据，司美格鲁肽 2.4 毫克 68 周后，绝经前、围绝经期与绝经后三组平均减重约 16.5%—17.8%，提示绝经状态未让平均减重幅度消失。另一项 7.2 毫克、72 周的 STEP UP 分析报告 19.7%—22.6%，剂量与时长不同不可直接换算。",
+     "summary_en": "An exploratory post-hoc analysis in The Lancet Obstetrics, Gynaecology & Women's Health pooled women with overweight or obesity but without diabetes from the STEP trials. After 68 weeks on semaglutide 2.4 mg, mean weight loss was about 16.5–17.8% across premenopausal, perimenopausal and postmenopausal groups, suggesting menopausal status did not erase average response. A separate STEP UP analysis with 7.2 mg over 72 weeks reported 19.7–22.6%, but differing dose and duration prevent direct comparison."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "44 人交叉试验：牛磺酸加 B6/B9/B12 配方改善任务坚持度，但为厂商资助的小样本研究",
+     "title_en": "44-person crossover trial: taurine plus B6/B9/B12 improves persistence on effortful tasks — a small industry-funded study",
+     "url": "https://biocracked.com/zh/article/牛磺酸-维生素b-动力堆-人体试验",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-30",
+     "summary_zh": "一项双盲随机两臂交叉试验纳入 44 名健康志愿者，服用牛磺酸加维生素 B6、B9、B12 配方 14 天与 28 天后，在金钱激励延迟任务等目标导向表现上优于安慰剂、任务过程波动更小；但心理运动警觉任务失误仅在 14 天时下降。研究由雀巢资助、作者含雀巢员工，摘要未报告效应量，也未测脑内谷胱甘肽。",
+     "summary_en": "A double-blind, randomized, two-arm crossover trial gave 44 healthy volunteers a taurine plus vitamins B6, B9 and B12 formula or placebo. At 14 and 28 days, goal-directed performance on a monetary incentive delay task was better and more consistent than placebo, though psychomotor vigilance lapses fell only at day 14. The study was funded by Nestlé with company authors, reported no effect sizes, and did not measure brain glutathione."
+    },
+    {
+     "title_zh": "8 人 4 周开放标签试点：NR 在外周动脉疾病老人中脑信号改善，动脉指标仅呈趋势",
+     "title_en": "8-person, 4-week open-label pilot: NR improves brain measures in older adults with peripheral artery disease, arterial endpoints only trend",
+     "url": "https://biocracked.com/zh/article/nad-plus-zengqiangji-nr-danao-xinhao-gaishan-dongmai-jin-cheng-qushi",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-29",
+     "summary_zh": "一项注册的开放标签试点纳入 8 名外周动脉疾病老年患者，口服烟酰胺核苷（NR）四周后，左前额叶脑血管相关指标与认知评分显著改善，动脉功能仅呈非显著趋势；血清—细胞实验提示氧化应激下降、一氧化氮与线粒体效率提升。研究无安慰剂对照、样本极小，一位作者披露与销售 NR 的 Elysium Health 存在经费与咨询关系。",
+     "summary_en": "A registered open-label pilot gave oral nicotinamide riboside (NR) to eight older adults with peripheral artery disease for four weeks. Left prefrontal cerebrovascular measures and cognitive scores improved significantly, while arterial endpoints showed only non-significant trends; serum-cell experiments suggested lower oxidative stress and better nitric oxide and mitochondrial efficiency. The study lacked placebo control, was tiny, and one author disclosed funding and consulting ties to NR seller Elysium Health."
+    },
+    {
+     "title_zh": "12 人交叉试验：每天 300 毫克维生素 B1 降低糖耐量受损者餐后 2 小时血糖",
+     "title_en": "12-person crossover trial: 300 mg vitamin B1 daily lowers 2-hour post-load glucose in people with impaired glucose tolerance",
+     "url": "https://biocracked.com/zh/article/vitamin-b1-jiangdi-canhou-xuetang-tangniaobing-qianqi",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-30",
+     "summary_zh": "一项发表于《European Journal of Nutrition》的小样本交叉试验中，12 名高血糖者（10 例糖耐量受损、2 例新诊断糖尿病）每日三次、每次 100 毫克硫胺素（维生素 B1）共 6 周，餐后 2 小时血糖下降约 1.1 mmol/L，而安慰剂组空腹血糖、胰岛素与 HOMA-IR 上升、硫胺素组未上升。样本仅 12 人，属药理学剂量，不能作为自我治疗依据。",
+     "summary_en": "In a small crossover trial published in the European Journal of Nutrition, 12 hyperglycaemic participants (10 with impaired glucose tolerance, two newly diagnosed with diabetes) took 100 mg thiamine three times daily for six weeks. Two-hour post-load glucose fell by about 1.1 mmol/L, and fasting glucose, insulin and HOMA-IR rose on placebo but not on thiamine. With only 12 participants and pharmacological dosing, this is not a basis for self-treatment."
+    },
+    {
+     "title_zh": "抖音电商公示全球购营养保健品内容场规范：NMN、NR、亚精胺等 32 个成分移出精选联盟与直播间购物车",
+     "title_en": "Douyin e-commerce details content rules for cross-border supplements: 32 ingredients such as NMN, NR and spermidine barred from affiliate pools and livestream carts",
+     "url": "https://www.nhnexpo.com/News/View/1490",
+     "source_zh": "NHNE 健康营养行业日报（国药励展）",
+     "source_en": "NHNE Health & Nutrition Industry Daily",
+     "date": "2026-12-30",
+     "summary_zh": "抖音电商《全球购营养保健品行业内容场管理规范》12 月 25 日结束征集并公示，公示期至 2027 年 1 月 8 日，预计 2027 年 2 月 15 日生效。规范列出 32 个特定成分，包括国内未查到食品或保健食品原料身份的 MSM、雌马酚、亚精胺、非瑟酮，以及存在争议的 NMN、NR；含这些成分的商品不得进入精选联盟，也不得加入直播间购物车。",
+     "summary_en": "Douyin e-commerce closed consultation and published its content-space rules for imported nutrition and health supplements on December 25, with comments open until January 8, 2027 and the rules expected to take effect on February 15, 2027. It lists 32 ingredients, including MSM, equol, spermidine and fisetin — compounds with no recognized food or health-food ingredient status in China — plus contested NMN and NR. Products containing them may not enter affiliate pools or livestream shopping carts."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "鼾声响亮不规律、中间骤停：从夜间低氧看阻塞性睡眠呼吸暂停的识别与分层",
+     "title_en": "Loud, irregular snoring with gaps: spotting and staging obstructive sleep apnea through nocturnal hypoxia",
+     "url": "http://www.fmif.com.cn/h-nd-5109.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-31",
+     "summary_zh": "北京协和医院呼吸与危重症医学科主任医师肖毅在跨年科普中提示，「打呼噜是睡得香」是认知误区：鼾声响亮不规律、呼吸骤停或夜间憋醒，需排查阻塞性睡眠呼吸暂停。夜间反复低氧与交感激活与难治性高血压、冠心病、卒中、糖尿病及认知衰退相关；轻度可先侧卧、戒酒、减重，中重度需在医生指导下规范使用持续气道正压通气。",
+     "summary_en": "In a New Year science briefing, Dr Xiao Yi of Peking Union Medical College Hospital's respiratory department warned that equating loud snoring with sound sleep is a misconception: loud irregular snoring, pauses in breathing or gasping awake should prompt evaluation for obstructive sleep apnea. Repeated nocturnal hypoxia and sympathetic activation are linked to resistant hypertension, coronary disease, stroke, diabetes and cognitive decline. Mild cases may start with side sleeping, avoiding alcohol and weight loss, while moderate-to-severe cases need physician-guided CPAP."
+    },
+    {
+     "title_zh": "中年发胖的内分泌账：骨骼肌流失、性激素、胰岛素抵抗与甲状腺四条线",
+     "title_en": "The endocrine ledger of midlife weight gain: muscle loss, sex hormones, insulin resistance and thyroid",
+     "url": "http://www.fmif.com.cn/h-nd-5116.html",
+     "source_zh": "功能医学产业资讯（fmif.com.cn）",
+     "source_en": "Functional Medicine Industry News (fmif.com.cn)",
+     "date": "2026-12-31",
+     "summary_zh": "文章梳理中年发胖的四条线索：约 30 岁起骨骼肌逐年流失、基础代谢下降；围绝经期雌激素回落与男性睾酮下降改变脂肪分布；内脏脂肪增加与久坐导致胰岛素抵抗并形成循环；部分人存在亚临床甲减。建议先排查药物、甲状腺与睡眠呼吸暂停，再以足量蛋白、抗阻训练与规律睡眠为优先，避免极端节食丢肌肉。",
+     "summary_en": "The article lays out four threads behind midlife weight gain: skeletal muscle declines from about age 30 and basal metabolism falls; falling oestrogen around menopause and lower testosterone in men shift fat toward the abdomen; visceral fat and sedentary time foster insulin resistance in a vicious cycle; and some people have subclinical hypothyroidism. It advises ruling out medications, thyroid disease and sleep apnea first, then prioritising adequate protein, resistance training and regular sleep rather than extreme dieting that costs muscle."
+    },
+    {
+     "title_zh": "一管血纠正四分之三的阿尔茨海默病误诊：JAMA Neurology 3300 余人国际研究",
+     "title_en": "One blood test corrects three in four Alzheimer's misdiagnoses: a 3,300-person international study in JAMA Neurology",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+     "source_zh": "ScienceDaily",
+     "source_en": "ScienceDaily",
+     "date": "2026-12-30",
+     "summary_zh": "华盛顿大学医学院团队在《JAMA Neurology》发表国际研究，纳入美国、瑞典、中国台湾与韩国 3300 余名有记忆或认知症状者。在 1194 人亚组中，仅凭临床评估时医生判断阿尔茨海默病是否为病因约 26% 有误；C2N 的 PrecivityAD2 血液检测在约 75% 的误诊病例中给出正确方向。该检测已于 2026 年 8 月获 FDA 上市许可。",
+     "summary_en": "A WashU Medicine-led study in JAMA Neurology enrolled more than 3,300 people with memory or thinking symptoms across the US, Sweden, Taiwan, China and South Korea. In a subgroup of 1,194, clinicians relying on standard evaluation alone misjudged whether Alzheimer's was responsible in about 26% of cases; C2N's PrecivityAD2 blood test pointed to the correct diagnosis in roughly 75% of those misdiagnosed cases. The test received FDA marketing clearance in August 2026."
+    },
+    {
+     "title_zh": "河南三级综合医院首家长寿抗衰医学中心开诊：临床医学与功能医学融合，设六大角色协同",
+     "title_en": "Henan's first longevity and anti-aging centre at a tertiary hospital opens, blending clinical and functional medicine with six roles working as one team",
+     "url": "https://www.yywsb.com/article/202612/2825637.html",
+     "source_zh": "医药卫生网",
+     "source_en": "Medical & Health News (yywsb.com)",
+     "date": "2026-12-30",
+     "summary_zh": "12 月 29 日，郑州颐和长寿抗衰医学中心开诊，称河南三级综合医院中首家，定位「主动健康、衰老预防与早期干预」，依托医院 56 个临床医技科室，设 2000 平方米空间与 50 余位专家顾问，搭建主诊医师、专科医生、中医师、康复师、营养师、健管师六大角色协同体系，推出深度生物测绘、慢病前置管理等八大项目与九步管理闭环。",
+     "summary_en": "On December 29 the Zhengzhou Yihe Longevity and Anti-Aging Medical Centre opened, described as the first of its kind at a tertiary hospital in Henan. Built around proactive health, ageing prevention and early intervention, it draws on 56 clinical and technical departments, occupies 2,000 square metres with more than 50 expert consultants, and organises six roles — lead physician, specialist, TCM doctor, rehabilitation therapist, dietitian and health manager — around eight service programmes and a nine-step management loop."
+    }
+   ]
+  }
+ ]
+}
