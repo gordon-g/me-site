@@ -100,9 +100,10 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--teal); outline-
   border-radius: 14px; padding: 14px 16px; margin-bottom: 20px;
 }
 .clue-meta { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin-bottom: 7px; }
-.pos-tag, .len-tag, .clue-tag {
+.pos-tag, .len-tag, .clue-tag, .dir-tag {
   font-size: 11.5px; padding: 2px 8px; border-radius: 999px; font-weight: 600;
 }
+.dir-tag { background: var(--ink); color: #fff; letter-spacing: .02em; }
 .pos-tag { background: var(--teal); color: #fff; letter-spacing: .03em; }
 .len-tag { background: var(--card); color: var(--ink-soft); border: 1px solid var(--line); font-weight: 500; }
 .clue-tag { background: var(--amber-soft); color: #9a6927; font-weight: 500; }
@@ -112,37 +113,83 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--teal); outline-
 .clue-main.plain { font-size: 15px; font-weight: 500; color: var(--ink-soft); }
 .clue-sub { font-size: 12px; color: var(--ink-faint); margin-top: 4px; }
 
-.slots {
-  display: flex; justify-content: center; flex-wrap: wrap; gap: 6px;
-  padding: 8px 0 22px; border-bottom: 1px dashed var(--line); margin-bottom: 22px;
+/* ---------------- 纵横填字网格 ---------------- */
+.xw-wrap { display: flex; justify-content: center; padding: 4px 0 18px; }
+.xw-grid {
+  display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 3px;
+  width: min(100%, 470px); container-type: inline-size;
 }
-.slot {
-  width: 40px; height: 48px; border-radius: 9px; border: 1.5px solid var(--line-strong);
-  border-bottom-width: 3px; background: var(--card);
-  display: grid; place-items: center; font-family: var(--mono); font-size: 22px; font-weight: 600;
-  color: var(--teal); transition: all .18s;
+.xw-cell {
+  position: relative; aspect-ratio: 1; border-radius: 7px;
+  background: var(--card); border: 1px solid var(--line-strong);
+  display: grid; place-items: center;
+  font-family: var(--mono); font-weight: 600;
+  font-size: min(calc(56cqw / var(--cols)), 22px);
+  color: var(--teal); user-select: none; transition: background .12s, border-color .12s, color .12s;
 }
-.slot.filled { background: var(--teal-soft); border-color: rgba(14, 107, 99, .4); }
-.slot.given { background: var(--paper-2); color: var(--ink-soft); border-color: var(--line); }
-.slot.next { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(14, 107, 99, .1); }
-.slot.done { border-color: var(--teal); background: var(--teal); color: #fff; }
-.slot.pop { animation: pop .3s cubic-bezier(.2, 1.4, .4, 1); }
-@keyframes pop { 0% { transform: scale(.82); } 100% { transform: scale(1); } }
+.xw-cell.block { background: transparent; border-color: transparent; }
+.xw-cell .num {
+  position: absolute; top: 2px; left: 3px; line-height: 1;
+  font-family: var(--sans); font-weight: 600;
+  font-size: min(calc(22cqw / var(--cols)), 9.5px); color: var(--ink-faint);
+}
+.xw-cell.active-word { background: #f0f7f5; border-color: rgba(14, 107, 99, .26); }
+.xw-cell.filled { background: var(--teal-soft); border-color: rgba(14, 107, 99, .42); }
+.xw-cell.done { background: var(--teal); border-color: var(--teal); color: #fff; }
+.xw-cell.done .num, .xw-cell.cursor .num { color: rgba(255, 255, 255, .74); }
+.xw-cell.cursor {
+  background: #0b5952; border-color: #083f3a; color: #fff;
+  box-shadow: 0 0 0 3px rgba(14, 107, 99, .16); z-index: 1;
+}
+.xw-cell.wrong { animation: shake .34s; background: var(--err-soft); border-color: var(--err); color: var(--err); }
+@keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
 
-.pool { display: grid; grid-template-columns: repeat(auto-fit, minmax(46px, 1fr)); gap: 8px; margin-bottom: 16px; }
-.tile {
-  height: 52px; border-radius: 11px; background: var(--card);
-  border: 1px solid var(--line-strong); border-bottom-width: 3px;
-  font-family: var(--mono); font-size: 21px; font-weight: 600; color: var(--ink);
-  display: grid; place-items: center; transition: all .14s; user-select: none;
+/* 横向 / 纵向线索表 */
+.clue-lists {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+  border-top: 1px dashed var(--line); padding-top: 14px; margin-bottom: 14px;
 }
-.tile:hover:not(:disabled) { background: var(--teal-mist); border-color: var(--teal); color: var(--teal); transform: translateY(-1px); }
-.tile:active:not(:disabled) { transform: translateY(1px); border-bottom-width: 1px; }
-.tile:disabled { opacity: .26; cursor: default; }
-.tile.wrong { animation: shake .34s; border-color: var(--err); background: var(--err-soft); color: var(--err); }
-.tile.decoy { background: #fdfbf7; }
-@keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+.clue-col h4 {
+  font-size: 12px; font-weight: 600; color: var(--ink); margin-bottom: 7px;
+  display: flex; align-items: baseline; gap: 6px;
+}
+.clue-col h4 span { font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-faint); font-weight: 500; }
+.clue-col > div { display: grid; gap: 4px; max-height: 196px; overflow-y: auto; padding-right: 2px; }
+.clue-item {
+  display: flex; align-items: center; gap: 7px; width: 100%; text-align: left;
+  padding: 6px 8px; border-radius: 8px; border: 1px solid transparent;
+  background: var(--paper); font-size: 12px; color: var(--ink-soft); line-height: 1.35; transition: all .14s;
+}
+.clue-item:hover:not(:disabled) { border-color: var(--teal); color: var(--ink); }
+.clue-item.active { background: var(--teal-soft); border-color: rgba(14, 107, 99, .35); color: var(--ink); }
+.clue-item.solved { opacity: .72; }
+.clue-item .cnum {
+  font-family: var(--mono); font-size: 11px; font-weight: 700; color: var(--teal);
+  min-width: 18px; flex: none;
+}
+.clue-item .ctext { flex: 1; min-width: 0; }
+.clue-item .cen { font-family: var(--mono); font-weight: 600; color: var(--teal); margin-right: 5px; }
+.clue-item.solved .cen::after { content: ' ✓'; color: #2fa06f; font-size: 10px; }
+.clue-item .cmeta { font-size: 10.5px; color: var(--ink-faint); }
+.clue-item .clock-btn {
+  font-size: 10px; color: var(--amber); border: 1px solid rgba(201, 138, 61, .35);
+  background: var(--amber-soft); border-radius: 6px; padding: 1px 5px; flex: none;
+}
+.clue-item .clock-btn:hover { background: #f6e6cf; }
 
+/* 字母键盘 */
+.letter-pad {
+  display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); gap: 5px; margin-bottom: 12px;
+}
+.lkey {
+  height: 38px; border-radius: 8px; border: 1px solid var(--line-strong); border-bottom-width: 2px;
+  background: var(--card); font-family: var(--mono); font-size: 15px; font-weight: 600; color: var(--ink);
+  display: grid; place-items: center; transition: all .12s; user-select: none;
+}
+.lkey:hover:not(:disabled) { background: var(--teal-soft); border-color: var(--teal); color: var(--teal); transform: translateY(-1px); }
+.lkey:active:not(:disabled) { transform: translateY(1px); border-bottom-width: 1px; }
+.lkey:disabled { opacity: .4; cursor: default; }
+.lkey.used { background: var(--paper-2); color: var(--ink-faint); border-color: var(--line); }
 .pad-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
 .key-fn {
   height: 40px; border-radius: 10px; border: 1px solid var(--line);
@@ -373,10 +420,13 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--teal); outline-
   .stage-panel { padding: 14px 13px 16px; }
   .clue-box { padding: 11px 12px; margin-bottom: 15px; }
   .clue-main { font-size: 17px; }
-  .slots { gap: 4px; padding-bottom: 15px; margin-bottom: 15px; }
-  .slot { width: 28px; height: 38px; border-radius: 7px; font-size: 16px; }
-  .pool { grid-template-columns: repeat(auto-fit, minmax(40px, 1fr)); gap: 5px; }
-  .tile { height: 44px; font-size: 17px; border-radius: 9px; }
+  .xw-wrap { padding: 2px 0 14px; }
+  .xw-grid { gap: 2px; }
+  .xw-cell { border-radius: 5px; }
+  .clue-lists { grid-template-columns: 1fr; gap: 10px; padding-top: 12px; }
+  .clue-col > div { max-height: 150px; }
+  .letter-pad { grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 4px; }
+  .lkey { height: 34px; font-size: 14px; }
   .side { grid-template-columns: 1fr; }
   .reveal-word { font-size: 25px; }
   .word-line { grid-template-columns: minmax(84px, 1fr) 42px minmax(0, 1.3fr); font-size: 12px; }

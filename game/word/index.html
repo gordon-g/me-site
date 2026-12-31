@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>英文填词 · 从小学到六级的闯关词库 · 54hrm</title>
-<meta name="description" content="按小学、初中、高中、四级、六级分级闯关的英文填词游戏。把打乱的字母连成单词，立刻显示中文释义；成绩按玩家存在服务器上，可上榜。">
+<title>纵横填字 · 从小学到六级的闯关词库 · 54hrm</title>
+<meta name="description" content="按小学、初中、高中、四级、六级分级闯关的英文纵横填字游戏。横向纵向交叉成网，每连成一个词立刻显示中文释义；成绩按玩家存在服务器上，可上榜。">
 <meta name="theme-color" content="#faf9f6">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230e6b63'/><text x='50' y='70' font-size='54' font-family='Georgia,serif' text-anchor='middle' fill='%23fff'>Aa</text></svg>">
 <link rel="stylesheet" href="styles.css">
@@ -13,8 +13,8 @@
 <div class="app">
   <header class="topbar">
     <a class="brand" href="../" title="返回数独游戏">
-      <span class="logo">英文填词<em>·</em></span>
-      <span class="sub">word · 54hrm</span>
+      <span class="logo">纵横填字<em>·</em></span>
+      <span class="sub">crossword · 54hrm</span>
     </a>
     <div class="top-actions">
       <a class="back-link" href="../">← 数独</a>
@@ -55,21 +55,40 @@
 
       <div class="clue-box" id="clueBox">
         <div class="clue-meta">
+          <span class="dir-tag" id="dirTag">横向 1</span>
           <span class="pos-tag" id="posTag">n.</span>
-          <span class="len-tag" id="lenTag">6 个字母</span>
+          <span class="len-tag" id="lenTag">3 个字母</span>
           <span class="clue-tag" id="clueTag">中文线索</span>
         </div>
-        <div class="clue-main" id="clueMain">点下面的字母，把这个词连起来</div>
+        <div class="clue-main" id="clueMain">猫</div>
         <div class="clue-sub" id="clueSub"></div>
       </div>
 
-      <div class="slots" id="slots" aria-label="答案槽"></div>
+      <div class="xw-wrap" id="xwWrap">
+        <div class="xw-grid" id="xwGrid" aria-label="纵横填字网格"></div>
+      </div>
 
-      <div class="pool" id="pool" aria-label="字母块"></div>
+      <div class="review-play" id="reviewPlay" style="display:none">
+        <div class="slots" id="slots" aria-label="答案槽"></div>
+        <div class="pool" id="pool" aria-label="字母块"></div>
+      </div>
+
+      <div class="clue-lists" id="clueLists">
+        <div class="clue-col">
+          <h4>横向 <span>Across</span></h4>
+          <div id="acrossList"></div>
+        </div>
+        <div class="clue-col">
+          <h4>纵向 <span>Down</span></h4>
+          <div id="downList"></div>
+        </div>
+      </div>
+
+      <div class="letter-pad" id="letterPad" aria-label="字母键盘"></div>
 
       <div class="pad-actions" id="padActions">
         <button class="key-fn" id="fnUndo">撤销一格</button>
-        <button class="key-fn" id="fnShuffle">重排字母</button>
+        <button class="key-fn" id="fnDir">切换横竖</button>
         <button class="key-fn" id="fnHint">提示</button>
       </div>
 
@@ -81,8 +100,8 @@
         <div class="reveal-word" id="revealWord"></div>
         <div class="reveal-zh" id="revealZh"></div>
         <div class="reveal-foot">
-          <span id="revealCountdown">马上进入下一个词…</span>
-          <button class="btn primary small" id="btnNextWord">下一个词 →</button>
+          <span id="revealCountdown">继续填其它词…</span>
+          <button class="btn primary small" id="btnNextWord">继续 →</button>
         </div>
       </div>
 
@@ -121,7 +140,7 @@
 
       <div class="card" id="srsCard">
         <div class="records-top">
-          <h3>错题本 · 间隔复习</h3>
+          <h3>错题本 · 字母速记</h3>
           <span class="stage-count" id="srsCount"></span>
         </div>
         <div class="srs-metrics">
@@ -157,7 +176,7 @@
   </section>
 
   <footer class="footer">
-    <span>英文填词 · 60 关 / 438 词，从小学到大学六级</span>
+    <span>纵横填字 · 60 关 / 438 词，从小学到大学六级</span>
     <span><a href="../">回到数独</a> · made by <a href="https://www.54hrm.com">54hrm.com</a></span>
   </footer>
 </div>
@@ -169,6 +188,7 @@
 
 <script src="../audio.js"></script>
 <script src="words-data.js"></script>
+<script src="crosswords-data.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
