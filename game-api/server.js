@@ -16,8 +16,11 @@ const ID_RE = /^[A-Za-z0-9_-]{6,40}$/;
 const MAX_BODY = 128 * 1024;
 const LEVELS = ['easy', 'medium', 'hard', 'expert'];
 const SIZES = [3, 4, 6, 9];
+const WORD_TIERS = ['primary', 'junior', 'senior', 'cet4', 'cet6'];
+const WORD_DATA_DIR = path.join(DATA_DIR, 'word');
 
 fs.mkdirSync(DATA_DIR, { recursive: true });
+fs.mkdirSync(WORD_DATA_DIR, { recursive: true });
 
 function playerFile(id) {
   return path.join(DATA_DIR, id + '.json');
@@ -217,6 +220,175 @@ function mergeRecords(prev, inc) {
   };
 }
 
+// ---------------- 英文填词：独立档案与排行榜 ----------------
+// 词游档案放在 DATA_DIR/word/<id>.json，与数独记录完全隔离，不互相覆盖。
+const WORD_KEY_RE = /^(primary|junior|senior|cet4|cet6)-(\d{1,2})$/;
+
+function wordPlayerFile(id) {
+  return path.join(WORD_DATA_DIR, id + '.json');
+}
+
+function cleanWordProgress(obj) {
+  const out = {};
+  if (!obj || typeof obj !== 'object') return out;
+  Object.keys(obj).slice(0, 120).forEach((k) => {
+    if (!WORD_KEY_RE.test(k)) return;
+    const v = obj[k];
+    if (!v || typeof v.time !== 'number' || !isFinite(v.time) || v.time <= 0) return;
+    out[k] = {
+      stars: Math.min(3, Math.max(1, toInt(v.stars) || 1)),
+      time: toInt(v.time),
+      errors: toInt(v.errors),
+      hints: toInt(v.hints),
+      words: toInt(v.words),
+      date: toInt(v.date)
+    };
+  });
+  return out;
+}
+
+function cleanWordHistory(arr) {
+  if (!Array.isArray(arr)) return [];
+  const out = [];
+  arr.slice(0, 80).forEach((h) => {
+    if (!h || typeof h !== 'object' || !WORD_KEY_RE.test(String(h.key || ''))) return;
+    out.push({
+      key: String(h.key),
+      stars: Math.min(3, Math.max(1, toInt(h.stars) || 1)),
+      time: toInt(h.time),
+      errors: toInt(h.errors),
+      hints: toInt(h.hints),
+      points: toInt(h.points),
+      t: toInt(h.t)
+    });
+  });
+  return out;
+}
+
+function cleanWordStats(obj) {
+  const s = obj || {};
+  return {
+    words: toInt(s.words),
+    stages: toInt(s.stages),
+    stars: toInt(s.stars),
+    points: toInt(s.points),
+    seconds: toInt(s.seconds)
+  };
+}
+
+// 同一关重复提交：星数取高，同星数下用时/失误/提示取低
+function mergeWordRecords(prev, inc) {
+  const cur = prev || {};
+  const progress = Object.assign({}, cur.progress || {});
+  const incProgress = cleanWordProgress(inc && inc.progress);
+  Object.keys(incProgress).forEach((k) => {
+    const a = progress[k], b = incProgress[k];
+    if (!a || b.stars > a.stars ||
+        (b.stars === a.stars && (b.time < a.time ||
+        (b.time === a.time && (b.errors + b.hints) < (a.errors + a.hints))))) {
+      progress[k] = b;
+    }
+  });
+  const map = {};
+  (cur.history || []).concat(cleanWordHistory(inc && inc.history)).forEach((h) => {
+    map[h.key + '|' + h.t + '|' + h.stars] = h;
+  });
+  const history = Object.values(map).sort((a, b) => b.t - a.t).slice(0, 40);
+  // 统计以已确认的通关记录为准重算，避免客户端上报不一致
+  const computed = { words: 0, stages: 0, stars: 0, points: 0, seconds: 0 };
+  Object.keys(progress).forEach((k) => {
+    const v = progress[k];
+    computed.stages += 1;
+    computed.words += toInt(v.words);
+    computed.stars += v.stars;
+    computed.points += toInt(v.words) * 10 + v.stars * 20;
+    computed.seconds += toInt(v.time);
+  });
+  const oldStats = cleanWordStats(cur.stats);
+  return {
+    id: cur.id,
+    name: cleanName(inc && inc.name, cur.name || ''),
+    progress,
+    stats: cleanWordStats({
+      words: Math.max(oldStats.words, computed.words),
+      stages: Math.max(oldStats.stages, computed.stages),
+      stars: Math.max(oldStats.stars, computed.stars),
+      points: Math.max(oldStats.points, computed.points),
+      seconds: Math.max(oldStats.seconds, computed.seconds)
+    }),
+    history,
+    createdAt: cur.createdAt || Date.now(),
+    updatedAt: Date.now()
+  };
+}
+
+// 排行榜口径：星数多的在前 → 通关关数多的在前 → 累计用时少的在前
+function wordRankCompare(a, b) {
+  if (a.stars !== b.stars) return b.stars - a.stars;
+  if (a.stages !== b.stages) return b.stages - a.stages;
+  if (a.time !== b.time) return a.time - b.time;
+  return a.points - b.points;
+}
+
+let wordLbCache = { at: 0, entries: null };
+const WORD_LB_TTL = 15000;
+
+function wordRankOf(p, tierFilter) {
+  const progress = p.progress && typeof p.progress === 'object' ? p.progress : {};
+  const keys = Object.keys(progress).filter((k) => {
+    const m = k.match(WORD_KEY_RE);
+    if (!m) return false;
+    return !tierFilter || m[1] === tierFilter;
+  });
+  let stars = 0, time = 0, points = 0;
+  keys.forEach((k) => {
+    const v = progress[k];
+    if (!v || typeof v.stars !== 'number') return;
+    stars += Math.min(3, Math.max(1, toInt(v.stars) || 1));
+    time += toInt(v.time);
+    points += toInt(v.words) * 10 + Math.min(3, Math.max(1, toInt(v.stars) || 1)) * 20;
+  });
+  return { stars, stages: keys.length, time, points };
+}
+
+function wordLeaderboard(tierFilter, playerId) {
+  const now = Date.now();
+  let entries = wordLbCache.entries;
+  if (!entries || now - wordLbCache.at >= WORD_LB_TTL) {
+    entries = [];
+    let files = [];
+    try { files = fs.readdirSync(WORD_DATA_DIR); } catch (e) { files = []; }
+    files.forEach((f) => {
+      if (!/\.json$/.test(f)) return;
+      const id = f.slice(0, -5);
+      if (!ID_RE.test(id)) return;
+      const p = readJson(path.join(WORD_DATA_DIR, f), null);
+      if (!p || typeof p !== 'object') return;
+      const name = cleanName(p.name, '玩家 ' + id.slice(-4).toUpperCase());
+      WORD_TIERS.forEach((tier) => {
+        const r = wordRankOf(p, tier);
+        if (r.stages > 0) entries.push(Object.assign({ id, name, tier }, r));
+      });
+      const all = wordRankOf(p, null);
+      if (all.stages > 0) entries.push(Object.assign({ id, name, tier: 'all' }, all));
+    });
+    wordLbCache = { at: now, entries };
+  }
+  const list = entries.filter((e) => e.tier === (tierFilter || 'all')).sort(wordRankCompare);
+  const pick = (e) => ({
+    name: e.name, stars: e.stars, stages: e.stages,
+    time: e.time, points: e.points
+  });
+  const rows = list.slice(0, 10).map((e, i) =>
+    Object.assign({ rank: i + 1, me: !!playerId && e.id === playerId }, pick(e)));
+  let me = null;
+  if (playerId) {
+    const idx = list.findIndex((e) => e.id === playerId);
+    if (idx >= 0) me = Object.assign({ rank: idx + 1 }, pick(list[idx]));
+  }
+  return { rows, me, total: list.length };
+}
+
 function sendJson(res, code, obj) {
   const body = JSON.stringify(obj);
   res.writeHead(code, {
@@ -246,6 +418,7 @@ function serveStatic(res, pathname) {
     res.writeHead(400); res.end('bad path'); return;
   }
   if (rel === '/' || rel === '') rel = '/index.html';
+  else if (rel.endsWith('/')) rel += 'index.html';
   const file = path.resolve(root, '.' + rel);
   if (file !== root && file.indexOf(root + path.sep) !== 0) {
     res.writeHead(403); res.end('forbidden'); return;
@@ -285,6 +458,85 @@ function handleApi(req, res, pathname) {
     });
     return true;
   }
+  // ---------------- 英文填词路由 ----------------
+  if (pathname === '/api/word/leaderboard') {
+    if (req.method !== 'GET') {
+      sendJson(res, 405, { ok: false, error: 'method not allowed' });
+      return true;
+    }
+    let u;
+    try { u = new URL(req.url, 'http://localhost'); } catch (e) { u = null; }
+    const tierParam = u ? String(u.searchParams.get('tier') || 'all') : 'all';
+    const tier = WORD_TIERS.indexOf(tierParam) >= 0 ? tierParam : 'all';
+    const pidRaw = u ? String(u.searchParams.get('player') || '') : '';
+    const pid = ID_RE.test(pidRaw) ? pidRaw : '';
+    const lb = wordLeaderboard(tier === 'all' ? null : tier, pid);
+    sendJson(res, 200, {
+      ok: true,
+      tier,
+      updatedAt: Date.now(),
+      rows: lb.rows,
+      me: lb.me,
+      total: lb.total
+    });
+    return true;
+  }
+
+  const wm = pathname.match(/^\/api\/word\/player\/([A-Za-z0-9_-]{6,40})$/);
+  if (wm) {
+    const id = wm[1];
+    if (req.method === 'GET') {
+      const p = readJson(wordPlayerFile(id), null);
+      if (!p) sendJson(res, 404, { ok: false, error: 'not found' });
+      else sendJson(res, 200, { ok: true, player: p });
+      return true;
+    }
+    if (req.method === 'POST') {
+      let size = 0;
+      let tooBig = false;
+      const chunks = [];
+      req.on('data', (c) => {
+        size += c.length;
+        if (size > MAX_BODY) { tooBig = true; return; }
+        chunks.push(c);
+      });
+      req.on('end', () => {
+        if (tooBig) { sendJson(res, 413, { ok: false, error: 'too large' }); return; }
+        let body;
+        try {
+          body = JSON.parse(Buffer.concat(chunks).toString('utf8'));
+        } catch (e) {
+          sendJson(res, 400, { ok: false, error: 'bad json' });
+          return;
+        }
+        if (!body || typeof body !== 'object') {
+          sendJson(res, 400, { ok: false, error: 'bad body' });
+          return;
+        }
+        const prev = readJson(wordPlayerFile(id), null);
+        const base = prev
+          ? Object.assign({ id }, prev)
+          : { id, name: '玩家 ' + id.slice(-4).toUpperCase(), createdAt: Date.now() };
+        base.id = id;
+        const next = mergeWordRecords(base, body);
+        next.id = id;
+        try {
+          const tmp = wordPlayerFile(id) + '.' + process.pid + '.tmp';
+          fs.writeFileSync(tmp, JSON.stringify(next));
+          fs.renameSync(tmp, wordPlayerFile(id));
+          wordLbCache.entries = null;
+        } catch (e) {
+          sendJson(res, 500, { ok: false, error: 'write failed' });
+          return;
+        }
+        sendJson(res, 200, { ok: true, player: next });
+      });
+      return true;
+    }
+    sendJson(res, 405, { ok: false, error: 'method not allowed' });
+    return true;
+  }
+
   const m = pathname.match(/^\/api\/player\/([A-Za-z0-9_-]{6,40})$/);
   if (!m) return false;
   const id = m[1];

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>英文填词 · 从小学到六级的闯关词库 · 54hrm</title>
+<meta name="description" content="按小学、初中、高中、四级、六级分级闯关的英文填词游戏。把打乱的字母连成单词，立刻显示中文释义；成绩按玩家存在服务器上，可上榜。">
+<meta name="theme-color" content="#faf9f6">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230e6b63'/><text x='50' y='70' font-size='54' font-family='Georgia,serif' text-anchor='middle' fill='%23fff'>Aa</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <a class="brand" href="../" title="返回数独游戏">
+      <span class="logo">英文填词<em>·</em></span>
+      <span class="sub">word · 54hrm</span>
+    </a>
+    <div class="top-actions">
+      <a class="back-link" href="../">← 数独</a>
+      <button class="icon-btn" id="btnSound" aria-pressed="true" aria-label="音效开关" title="音效">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 9.5h3.2L12 5.5v13L7.2 14.5H4z"/>
+          <path class="wave" d="M15.6 8.6a4.6 4.6 0 0 1 0 6.8"/>
+          <path class="wave2" d="M18.2 6a8 8 0 0 1 0 12"/>
+          <path class="mute-x" d="M16 9.5l5 5M21 9.5l-5 5" style="display:none"/>
+        </svg>
+      </button>
+      <button class="icon-btn" id="btnHelp" aria-label="玩法说明" title="玩法说明">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .9-1 1.6v.4"/><circle cx="12" cy="17" r=".9" fill="currentColor" stroke="none"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="stage-panel">
+      <div class="stage-head">
+        <div class="stage-title">
+          <span id="tierLabel">小学词汇</span>
+          <span class="dot"></span>
+          <b id="stageLabel">第 1 关</b>
+          <span class="rank" id="wordProgressChip">0 / 6</span>
+        </div>
+        <div class="clock">
+          <span class="clock-time" id="clock">00:00</span>
+          <button class="icon-btn" id="btnPause" aria-label="暂停" title="暂停 / 继续">
+            <svg viewBox="0 0 24 24" fill="currentColor"><rect x="7" y="5" width="3.6" height="14" rx="1.2"/><rect x="13.4" y="5" width="3.6" height="14" rx="1.2"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="bar"><div class="bar-fill" id="stageBar"></div></div>
+
+      <div class="clue-box" id="clueBox">
+        <div class="clue-meta">
+          <span class="pos-tag" id="posTag">n.</span>
+          <span class="len-tag" id="lenTag">6 个字母</span>
+          <span class="clue-tag" id="clueTag">中文线索</span>
+        </div>
+        <div class="clue-main" id="clueMain">点下面的字母，把这个词连起来</div>
+        <div class="clue-sub" id="clueSub"></div>
+      </div>
+
+      <div class="slots" id="slots" aria-label="答案槽"></div>
+
+      <div class="pool" id="pool" aria-label="字母块"></div>
+
+      <div class="pad-actions" id="padActions">
+        <button class="key-fn" id="fnUndo">撤销一格</button>
+        <button class="key-fn" id="fnShuffle">重排字母</button>
+        <button class="key-fn" id="fnHint">提示</button>
+      </div>
+
+      <div class="reveal" id="reveal" aria-live="polite">
+        <div class="reveal-top">
+          <span class="reveal-tag">连成啦</span>
+          <span class="reveal-pos" id="revealPos"></span>
+        </div>
+        <div class="reveal-word" id="revealWord"></div>
+        <div class="reveal-zh" id="revealZh"></div>
+        <div class="reveal-foot">
+          <span id="revealCountdown">马上进入下一个词…</span>
+          <button class="btn primary small" id="btnNextWord">下一个词 →</button>
+        </div>
+      </div>
+
+      <div class="summary" id="summary"></div>
+    </section>
+
+    <aside class="side">
+      <div class="card stats">
+        <div class="stat"><b id="statStars">0</b><span>总星数</span></div>
+        <div class="stat"><b id="statStages">0</b><span>通关</span></div>
+        <div class="stat"><b id="statPoints">0</b><span>积分</span></div>
+      </div>
+
+      <div class="card" id="tiersCard">
+        <h3>词汇档位</h3>
+        <div class="tier-list" id="tierList"></div>
+      </div>
+
+      <div class="card" id="stageCard">
+        <div class="records-top">
+          <h3>关卡 · <span id="stageTierName">小学</span></h3>
+          <span class="stage-count" id="stageCount"></span>
+        </div>
+        <div class="stage-grid" id="stageGrid"></div>
+      </div>
+
+      <div class="card" id="recordsCard">
+        <div class="records-top">
+          <h3>我的档案</h3>
+          <button class="player-chip" id="playerChip" title="点击修改玩家名字">
+            <span class="sync-dot off" id="syncDot"></span><span id="playerName">玩家</span>
+          </button>
+        </div>
+        <div id="recentList"></div>
+      </div>
+    </aside>
+  </main>
+
+  <section class="card leaderboard" id="leaderboard" aria-label="排行榜">
+    <div class="lb-top">
+      <div>
+        <h3>闯关排行榜 · TOP 10</h3>
+        <p class="lb-sub">先比星数，再比通关关数，最后比累计用时。成绩按玩家存在服务器上，换设备也在。</p>
+      </div>
+      <div class="lb-tabs" id="lbTabs" role="tablist">
+        <button class="lb-tab active" data-tier="all" role="tab">总榜</button>
+        <button class="lb-tab" data-tier="primary" role="tab">小学</button>
+        <button class="lb-tab" data-tier="junior" role="tab">初中</button>
+        <button class="lb-tab" data-tier="senior" role="tab">高中</button>
+        <button class="lb-tab" data-tier="cet4" role="tab">四级</button>
+        <button class="lb-tab" data-tier="cet6" role="tab">六级</button>
+      </div>
+    </div>
+    <div class="lb-list" id="lbList"></div>
+    <div class="lb-foot" id="lbFoot"></div>
+  </section>
+
+  <footer class="footer">
+    <span>英文填词 · 60 关 / 438 词，从小学到大学六级</span>
+    <span><a href="../">回到数独</a> · made by <a href="https://www.54hrm.com">54hrm.com</a></span>
+  </footer>
+</div>
+
+<div class="modal" id="modal">
+  <div class="modal-card" id="modalCard"></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="../audio.js"></script>
+<script src="words-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
