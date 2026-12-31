@@ -1,0 +1,22 @@
+[
+ {
+  "placeholder": "__FIG_1__",
+  "path": "/opt/wxpush/fig_ura_1_twelve.png",
+  "rel": "fig_ura_1_twelve.png"
+ },
+ {
+  "placeholder": "__FIG_2__",
+  "path": "/opt/wxpush/fig_ura_2_trials.png",
+  "rel": "fig_ura_2_trials.png"
+ },
+ {
+  "placeholder": "__FIG_3__",
+  "path": "/opt/wxpush/fig_ura_3_meta.png",
+  "rel": "fig_ura_3_meta.png"
+ },
+ {
+  "placeholder": "__FIG_4__",
+  "path": "/opt/wxpush/fig_ura_4_cn.png",
+  "rel": "fig_ura_4_cn.png"
+ }
+]
