@@ -276,6 +276,32 @@ function cleanWordStats(obj) {
   };
 }
 
+// 错题本间隔重复卡片：以单词为键，记录熟练度与下次复习时间
+function cleanSrs(obj) {
+  const out = {};
+  if (!obj || typeof obj !== 'object') return out;
+  Object.keys(obj).slice(0, 600).forEach((w) => {
+    if (!/^[a-z]{2,16}$/.test(w)) return;
+    const c = obj[w];
+    if (!c || typeof c !== 'object') return;
+    const zh = String(c.zh || '').trim().slice(0, 80);
+    if (!zh) return;
+    out[w] = {
+      w,
+      pos: String(c.pos || '').trim().slice(0, 16),
+      zh,
+      tier: WORD_TIERS.indexOf(c.tier) >= 0 ? c.tier : 'primary',
+      lvl: Math.min(5, Math.max(0, toInt(c.lvl))),
+      due: toInt(c.due),
+      miss: toInt(c.miss),
+      hit: toInt(c.hit),
+      last: toInt(c.last),
+      src: String(c.src || '').slice(0, 24)
+    };
+  });
+  return out;
+}
+
 // 同一关重复提交：星数取高，同星数下用时/失误/提示取低
 function mergeWordRecords(prev, inc) {
   const cur = prev || {};
@@ -305,6 +331,13 @@ function mergeWordRecords(prev, inc) {
     computed.seconds += toInt(v.time);
   });
   const oldStats = cleanWordStats(cur.stats);
+  // 错词卡按最后复习时间取新；时间相同取熟练度更高的
+  const srs = cleanSrs(cur.srs);
+  const incSrs = cleanSrs(inc && inc.srs);
+  Object.keys(incSrs).forEach((w) => {
+    const a = srs[w], b = incSrs[w];
+    if (!a || b.last > a.last || (b.last === a.last && b.lvl > a.lvl)) srs[w] = b;
+  });
   return {
     id: cur.id,
     name: cleanName(inc && inc.name, cur.name || ''),
@@ -317,6 +350,8 @@ function mergeWordRecords(prev, inc) {
       seconds: Math.max(oldStats.seconds, computed.seconds)
     }),
     history,
+    srs,
+    srsReviews: Math.max(toInt(cur.srsReviews), toInt(inc && inc.srsReviews)),
     createdAt: cur.createdAt || Date.now(),
     updatedAt: Date.now()
   };

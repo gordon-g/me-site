@@ -1,5 +1,5 @@
 /* ============================================================
-   英文填词 · 主程序（字母块连线拼写 + 五级闯关 + 服务器档案/排行榜）
+   英文填词 · 主程序（字母块连线拼写 + 五级闯关 + 错题本间隔重复 + 服务器档案/排行榜）
    ============================================================ */
 (function () {
   'use strict';
@@ -12,6 +12,10 @@
   const KEY = 'word54:v1';
   const SD_KEY = 'sudoku54:v1';
   const DECOY_POOL = 'abcdefghijklmnopqrstuvwxyz';
+  const DAY = 86400000;
+  // 熟练度 0..5 对应间隔：今天 / 1 / 3 / 7 / 14 / 30 天（5 级视为已掌握）
+  const SRS_INTERVALS = [0, 1, 3, 7, 14, 30];
+  let srsListOpen = false;
 
   function escapeHtml(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g,
@@ -47,6 +51,8 @@
   if (!store.player.name) store.player.name = '玩家 ' + store.player.id.slice(-4).toUpperCase();
   store.progress = store.progress || {};
   store.history = Array.isArray(store.history) ? store.history : [];
+  store.srs = store.srs || {};
+  store.srsReviews = store.srsReviews || 0;
   store.settings = Object.assign({ sound: true }, store.settings || {});
   if (sdStore.settings && typeof sdStore.settings.sound === 'boolean' && !store.settings._init) {
     store.settings.sound = sdStore.settings.sound;
@@ -80,6 +86,70 @@
     return arr;
   }
 
+  // ---------------- 错题本 · 间隔重复 ----------------
+  function findEntry(word) {
+    for (let i = 0; i < TIERS.length; i++) {
+      const t = TIERS[i];
+      const hit = (WORDS[t.id] || []).find((x) => x[0] === word);
+      if (hit) return { w: hit[0], pos: hit[1], zh: hit[2], tier: t.id, distract: t.distract };
+    }
+    return null;
+  }
+
+  function srsMark(word, correct, src) {
+    const info = findEntry(word);
+    if (!info) return;
+    const now = Date.now();
+    const c = store.srs[word] || {
+      w: word, pos: info.pos, zh: info.zh, tier: info.tier,
+      lvl: 0, due: now, miss: 0, hit: 0, last: 0, src: src || ''
+    };
+    c.pos = info.pos;
+    c.zh = info.zh;
+    c.tier = info.tier;
+    c.last = now;
+    if (correct) {
+      c.lvl = Math.min(5, (c.lvl || 0) + 1);
+      c.hit = (c.hit || 0) + 1;
+      c.due = now + SRS_INTERVALS[c.lvl] * DAY;
+      store.srsReviews = (store.srsReviews || 0) + 1;
+    } else {
+      c.lvl = 0;
+      c.miss = (c.miss || 0) + 1;
+      c.due = now;
+    }
+    store.srs[word] = c;
+    saveLocal();
+    renderSrs();
+  }
+
+  function srsStats() {
+    const now = Date.now();
+    let due = 0, learning = 0, mastered = 0;
+    Object.keys(store.srs).forEach((w) => {
+      const c = store.srs[w];
+      if (c.lvl >= 5) mastered += 1;
+      else if (c.due <= now) due += 1;
+      else learning += 1;
+    });
+    return { due, learning, mastered, total: Object.keys(store.srs).length };
+  }
+
+  function srsDueList() {
+    const now = Date.now();
+    return Object.keys(store.srs).map((w) => store.srs[w])
+      .filter((c) => c.lvl < 5 && c.due <= now)
+      .sort((a, b) => (b.miss - a.miss) || (a.due - b.due));
+  }
+
+  function srsLabel(c) {
+    if (c.lvl >= 5) return '已掌握';
+    const days = Math.ceil((c.due - Date.now()) / DAY);
+    if (days <= 0) return '待复习';
+    if (days === 1) return '明天';
+    return days + ' 天后';
+  }
+
   // ---------------- 云端档案 ----------------
   let syncOk = null;
   function setSync(ok) {
@@ -101,7 +171,9 @@
         name: store.player.name,
         progress: store.progress,
         history: store.history,
-        stats: computeStats()
+        stats: computeStats(),
+        srs: store.srs,
+        srsReviews: store.srsReviews
       })
     }).then((r) => (r.ok ? r.json() : null))
       .then((d) => { setSync(true); return d; })
@@ -127,10 +199,16 @@
           if (h && h.key && h.t) map[h.key + '|' + h.t + '|' + h.stars] = h;
         });
         store.history = Object.values(map).sort((a, b) => b.t - a.t).slice(0, 40);
+        Object.keys(p.srs || {}).forEach((w) => {
+          const a = store.srs[w], b = p.srs[w];
+          if (!a || b.last > a.last || (b.last === a.last && b.lvl > a.lvl)) store.srs[w] = b;
+        });
+        store.srsReviews = Math.max(store.srsReviews || 0, p.srsReviews || 0);
         if (p.name) store.player.name = p.name;
         saveLocal();
         renderPlayer();
         renderSide();
+        renderSrs();
         setSync(true);
         return p;
       })
@@ -237,13 +315,48 @@
       toast('这一关还没解锁，先完成上一关吧');
       return;
     }
+    lastStage = { tierId, stageNo };
     clearTimeout(revealTimer);
     const list = stageWords(tier, stageNo);
     st = {
-      tierId, stageNo, tier, list,
+      mode: 'stage', tierId, stageNo, tier, list,
       idx: 0, slots: [], stack: [], pool: [],
       errors: 0, hints: 0, clueUnlocked: !!tier.clueZh,
-      solved: [], startedAt: Date.now(), accumulated: 0,
+      solved: [], reviewed: [], retries: {},
+      startedAt: Date.now(), accumulated: 0,
+      paused: false, done: false, seq: 0
+    };
+    $('reveal').classList.remove('show');
+    $('summary').classList.remove('show');
+    loadWord();
+    renderSide();
+    renderClock();
+  }
+
+  function startReview(all) {
+    let cards = srsDueList();
+    if (!cards.length && !all) {
+      toast('今天没有到期的错词，可以点「错词表」看进度');
+      return;
+    }
+    if (all) {
+      cards = Object.keys(store.srs).map((w) => store.srs[w])
+        .sort((a, b) => a.lvl - b.lvl || b.miss - a.miss);
+    }
+    cards = cards.slice(0, 12);
+    if (!cards.length) { toast('错题本还是空的，闯关时拼错或用提示就会收进来'); return; }
+    clearTimeout(revealTimer);
+    st = {
+      mode: 'review', tierId: 'review', stageNo: 0,
+      tier: { name: '错题本 · 间隔复习', short: '复习', giveFirst: false, clueZh: true, distract: 0 },
+      list: cards.map((c) => {
+        const info = findEntry(c.w);
+        return [c.w, c.pos || (info ? info.pos : ''), c.zh, info ? info.distract : 0];
+      }),
+      idx: 0, slots: [], stack: [], pool: [],
+      errors: 0, hints: 0, clueUnlocked: true,
+      solved: [], reviewed: [], retries: {},
+      startedAt: Date.now(), accumulated: 0,
       paused: false, done: false, seq: 0
     };
     $('reveal').classList.remove('show');
@@ -255,7 +368,7 @@
 
   function makePool(target, tier) {
     const letters = target.split('');
-    for (let i = 0; i < tier.distract; i++) {
+    for (let i = 0; i < (tier.distract || 0); i++) {
       const c = DECOY_POOL[Math.floor(Math.random() * DECOY_POOL.length)];
       letters.push(c);
     }
@@ -275,8 +388,10 @@
     st.zh = entry[2];
     st.slots = [];
     st.stack = [];
-    st.pool = makePool(st.word, st.tier);
-    if (st.tier.giveFirst) {
+    st.wordErrors = 0;
+    const decoy = st.mode === 'review' ? (st.list[st.idx][3] || 0) : st.tier.distract;
+    st.pool = makePool(st.word, { distract: decoy });
+    if (st.mode === 'stage' && st.tier.giveFirst) {
       const idx = st.pool.findIndex((t) => t.ch === st.word[0]);
       if (idx >= 0) { st.slots.push(st.pool[idx].ch); st.pool.splice(idx, 1); }
     }
@@ -298,6 +413,7 @@
       if (st.slots.length === st.word.length) solveWord();
     } else {
       st.errors += 1;
+      noteMiss();
       if (Sound) Sound.error();
       const el = document.querySelector('[data-tile="' + id + '"]');
       if (el) {
@@ -311,9 +427,31 @@
     }
   }
 
+  function noteMiss() {
+    if (!st) return;
+    st.wordErrors = (st.wordErrors || 0) + 1;
+    const src = st.mode === 'review' ? 'review' : stageKey(st.tierId, st.stageNo);
+    srsMark(st.word, false, src);
+    if (st.mode === 'review') {
+      const rc = st.retries[st.word] || 0;
+      if (rc < 1) {
+        st.retries[st.word] = rc + 1;
+        const info = findEntry(st.word);
+        st.list.push([st.word, st.pos, st.zh, info ? info.distract : 0]);
+      }
+    }
+  }
+
   function solveWord() {
     if (Sound) Sound.unit();
     st.solved.push({ w: st.word, pos: st.pos, zh: st.zh });
+    const clean = !st.wordErrors;
+    if (st.mode === 'review') {
+      srsMark(st.word, clean, 'review');
+      st.reviewed.push({ w: st.word, pos: st.pos, zh: st.zh, ok: clean });
+    } else if (store.srs[st.word] && clean) {
+      srsMark(st.word, true, stageKey(st.tierId, st.stageNo));
+    }
     $('revealWord').textContent = st.word;
     $('revealPos').textContent = st.pos;
     $('revealZh').textContent = st.zh;
@@ -338,6 +476,13 @@
     if (!st || st.done) return;
     st.done = true;
     st.accumulated = elapsedMs();
+    if (st.mode === 'review') {
+      if (Sound) Sound.win();
+      renderStage();
+      renderSide();
+      pushRecords().then(loadLeaderboard);
+      return;
+    }
     const seconds = Math.max(1, Math.round(st.accumulated / 1000));
     const stars = st.errors === 0 && st.hints === 0 ? 3 : (st.errors + st.hints <= 3 ? 2 : 1);
     const points = st.list.length * 10 + stars * 20;
@@ -380,8 +525,9 @@
     if (!st.clueUnlocked && !st.tier.clueZh) {
       st.clueUnlocked = true;
       st.hints += 1;
+      noteMiss();
       if (Sound) Sound.hint();
-      toast('已解锁中文线索');
+      toast('已解锁中文线索 · 已加入错题本');
       renderStage();
       return;
     }
@@ -389,6 +535,7 @@
     const tile = st.pool.find((t) => !t.used && t.ch === st.word[idx]);
     if (!tile) return;
     st.hints += 1;
+    noteMiss();
     pickTile(tile.id, true);
   }
 
@@ -410,18 +557,29 @@
   // ---------------- 渲染主面板 ----------------
   function renderStageMeta() {
     if (!st) return;
+    const review = st.mode === 'review';
     $('tierLabel').textContent = st.tier.name;
-    $('stageLabel').textContent = '第 ' + st.stageNo + ' 关';
-    $('wordProgressChip').textContent = st.solved.length + ' / ' + st.list.length;
+    $('stageLabel').textContent = review
+      ? '第 ' + (st.idx + 1) + ' / ' + st.list.length + ' 词'
+      : '第 ' + st.stageNo + ' 关';
+    $('wordProgressChip').textContent = review
+      ? '复习 ' + st.reviewed.length + ' 词'
+      : (st.solved.length + ' / ' + st.list.length);
+    $('wordProgressChip').className = 'rank' + (review ? ' review' : '');
     $('posTag').textContent = st.pos;
     $('lenTag').textContent = st.word.length + ' 个字母';
     $('clueTag').textContent = st.clueUnlocked ? '中文线索' : '不给中文';
     $('clueMain').textContent = st.clueUnlocked ? st.zh : '把下面的字母依次连成单词';
     $('clueMain').classList.toggle('plain', !st.clueUnlocked);
     const hints = [];
-    if (st.tier.giveFirst) hints.push('已给首字母');
-    if (st.tier.distract) hints.push(st.tier.distract + ' 个干扰字母');
-    hints.push('失误 ' + st.errors + ' · 提示 ' + st.hints);
+    if (review) {
+      hints.push('拼对拉长间隔 1→3→7→14→30 天');
+      hints.push('失误 ' + st.errors + ' · 提示 ' + st.hints);
+    } else {
+      if (st.tier.giveFirst) hints.push('已给首字母');
+      if (st.tier.distract) hints.push(st.tier.distract + ' 个干扰字母');
+      hints.push('失误 ' + st.errors + ' · 提示 ' + st.hints);
+    }
     $('clueSub').textContent = hints.join(' · ');
     $('stageBar').style.width = Math.round((st.solved.length / st.list.length) * 100) + '%';
     $('fnUndo').disabled = !st.stack.length;
@@ -472,9 +630,43 @@
     renderClock();
   }
 
+  let lastStage = null;
+
   function renderSummary() {
     const box = $('summary');
     if (!st || !st.done) { box.classList.remove('show'); box.innerHTML = ''; return; }
+    if (st.mode === 'review') {
+      const ok = st.reviewed.filter((x) => x.ok).length;
+      const seen = {};
+      st.reviewed.forEach((x) => { seen[x.w] = x; });
+      const words = Object.keys(seen);
+      const need = words.filter((w) => store.srs[w] && store.srs[w].lvl === 0).length;
+      let html = '<div class="summary-card"><div class="summary-head">' +
+        '<h3>错题复习完成</h3><div class="summary-stars">' + ok +
+        ' <span style="font-size:13px;color:var(--ink-faint)">/ ' + st.reviewed.length + ' 次拼对</span></div></div>' +
+        '<div class="summary-meta"><span>记住 <b>' + (words.length - need) + '</b> 词</span>' +
+        '<span>仍需巩固 <b>' + need + '</b> 词</span>' +
+        '<span>累计复习 <b>' + (store.srsReviews || 0) + '</b> 次</span></div><div class="word-table">';
+      words.forEach((w) => {
+        const x = seen[w];
+        const c = store.srs[x.w];
+        html += '<div class="word-line four"><span class="en">' + escapeHtml(x.w) + '</span>' +
+          '<span class="p">' + escapeHtml(x.pos || '') + '</span>' +
+          '<span class="zh">' + escapeHtml(x.zh) + '</span>' +
+          '<span class="next-review">' + (c ? escapeHtml(srsLabel(c)) : '') + '</span></div>';
+      });
+      html += '</div><div class="summary-actions">' +
+        '<button class="btn primary" id="btnReviewAgain">再复习一轮</button>' +
+        '<button class="btn" id="btnBackStage">返回闯关</button></div></div>';
+      box.innerHTML = html;
+      box.classList.add('show');
+      $('btnReviewAgain').onclick = () => startReview(srsStats().due === 0);
+      $('btnBackStage').onclick = () => {
+        const ls = lastStage || { tierId: activeTier, stageNo: 1 };
+        startStage(ls.tierId, ls.stageNo);
+      };
+      return;
+    }
     const key = stageKey(st.tierId, st.stageNo);
     const rec = store.progress[key];
     const stars = rec ? rec.stars : 1;
@@ -581,6 +773,61 @@
           '<span class="v">' + fmtTime(h.time) + '</span></div>';
       }).join('');
     }
+    renderSrs();
+  }
+
+  function renderSrs() {
+    const s = srsStats();
+    $('srsDue').textContent = s.due;
+    $('srsLearning').textContent = s.learning;
+    $('srsMastered').textContent = s.mastered;
+    $('srsCount').textContent = s.total ? s.total + ' 词' : '';
+    $('btnReview').textContent = s.due > 0
+      ? '开始复习 (' + s.due + ')'
+      : (s.total > s.mastered ? '全部再练' : '开始复习');
+    if (srsListOpen) renderSrsList();
+  }
+
+  function renderSrsList() {
+    const cards = Object.keys(store.srs).map((w) => store.srs[w])
+      .sort((a, b) => a.lvl - b.lvl || b.miss - a.miss);
+    const el = $('srsList');
+    if (!el) return;
+    if (!cards.length) {
+      el.innerHTML = '<div class="srs-empty">还没有收词。闯关时拼错或用提示的词会自动进来。</div>';
+      return;
+    }
+    el.innerHTML = cards.map((c) =>
+      '<div class="review-word-row"><span class="rw-en">' + escapeHtml(c.w) + '</span>' +
+      '<span class="rw-zh">' + escapeHtml(c.zh) + '</span>' +
+      '<span class="rw-lv">' + escapeHtml(srsLabel(c)) + '</span>' +
+      '<button class="rw-del" data-del="' + escapeHtml(c.w) + '" title="移出错题本">×</button></div>'
+    ).join('');
+    el.querySelectorAll('.rw-del').forEach((b) => {
+      b.onclick = () => {
+        const w = b.dataset.del;
+        delete store.srs[w];
+        saveLocal();
+        renderSrs();
+        pushRecords();
+        toast('已移出错题本：' + w);
+      };
+    });
+  }
+
+  function openSrsList() {
+    srsListOpen = true;
+    openModal('<h2>错题本</h2>' +
+      '<p class="lead">拼错或用过提示的词会自动收进来。每拼对一次，复习间隔按 1 → 3 → 7 → 14 → 30 天拉长；拼错则回到今天重练。</p>' +
+      '<div class="review-list" id="srsList"></div>' +
+      '<div class="modal-actions"><button class="btn primary" id="btnListReview">开始复习</button>' +
+      '<button class="btn" id="btnCloseSrs">关闭</button></div>');
+    renderSrsList();
+    $('btnCloseSrs').onclick = closeModal;
+    $('btnListReview').onclick = () => {
+      closeModal();
+      startReview(srsStats().due === 0);
+    };
   }
 
   // ---------------- 弹窗 ----------------
@@ -588,7 +835,7 @@
     $('modalCard').innerHTML = html;
     $('modal').classList.add('show');
   }
-  function closeModal() { $('modal').classList.remove('show'); }
+  function closeModal() { srsListOpen = false; $('modal').classList.remove('show'); }
 
   function openPlayerModal() {
     openModal('<h2>玩家名字</h2>' +
@@ -630,6 +877,7 @@
       '<li><b>难度递进</b>：小学给首字母、中文线索、无干扰字母；初中加 1 个干扰；高中起去掉首字母和默认中文线索，加 2 个干扰；六级加 3 个干扰。</li>' +
       '<li><b>提示</b>：高中及以上第一次提示解锁中文线索，之后再提示会直接填入一个正确字母。提示与失误会计入星级。</li>' +
       '<li><b>星级</b>：零失误零提示 3 星；失误加提示不超过 3 次 2 星；通关 1 星。</li>' +
+      '<li><b>错题本 · 间隔复习</b>：拼错或用提示的词自动收进错题本，按 1 → 3 → 7 → 14 → 30 天间隔回来复习；拼对升级间隔，拼错回到当天。复习成绩单独保存，不计入闯关排行榜。</li>' +
       '<li><b>键盘</b>：直接敲字母选块，Backspace 撤销一格，Enter 进入下一个词。</li>' +
       '</ul><div class="modal-actions"><button class="btn primary" id="btnGotIt">开始闯关</button></div>');
     $('btnGotIt').onclick = closeModal;
@@ -648,6 +896,8 @@
     $('btnPause').onclick = togglePause;
     $('playerChip').onclick = openPlayerModal;
     $('btnHelp').onclick = openHelpModal;
+    $('btnReview').onclick = () => startReview(srsStats().due === 0);
+    $('btnSrsList').onclick = openSrsList;
     $('modal').onclick = (e) => { if (e.target === $('modal')) closeModal(); };
 
     $('lbTabs').querySelectorAll('.lb-tab').forEach((btn) => {
@@ -692,6 +942,7 @@
         if (tile) pickTile(tile.id, false);
         else if (ch !== expect && DECOY_POOL.indexOf(ch) >= 0) {
           st.errors += 1;
+          noteMiss();
           if (Sound) Sound.error();
           toast('这个字母不对，再想想');
           renderStageMeta();
@@ -701,7 +952,7 @@
 
     window.addEventListener('online', syncCloud);
     document.addEventListener('visibilitychange', () => {
-      if (!document.hidden) loadLeaderboard();
+      if (!document.hidden) { loadLeaderboard(); renderSrs(); }
     });
   }
 
@@ -709,5 +960,15 @@
   bind();
   activeTier = activeTier || 'primary';
   startStage(activeTier, 1);
+  renderSrs();
   syncCloud();
+
+  window.__word = {
+    state: () => st,
+    srs: () => store.srs,
+    srsStats,
+    startReview,
+    srsMark,
+    syncCloud
+  };
 })();

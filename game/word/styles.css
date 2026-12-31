@@ -192,6 +192,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--teal); outline-
 .word-line .en { font-family: var(--mono); font-weight: 600; color: var(--teal); }
 .word-line .p { font-size: 11px; color: var(--ink-faint); }
 .word-line .zh { color: var(--ink-soft); }
+.word-line.four { grid-template-columns: minmax(90px, 1fr) 44px minmax(0, 1.3fr) auto; }
 .summary-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 .btn {
   padding: 9px 14px; border-radius: 10px; border: 1px solid var(--line-strong);
@@ -255,6 +256,30 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--teal); outline-
 .recent-row .k { color: var(--ink); font-weight: 500; }
 .recent-row .v { color: var(--ink-soft); font-family: var(--mono); }
 .recent-empty { font-size: 12px; color: var(--ink-faint); }
+.stage-title .rank.review { background: var(--amber-soft); color: #9a6927; }
+
+/* 错题本 · 间隔重复 */
+.srs-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 10px; }
+.srs-metrics > div { background: var(--paper); border-radius: 9px; padding: 7px 4px; text-align: center; }
+.srs-metrics b { display: block; font-family: var(--mono); font-size: 17px; line-height: 1.2; color: var(--teal); font-variant-numeric: tabular-nums; }
+.srs-metrics > div:first-child b { color: var(--amber); }
+.srs-metrics span { font-size: 10px; color: var(--ink-faint); }
+.srs-actions { display: grid; grid-template-columns: 1fr auto; gap: 7px; }
+.btn.small { padding: 7px 11px; font-size: 12.5px; border-radius: 9px; }
+.btn.teal.small { background: var(--teal); border-color: var(--teal); color: #fff; font-weight: 600; }
+.btn.teal.small:hover { background: var(--teal-2); color: #fff; }
+.review-list { display: grid; gap: 5px; max-height: 210px; overflow-y: auto; margin-top: 10px; }
+.review-word-row {
+  display: flex; align-items: center; gap: 7px; font-size: 12px;
+  padding: 5px 8px; border-radius: 8px; background: var(--paper);
+}
+.review-word-row .rw-en { font-family: var(--mono); font-weight: 600; color: var(--teal); flex: none; }
+.review-word-row .rw-zh { color: var(--ink-soft); flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.review-word-row .rw-lv { font-size: 10.5px; color: var(--amber); flex: none; }
+.review-word-row .rw-del { color: var(--ink-faint); font-size: 14px; line-height: 1; padding: 1px 3px; flex: none; }
+.review-word-row .rw-del:hover { color: var(--err); }
+.srs-empty { font-size: 12px; color: var(--ink-faint); margin-top: 8px; }
+.word-line .next-review { font-size: 11px; color: var(--amber); text-align: right; white-space: nowrap; }
 
 /* ---------------- 排行榜 ---------------- */
 .leaderboard { margin-top: 28px; padding: 18px 20px 16px; }
