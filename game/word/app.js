@@ -16,6 +16,7 @@
   // 熟练度 0..5 对应间隔：今天 / 1 / 3 / 7 / 14 / 30 天（5 级视为已掌握）
   const SRS_INTERVALS = [0, 1, 3, 7, 14, 30];
   let srsListOpen = false;
+  let srsPushTimer = null;
 
   function escapeHtml(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g,
@@ -121,6 +122,8 @@
     store.srs[word] = c;
     saveLocal();
     renderSrs();
+    clearTimeout(srsPushTimer);
+    srsPushTimer = setTimeout(() => pushRecords(), 1200);
   }
 
   function srsStats() {
