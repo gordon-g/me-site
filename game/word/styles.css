@@ -111,6 +111,10 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--teal); outline-
   font-size: 20px; font-weight: 600; color: var(--ink); letter-spacing: .01em; line-height: 1.45;
 }
 .clue-main.plain { font-size: 15px; font-weight: 500; color: var(--ink-soft); }
+.clue-main.pattern {
+  font-family: var(--mono); font-size: 19px; font-weight: 600;
+  letter-spacing: .12em; color: var(--teal); word-spacing: .1em;
+}
 .clue-sub { font-size: 12px; color: var(--ink-faint); margin-top: 4px; }
 
 /* ---------------- 纵横填字网格 ---------------- */
@@ -135,7 +139,11 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--teal); outline-
 }
 .xw-cell.active-word { background: #f0f7f5; border-color: rgba(14, 107, 99, .26); }
 .xw-cell.filled { background: var(--teal-soft); border-color: rgba(14, 107, 99, .42); }
-.xw-cell.done { background: var(--teal); border-color: var(--teal); color: #fff; }
+.xw-cell.given, .xw-cell.given.filled {
+  background: var(--paper-2); border-color: #bdb6a6; color: var(--ink); font-weight: 700;
+}
+.xw-cell.given.active-word { background: #ece8dd; }
+.xw-cell.done, .xw-cell.given.done { background: var(--teal); border-color: var(--teal); color: #fff; }
 .xw-cell.done .num, .xw-cell.cursor .num { color: rgba(255, 255, 255, .74); }
 .xw-cell.cursor {
   background: #0b5952; border-color: #083f3a; color: #fff;
@@ -170,12 +178,8 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--teal); outline-
 .clue-item .ctext { flex: 1; min-width: 0; }
 .clue-item .cen { font-family: var(--mono); font-weight: 600; color: var(--teal); margin-right: 5px; }
 .clue-item.solved .cen::after { content: ' ✓'; color: #2fa06f; font-size: 10px; }
+.clue-item .csolved-zh { color: var(--ink-soft); font-size: 11px; }
 .clue-item .cmeta { font-size: 10.5px; color: var(--ink-faint); }
-.clue-item .clock-btn {
-  font-size: 10px; color: var(--amber); border: 1px solid rgba(201, 138, 61, .35);
-  background: var(--amber-soft); border-radius: 6px; padding: 1px 5px; flex: none;
-}
-.clue-item .clock-btn:hover { background: #f6e6cf; }
 
 /* 字母键盘 */
 .letter-pad {
@@ -420,6 +424,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--teal); outline-
   .stage-panel { padding: 14px 13px 16px; }
   .clue-box { padding: 11px 12px; margin-bottom: 15px; }
   .clue-main { font-size: 17px; }
+  .clue-main.pattern { font-size: 17px; letter-spacing: .08em; }
   .xw-wrap { padding: 2px 0 14px; }
   .xw-grid { gap: 2px; }
   .xw-cell { border-radius: 5px; }

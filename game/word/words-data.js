@@ -8,31 +8,31 @@
   const tiers = [
     {
       id: 'primary', name: '小学词汇', short: '小学', en: 'Primary',
-      desc: '3–5 个字母的日常词，给首字母和中文线索，无干扰字母。',
+      desc: '3–8 个字母的日常词，网格预置约 52% 字母，连成即看中文。',
       stages: 6, perStage: 6, distract: 0, giveFirst: true, clueZh: true,
       accent: '#0e6b63'
     },
     {
       id: 'junior', name: '初中词汇', short: '初中', en: 'Junior High',
-      desc: '4–8 个字母，保留首字母和中文线索，开始加入 1 个干扰字母。',
+      desc: '4–9 个字母，网格预置约 48% 字母，连成即看中文。',
       stages: 9, perStage: 6, distract: 1, giveFirst: true, clueZh: true,
       accent: '#2a7d76'
     },
     {
       id: 'senior', name: '高中词汇', short: '高中', en: 'Senior High',
-      desc: '6–10 个字母，去掉首字母和默认中文线索，加入 2 个干扰字母。',
+      desc: '6–11 个字母，网格预置约 40% 字母，靠交叉推理。',
       stages: 12, perStage: 7, distract: 2, giveFirst: false, clueZh: false,
       accent: '#4c6b8a'
     },
     {
       id: 'cet4', name: '大学四级', short: '四级', en: 'CET-4',
-      desc: '6–11 个字母的常用学术词，2 个干扰字母，中文意思在拼成后揭晓。',
+      desc: '6–11 个字母的常用学术词，网格预置约 34% 字母，拼成后揭晓词义。',
       stages: 15, perStage: 8, distract: 2, giveFirst: false, clueZh: false,
       accent: '#8a6335'
     },
     {
       id: 'cet6', name: '大学六级', short: '六级', en: 'CET-6',
-      desc: '8–13 个字母的高阶词，3 个干扰字母，只给词性，拼成后揭晓词义。',
+      desc: '8–13 个字母的高阶词，网格预置约 30% 字母，拼成后揭晓词义。',
       stages: 18, perStage: 8, distract: 3, giveFirst: false, clueZh: false,
       accent: '#7a4a63'
     }

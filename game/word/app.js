@@ -293,10 +293,11 @@
   }
   setInterval(() => { if (st && !st.paused && !st.done) renderClock(); }, 250);
 
-  // 由固定网格数据构建运行时状态
-  function buildPuzzle(raw, tier) {
+  // 由固定网格数据构建运行时状态（givens 为预置字母，不可撤销）
+  function buildPuzzle(raw) {
     const cells = {}, cellEntries = {};
     const rows = raw.grid.length, cols = raw.grid[0].length;
+    const givens = new Set(raw.givens || []);
     const entries = raw.entries.map((e, i) => {
       const dr = e.dir === 'D' ? 1 : 0, dc = e.dir === 'A' ? 1 : 0;
       const keys = [];
@@ -304,11 +305,13 @@
         const r = e.row + dr * k, c = e.col + dc * k;
         const key = ck(r, c);
         keys.push(key);
-        cells[key] = { r, c, sol: e.answer[k].toUpperCase(), val: '' };
+        const given = givens.has(key);
+        cells[key] = { r, c, sol: e.answer[k].toUpperCase(), val: given ? e.answer[k].toUpperCase() : '', given };
         if (!cellEntries[key]) cellEntries[key] = [];
         cellEntries[key].push(i);
       }
-      return Object.assign({}, e, { idx: i, keys, solved: false, clueShown: !!tier.clueZh, faults: 0 });
+      return Object.assign({}, e, { idx: i, keys, solved: false, faults: 0,
+        givens: keys.filter((k) => cells[k].given).length });
     });
     return { rows, cols, cells, cellEntries, entries };
   }
@@ -328,7 +331,7 @@
     if (!raw) { toast('关卡数据加载失败，请刷新页面'); return; }
     lastStage = { tierId, stageNo };
     clearTimeout(revealTimer);
-    const puzzle = buildPuzzle(raw, tier);
+    const puzzle = buildPuzzle(raw);
     st = {
       mode: 'stage', tierId, stageNo, tier, puzzle,
       cells: puzzle.cells, cellEntries: puzzle.cellEntries,
@@ -556,7 +559,7 @@
     $('revealCountdown').textContent = '继续填其它词…';
     $('reveal').classList.add('show');
     clearTimeout(revealTimer);
-    revealTimer = setTimeout(() => $('reveal').classList.remove('show'), 2200);
+    revealTimer = setTimeout(() => $('reveal').classList.remove('show'), 2600);
     // 自动切到下一条未解词条
     const next = st.entries.find((x) => !x.solved && x.idx > e.idx) || st.entries.find((x) => !x.solved);
     if (next) {
@@ -617,30 +620,11 @@
     }
   }
 
-  function revealEntryClue(idx) {
-    if (!st || st.mode !== 'stage' || st.done) return;
-    const e = st.entries[idx];
-    if (!e || e.clueShown) return;
-    e.clueShown = true;
-    st.active = idx;
-    st.cursor = e.keys.find((k) => !st.puzzle.cells[k].val) || e.keys[0];
-    st.hints += 1;
-    e.faults = (e.faults || 0) + 1;
-    srsMark(e.answer, false, stageKey(st.tierId, st.stageNo));
-    if (Sound) Sound.hint();
-    toast('已显示这条中文线索 · 已加入错题本');
-    renderStage();
-  }
-
   function useHint() {
     if (!st || st.done || st.paused) return;
     if (st.mode === 'review') { hintReview(); return; }
     const e = activeEntry();
     if (!e || e.solved) return;
-    if (!e.clueShown && !st.tier.clueZh) {
-      revealEntryClue(st.active);
-      return;
-    }
     const cell = st.puzzle.cells[st.cursor];
     if (!cell || cell.val === cell.sol) { advanceCursor(); }
     const target = st.puzzle.cells[st.cursor];
@@ -651,6 +635,7 @@
     target.val = target.sol;
     st.fillStack.push({ key: st.cursor, by: e.idx });
     if (Sound) Sound.hint();
+    toast('已填一个正确字母 · 已加入错题本');
     advanceCursor();
     refreshSolved();
     renderStage();
@@ -717,12 +702,13 @@
       ? '复习 ' + st.reviewed.length + ' 词'
       : (st.solved.length + ' / ' + st.entries.length);
     $('wordProgressChip').className = 'rank' + (review ? ' review' : '');
+    $('posTag').style.display = review ? '' : 'none';
     if (review) {
       $('posTag').textContent = st.pos;
       $('lenTag').textContent = st.word.length + ' 个字母';
       $('clueTag').textContent = '中文线索';
       $('clueMain').textContent = st.zh;
-      $('clueMain').classList.remove('plain');
+      $('clueMain').classList.remove('plain', 'pattern');
       $('clueSub').textContent = '拼对拉长间隔 1→3→7→14→30 天 · 失误 ' + st.errors + ' · 提示 ' + st.hints;
       $('fnUndo').disabled = !st.stack.length;
       $('fnHint').textContent = st.hints > 0 ? '提示 · 填字母 (' + st.hints + ')' : '提示 · 填字母';
@@ -734,20 +720,16 @@
       if (!e) return;
       const dirName = e.dir === 'A' ? '横向' : '纵向';
       $('dirTag').textContent = dirName + ' ' + e.num;
-      $('posTag').textContent = e.pos;
       $('lenTag').textContent = e.len + ' 个字母';
-      $('clueTag').textContent = e.clueShown ? '中文线索' : '未给中文';
-      $('clueMain').textContent = e.clueShown ? e.zh : '按词性与交叉字母推理，或用提示看中文';
-      $('clueMain').classList.toggle('plain', !e.clueShown);
-      const parts = ['横竖交叉共享字母'];
-      if (st.tier.giveFirst) parts.push('小学引导：点任一格可填');
-      parts.push('失误 ' + st.errors + ' · 提示 ' + st.hints);
-      $('clueSub').textContent = parts.join(' · ');
+      $('clueTag').textContent = '预置 ' + e.givens + ' 字母';
+      $('clueMain').textContent = e.keys.map((k) => st.puzzle.cells[k].val || '·').join(' ');
+      $('clueMain').classList.remove('plain');
+      $('clueMain').classList.add('pattern');
+      $('clueSub').textContent = '无中文线索 · 连成一条线后揭晓词义 · 失误 ' + st.errors + ' · 提示 ' + st.hints;
       $('stageBar').style.width = Math.round((st.solved.length / st.entries.length) * 100) + '%';
       $('fnUndo').disabled = !st.fillStack.length;
-      $('fnHint').classList.toggle('accent', !e.clueShown);
-      $('fnHint').textContent = !e.clueShown
-        ? '提示 · 看中文' : (st.hints > 0 ? '提示 · 填字母 (' + st.hints + ')' : '提示 · 填字母');
+      $('fnHint').classList.remove('accent');
+      $('fnHint').textContent = st.hints > 0 ? '提示 · 填字母 (' + st.hints + ')' : '提示 · 填字母';
       $('fnDir').disabled = (st.cellEntries[st.cursor] || []).length < 2;
     }
     $('btnPause').classList.toggle('on', st.paused);
@@ -782,6 +764,7 @@
         }
         if (e && e.keys.indexOf(key) >= 0) el.classList.add('active-word');
         if (cell.val) el.classList.add('filled');
+        if (cell.given) el.classList.add('given');
         const entrySolved = (p.cellEntries[key] || []).some((i) => st.entries[i].solved);
         if (entrySolved) el.classList.add('done');
         if (key === st.cursor) el.classList.add('cursor');
@@ -790,25 +773,18 @@
         grid.appendChild(el);
       }
     }
-    // 词条列表
+    // 词条列表：未连成前只给编号与长度，连成后才显示英文与中文
     ['A', 'D'].forEach((dir) => {
       const box = $(dir === 'A' ? 'acrossList' : 'downList');
       box.innerHTML = '';
       st.entries.filter((x) => x.dir === dir).forEach((x) => {
         const b = document.createElement('button');
         b.className = 'clue-item' + (st.active === x.idx ? ' active' : '') + (x.solved ? ' solved' : '');
-        let text = x.solved
-          ? '<span class="cen">' + escapeHtml(x.answer.toUpperCase()) + '</span>' + escapeHtml(x.zh)
-          : (x.clueShown
-            ? escapeHtml(x.zh)
-            : '<span class="cmeta">' + escapeHtml(x.pos) + ' · ' + x.len + ' 字母</span>');
-        b.innerHTML = '<span class="cnum">' + x.num + '</span><span class="ctext">' + text + '</span>' +
-          (!x.clueShown && !x.solved ? '<span class="clock-btn" data-clue="' + x.idx + '">看中文</span>' : '');
-        b.onclick = (ev) => {
-          const cb = ev.target.closest('[data-clue]');
-          if (cb) { revealEntryClue(Number(cb.dataset.clue)); return; }
-          selectEntry(x.idx);
-        };
+        const text = x.solved
+          ? '<span class="cen">' + escapeHtml(x.answer.toUpperCase()) + '</span><span class="csolved-zh">' + escapeHtml(x.zh) + '</span>'
+          : '<span class="cmeta">' + x.len + ' 字母 · 预置 ' + x.givens + '</span>';
+        b.innerHTML = '<span class="cnum">' + x.num + '</span><span class="ctext">' + text + '</span>';
+        b.onclick = () => selectEntry(x.idx);
         box.appendChild(b);
       });
     });
@@ -1085,12 +1061,13 @@
   }
   function openHelpModal() {
     openModal('<h2>怎么玩</h2>' +
-      '<p class="lead">在网格里横向、纵向交叉填英文单词。横竖共用的格子里，字母两边都算数；每连成一个词，立刻弹出它的中文意思。</p>' +
+      '<p class="lead">网格里已经预置了一些字母（编号格、横竖交叉格和随机格），<b>不提供中文线索</b>。把横着或竖着的一整条线连成英文单词，立刻弹出它的中文意思。</p>' +
       '<ul class="rules">' +
       '<li><b>五级闯关</b>：小学 6 关 → 初中 9 关 → 高中 12 关 → 四级 15 关 → 六级 18 关，共 60 关 438 词，每关一张固定填字网格。</li>' +
-      '<li><b>怎么填</b>：点格子或下方线索选定横向 / 纵向词条，再敲键盘或点字母键。点同一个交叉格可切换横竖方向；填错的字母不会落格，会记一次失误。</li>' +
-      '<li><b>难度递进</b>：小学给中文线索和引导；初中给中文线索；高中起默认只给词性和字母长度，点「看中文」或「提示」解锁中文线索，交叉字母能帮你推理。</li>' +
-      '<li><b>星级</b>：零失误零提示 3 星；失误加提示不超过 3 次 2 星；通关 1 星。提示与看中文都会计入错题本。</li>' +
+      '<li><b>怎么填</b>：点格子或下方「横向 / 纵向」编号表选定一词，再敲键盘或点字母键。点同一个交叉格或用「切换横竖」换方向；填错的字母不会落格，会记一次失误。</li>' +
+      '<li><b>预置字母</b>：浅底深色字母是预置的，不能撤销；档位越高预置越少（小学约 52%、六级约 30%），越考验推理。</li>' +
+      '<li><b>揭晓词义</b>：一条横词或竖词全部填对时弹出「连成啦 · 中文意思」，并保留在下方词条表里，方便回看。</li>' +
+      '<li><b>提示与星级</b>：点「提示」直接填一个正确字母，计入提示次数并收进错题本。零失误零提示 3 星；失误加提示不超过 3 次 2 星；通关 1 星。</li>' +
       '<li><b>错题本 · 字母速记</b>：拼错或用提示的词自动收进错题本，用字母块速记按 1 → 3 → 7 → 14 → 30 天间隔回来复习；复习成绩单独保存，不计入闯关排行榜。</li>' +
       '<li><b>键盘</b>：A–Z 填字母，Backspace 撤销一格，方向键 / Tab 切换方向，Enter 关闭词义卡。</li>' +
       '</ul><div class="modal-actions"><button class="btn primary" id="btnGotIt">开始闯关</button></div>');

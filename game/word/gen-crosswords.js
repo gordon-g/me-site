@@ -228,6 +228,72 @@ function crossCount(norm, a, d) {
   return n;
 }
 
+// 确定性预置字母：编号起点 / 横竖交叉格 / 随机格都可能出现
+// 难度按档位递减预置密度，同时保证每条词至少 1 个预置且留至少 2 个空格
+const GIVEN_RATIO = { primary: 0.56, junior: 0.48, senior: 0.40, cet4: 0.34, cet6: 0.30 };
+function pickGivens(p, tierId, seed) {
+  const rnd = seeded(seed);
+  const all = [];
+  p.grid.forEach((line, r) => {
+    [...line].forEach((ch, c) => { if (ch !== '.') all.push(key(r, c)); });
+  });
+  const eCells = new Map();
+  const startKeys = new Set();
+  for (const e of p.entries) {
+    startKeys.add(key(e.row, e.col));
+    const dr = e.dir === 'D' ? 1 : 0, dc = e.dir === 'A' ? 1 : 0;
+    const ks = [];
+    for (let i = 0; i < e.len; i++) {
+      const k = key(e.row + dr * i, e.col + dc * i);
+      ks.push(k);
+      if (!eCells.has(k)) eCells.set(k, []);
+      eCells.get(k).push(e);
+    }
+    eCells.set('E:' + e.num + e.dir, ks);
+  }
+  const crossKeys = all.filter((k) => (eCells.get(k) || []).length > 1);
+  const startOnly = all.filter((k) => startKeys.has(k) && (eCells.get(k) || []).length === 1);
+  const randomKeys = all.filter((k) => !startKeys.has(k) && (eCells.get(k) || []).length === 1);
+  const givens = new Set();
+  const canAdd = (k) => {
+    if (givens.has(k)) return false;
+    for (const e of eCells.get(k) || []) {
+      const ks = eCells.get('E:' + e.num + e.dir) || [];
+      const blanks = ks.filter((x) => !givens.has(x)).length - 1;
+      if (blanks < 2) return false;
+    }
+    return true;
+  };
+  // 1) 每条词先给 1 个预置：优先交叉格，其次编号起点
+  for (const e of shuffle(p.entries.slice(), rnd)) {
+    const ks = eCells.get('E:' + e.num + e.dir) || [];
+    const ranked = ks.slice().sort((a, b) =>
+      ((eCells.get(b) || []).length > 1 ? 2 : (startKeys.has(b) ? 1 : 0)) -
+      ((eCells.get(a) || []).length > 1 ? 2 : (startKeys.has(a) ? 1 : 0)) + (rnd() - 0.5) * 0.4
+    );
+    const pick = ranked.find((k) => canAdd(k));
+    if (pick) givens.add(pick);
+  }
+  // 2) 交叉格 / 编号起点 / 随机格按配额补足，三类位置都会出现预置字母
+  const target = Math.max(givens.size, Math.round(all.length * (GIVEN_RATIO[tierId] || 0.35)));
+  const take = (pool, quota) => {
+    let added = 0;
+    for (const k of shuffle(pool, rnd)) {
+      if (added >= quota || givens.size >= target) break;
+      if (canAdd(k)) { givens.add(k); added++; }
+    }
+  };
+  const need = Math.max(0, target - givens.size);
+  take(crossKeys, Math.round(need * 0.45));
+  take(startOnly, Math.round(need * 0.25));
+  take(randomKeys, need);
+  take(shuffle(all, rnd), need);
+  return [...givens].sort((a, b) => {
+    const [ar, ac] = a.split(',').map(Number), [br, bc] = b.split(',').map(Number);
+    return ar - br || ac - bc;
+  });
+}
+
 const out = {};
 for (const tier of tiers) {
   const all = words[tier.id];
@@ -253,6 +319,7 @@ for (const tier of tiers) {
       if (best && best.entries.every(e => !usedGlobal.has(e.answer))) break;
     }
     if (!best) throw new Error('Cannot build ' + tier.id + ' stage ' + (s + 1));
+    best.givens = pickGivens(best, tier.id, s * 3571 + tier.id.length * 911 + 17);
     for (const e of best.entries) { usedGlobal.add(e.answer); uncovered.delete(e.answer); }
     out[tier.id].push(best);
   }
@@ -281,8 +348,9 @@ for (const tier of tiers) {
 }
 
 const header = `/* ============================================================
-   纵横填字 · 60 关固定网格数据（离线生成，MD5 稳定可复现）
-   每格为大写字母或 '.'（黑格）；entries 为横(A)/竖(D)词条
+   纵横填字 · 60 关固定网格数据（离线生成，确定性可复现）
+   每格为大写字母或 '.'（黑格）；entries 为横(A)/竖(D)词条；
+   givens 为预置字母格坐标（编号/交叉/随机位置），无中文线索
    ============================================================ */
 `;
 fs.writeFileSync(path.join(__dirname, 'crosswords-data.js'), header + 'window.CROSSWORDS = ' + JSON.stringify(out) + ';\n');
@@ -294,6 +362,20 @@ for (const tier of tiers) {
   const crosses = arr.reduce((s, x) => s + x.crosses, 0);
   const minC = Math.min(...arr.map(x => x.crosses));
   const maxC = Math.max(...arr.map(x => x.crosses));
-  console.log(tier.id, 'stages', arr.length, 'sizes', sizes.join(' '), 'crosses avg', (crosses / arr.length).toFixed(1), 'min', minC, 'max', maxC);
+  const givenCounts = arr.map(x => x.givens.length);
+  console.log(tier.id, 'stages', arr.length, 'sizes', sizes.join(' '), 'crosses avg', (crosses / arr.length).toFixed(1), 'min', minC, 'max', maxC,
+    'givens avg', (givenCounts.reduce((a, b) => a + b, 0) / arr.length).toFixed(1));
+  arr.forEach((p, s) => {
+    const g = new Set(p.givens);
+    const cells = new Set();
+    p.grid.forEach((line, r) => [...line].forEach((ch, c) => { if (ch !== '.') cells.add(key(r, c)); }));
+    for (const k of g) if (!cells.has(k)) throw new Error('Bad given coord ' + tier.id + ' stage ' + (s + 1) + ' ' + k);
+    for (const e of p.entries) {
+      const dr = e.dir === 'D' ? 1 : 0, dc = e.dir === 'A' ? 1 : 0;
+      let given = 0;
+      for (let i = 0; i < e.len; i++) if (g.has(key(e.row + dr * i, e.col + dc * i))) given++;
+      if (given < 1 || e.len - given < 2) throw new Error('Bad given coverage ' + tier.id + ' stage ' + (s + 1) + ' ' + e.answer + ' ' + given);
+    }
+  });
 }
 console.log('TOTAL_STAGES', tiers.reduce((s, t) => s + t.stages, 0));
