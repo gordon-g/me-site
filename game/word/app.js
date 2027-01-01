@@ -555,7 +555,7 @@
     $('revealPos').textContent = e.pos;
     $('revealZh').textContent = e.zh;
     const dirName = e.dir === 'A' ? '横向' : '纵向';
-    $('reveal').querySelector('.reveal-tag').textContent = '连成啦 · ' + dirName + ' ' + e.num;
+    $('reveal').querySelector('.reveal-tag').textContent = '连成啦 · ' + dirName;
     $('revealCountdown').textContent = '继续填其它词…';
     $('reveal').classList.add('show');
     clearTimeout(revealTimer);
@@ -576,12 +576,13 @@
 
   function inputLetter(ch) {
     if (!st || st.mode !== 'stage' || st.done || st.paused) return;
+    const letter = String(ch || '').toUpperCase();
     const cell = st.puzzle.cells[st.cursor];
     const e = activeEntry();
     if (!cell || !e) return;
     if (cell.val === cell.sol) { advanceCursor(); renderStage(); return; }
-    if (ch === cell.sol) {
-      cell.val = ch;
+    if (letter === cell.sol) {
+      cell.val = letter;
       st.fillStack.push({ key: st.cursor, by: e.idx });
       if (Sound) Sound.place();
       advanceCursor();
@@ -719,7 +720,7 @@
       const e = activeEntry();
       if (!e) return;
       const dirName = e.dir === 'A' ? '横向' : '纵向';
-      $('dirTag').textContent = dirName + ' ' + e.num;
+      $('dirTag').textContent = dirName;
       $('lenTag').textContent = e.len + ' 个字母';
       $('clueTag').textContent = '预置 ' + e.givens + ' 字母';
       $('clueMain').textContent = e.keys.map((k) => st.puzzle.cells[k].val || '·').join(' ');
@@ -754,14 +755,6 @@
           grid.appendChild(el);
           continue;
         }
-        const num = st.entries.find((x) => (x.dir === 'A' ? !p.cells[ck(r, c - 1)] && p.cells[ck(r, c + 1)]
-          : !p.cells[ck(r - 1, c)] && p.cells[ck(r + 1, c)]) && x.row === r && x.col === c);
-        if (num) {
-          const n = document.createElement('span');
-          n.className = 'num';
-          n.textContent = num.num;
-          el.appendChild(n);
-        }
         if (e && e.keys.indexOf(key) >= 0) el.classList.add('active-word');
         if (cell.val) el.classList.add('filled');
         if (cell.given) el.classList.add('given');
@@ -773,33 +766,16 @@
         grid.appendChild(el);
       }
     }
-    // 词条列表：未连成前只给编号与长度，连成后才显示英文与中文
-    ['A', 'D'].forEach((dir) => {
-      const box = $(dir === 'A' ? 'acrossList' : 'downList');
-      box.innerHTML = '';
-      st.entries.filter((x) => x.dir === dir).forEach((x) => {
-        const b = document.createElement('button');
-        b.className = 'clue-item' + (st.active === x.idx ? ' active' : '') + (x.solved ? ' solved' : '');
-        const text = x.solved
-          ? '<span class="cen">' + escapeHtml(x.answer.toUpperCase()) + '</span><span class="csolved-zh">' + escapeHtml(x.zh) + '</span>'
-          : '<span class="cmeta">' + x.len + ' 字母 · 预置 ' + x.givens + '</span>';
-        b.innerHTML = '<span class="cnum">' + x.num + '</span><span class="ctext">' + text + '</span>';
-        b.onclick = () => selectEntry(x.idx);
-        box.appendChild(b);
-      });
-    });
   }
 
   function renderReviewPlay() {
     const playDisplay = st.done ? 'none' : '';
     $('xwWrap').style.display = 'none';
-    $('clueLists').style.display = 'none';
     $('reviewPlay').style.display = playDisplay;
     ['clueBox', 'letterPad', 'padActions'].forEach((id) => { $(id).style.display = playDisplay; });
     $('dirTag').style.display = 'none';
     if (st.done) return;
     const revealed = $('reveal').classList.contains('show');
-    $('clueLists').style.display = 'none';
     const slotsEl = $('slots');
     if (slotsEl) {
       slotsEl.innerHTML = '';
@@ -839,7 +815,6 @@
     const playDisplay = st.done ? 'none' : '';
     $('reviewPlay').style.display = 'none';
     $('dirTag').style.display = '';
-    $('clueLists').style.display = playDisplay;
     $('xwWrap').style.display = playDisplay;
     $('letterPad').style.display = playDisplay;
     $('padActions').style.display = playDisplay;
@@ -1064,9 +1039,9 @@
       '<p class="lead">网格里已经预置了一些字母（编号格、横竖交叉格和随机格），<b>不提供中文线索</b>。把横着或竖着的一整条线连成英文单词，立刻弹出它的中文意思。</p>' +
       '<ul class="rules">' +
       '<li><b>五级闯关</b>：小学 6 关 → 初中 9 关 → 高中 12 关 → 四级 15 关 → 六级 18 关，共 60 关 438 词，每关一张固定填字网格。</li>' +
-      '<li><b>怎么填</b>：点格子或下方「横向 / 纵向」编号表选定一词，再敲键盘或点字母键。点同一个交叉格或用「切换横竖」换方向；填错的字母不会落格，会记一次失误。</li>' +
+      '<li><b>怎么填</b>：点格子选定一条词，再敲键盘或点下方字母键。点交叉格或用「切换横竖」换方向；填错的字母不会落格，会记一次失误。</li>' +
       '<li><b>预置字母</b>：浅底深色字母是预置的，不能撤销；档位越高预置越少（小学约 52%、六级约 30%），越考验推理。</li>' +
-      '<li><b>揭晓词义</b>：一条横词或竖词全部填对时弹出「连成啦 · 中文意思」，并保留在下方词条表里，方便回看。</li>' +
+      '<li><b>揭晓词义</b>：一条横词或竖词全部填对时弹出「连成啦 · 中文意思」，通关结算页可回看本关全部单词。</li>' +
       '<li><b>提示与星级</b>：点「提示」直接填一个正确字母，计入提示次数并收进错题本。零失误零提示 3 星；失误加提示不超过 3 次 2 星；通关 1 星。</li>' +
       '<li><b>错题本 · 字母速记</b>：拼错或用提示的词自动收进错题本，用字母块速记按 1 → 3 → 7 → 14 → 30 天间隔回来复习；复习成绩单独保存，不计入闯关排行榜。</li>' +
       '<li><b>键盘</b>：A–Z 填字母，Backspace 撤销一格，方向键 / Tab 切换方向，Enter 关闭词义卡。</li>' +
