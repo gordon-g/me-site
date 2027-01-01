@@ -1,0 +1,246 @@
+{
+ "date": "2027-01-01",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月26日 — 2027年1月1日（最近 7 天）",
+ "range_en": "Dec 26, 2026 – Jan 1, 2027 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "浙大团队：累计夜班至少 180 次，炎症性肠病风险升高 47%",
+     "title_en": "Zhejiang University team: 180 cumulative night shifts linked to 47% higher IBD risk",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34819763",
+     "source_zh": "澎湃新闻",
+     "source_en": "The Paper",
+     "date": "2026-12-31",
+     "summary_zh": "整合英国生物银行、美国护士健康研究二代与瑞典队列近 28 万人、随访 13 至 33 年：夜班超过 6 年者炎症性肠病风险升 30%、克罗恩病升 53%，每月逾 8 个夜班或累计 180 个夜班呈剂量关联。9 万人可穿戴数据显示节律振幅下降，蛋白组锁定 MMP12 等 6 个关键蛋白。属观察性研究，不能证明因果。",
+     "summary_en": "Pooling nearly 280,000 people from UK Biobank, Nurses' Health Study II and a Swedish cohort followed 13–33 years, the study found night work beyond six years was tied to 30% higher IBD risk and 53% higher Crohn's disease risk, with dose-response signals at more than eight night shifts a month or 180 cumulative shifts. Wearable data from 90,000 people showed lower rhythm amplitude, and proteomics flagged six key proteins including MMP12. Observational only."
+    },
+    {
+     "title_zh": "温医大团队：长期心理压力减少肠道乳杆菌，经「脑—肠—肝」轴削弱抗肿瘤免疫",
+     "title_en": "Wenzhou Medical University: chronic stress cuts gut Lactobacillus, weakening anti-tumor immunity via the gut–liver axis",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34825877",
+     "source_zh": "澎湃新闻",
+     "source_en": "The Paper",
+     "date": "2026-12-31",
+     "summary_zh": "小鼠实验中慢性压力改变肠道菌群，移植应激小鼠粪菌可使肿瘤负荷升高；关键菌为乳杆菌 L-YJ，其色氨酸代谢物 ILA 随压力下降，补充该菌或 ILA 可缓解 CD8+ T 细胞耗竭并增强抗 PD-1 疗效。92 名肝内胆管癌患者中，37 名慢性压力组血清色氨酸更低、无进展生存更短。",
+     "summary_en": "In mice, chronic stress reshaped the gut microbiome and transplanting stressed donor feces raised tumor burden. The key organism was Lactobacillus sp. L-YJ; its tryptophan metabolite ILA fell with stress, and restoring the strain or ILA eased CD8+ T-cell exhaustion and improved anti-PD-1 response. Among 92 patients with intrahepatic cholangiocarcinoma, the 37 with chronic stress had lower serum tryptophan and shorter progression-free survival."
+    },
+    {
+     "title_zh": "广药大附一院吴磊团队综述：肠道微生态抗衰老证据链尚未闭合",
+     "title_en": "Review from Guangzhou Medical University: gut microbiome anti-aging evidence chain still incomplete",
+     "url": "https://news.qq.com/rain/a/20261230A0HN7V00",
+     "source_zh": "热心肠日报",
+     "source_en": "China Gut Daily (Tencent News)",
+     "date": "2026-12-30",
+     "summary_zh": "综述梳理百岁老人肠道富集阿克曼菌、乳酸杆菌与克里斯滕森菌科，植物乳杆菌 LP124 所产中康酸具抗炎与屏障保护作用；噬菌体组与粪便病毒组移植被视为靶向生态编辑新路径。作者提出从膳食、益生元后生元到菌群移植的五级干预框架，并强调人类抗衰老硬终点证据仍薄弱。",
+     "summary_en": "The review notes that centenarians harbor more Akkermansia, Lactobacillus and Christensenellaceae, and that Lactobacillus plantarum LP124 produces a metabolite with anti-inflammatory and barrier-protective effects. Phage virome signatures and fecal virome transplantation are framed as targeted ecological editing. The authors propose a five-tier intervention ladder from diet and prebiotics/postbiotics to microbiota transplant, while stressing that human hard-endpoint evidence remains weak."
+    },
+    {
+     "title_zh": "上海交大仁济医院张明明团队《细胞·代谢》：乳酸经 STAT3 乳酸化驱动炎癌免疫逃逸",
+     "title_en": "Shanghai Jiao Tong University (Renji): lactate drives inflammation-to-cancer immune escape via STAT3 lactylation",
+     "url": "https://www.163.com/dy/article/LFI24S3I0532BT7X.html",
+     "source_zh": "网易（BioArt）",
+     "source_en": "NetEase (BioArt)",
+     "date": "2027-01-01",
+     "summary_zh": "研究显示溃疡性结肠炎相关结直肠癌中乳酸堆积使 STAT3 K709 位点乳酸化，上调 PD-1 并导致 CD8+ T 细胞耗竭；从肠道共生菌 Faecalibacterium duncaniae 鉴定出去乳酸化酶 fdCobB_2，可去除该修饰、恢复 T 细胞杀伤，并在 AOM/DSS 小鼠中减少肿瘤数量。该结果把菌群酶与肿瘤免疫直接联系，为干预炎癌转化提供实验依据。",
+     "summary_en": "In colitis-associated colorectal cancer, lactate accumulation lactylated STAT3 at K709, raising PD-1 and exhausting CD8+ T cells. The team identified a delactylase, fdCobB_2, from the gut symbiont Faecalibacterium duncaniae that removes this mark, restores T-cell killing and reduced tumor counts in AOM/DSS mice, linking a microbial enzyme directly to tumor immunity and offering an experimental basis for intervening in inflammation-driven cancer."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "NMN、二甲双胍、雷帕霉素与干细胞：哪些抗衰「明星」真正有人体硬终点证据",
+     "title_en": "NMN, metformin, rapamycin and stem cells: which anti-aging stars have real human hard-endpoint evidence",
+     "url": "https://news.qq.com/rain/a/20261231A0F3VA00",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-31",
+     "summary_zh": "文章逐项分级：雷帕霉素 2009 年《自然》研究让老年小鼠 90% 死亡率年龄雌性延后 14%、雄性 9%，但无人类延寿随机试验，且属免疫抑制剂；二甲双胍证据集中在糖尿病与 TAME 构想；NMN 2021 年《科学》25 名绝经后糖尿病前期女性 250 毫克 10 周肌肉胰岛素敏感性升约 25%，硬终点仍缺。",
+     "summary_en": "The piece grades each candidate: in a 2009 Nature study, rapamycin delayed the age of 90% mortality in old mice by 14% in females and 9% in males, yet there is no human lifespan RCT and it is an immunosuppressant. Metformin evidence centers on diabetes and the TAME concept. In Science 2021, 25 postmenopausal prediabetic women on 250 mg NMN for 10 weeks gained about 25% in muscle insulin sensitivity, but hard endpoints are lacking."
+    },
+    {
+     "title_zh": "α-酮戊二酸延长线虫寿命：结合 ATP 合酶适度「限电」，与热量限制共享通路",
+     "title_en": "Alpha-ketoglutarate extends worm lifespan by mildly throttling ATP synthase, sharing the calorie-restriction pathway",
+     "url": "https://biocracked.com/zh/article/alpha-酮戊二酸-延长蠕虫寿命",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2027-01-01",
+     "summary_zh": "线虫与细胞实验显示，三羧酸循环中间物 α-酮戊二酸（AKG）可结合线粒体 ATP 合酶 β 亚基、部分抑制其活性，使 ATP 与耗氧下降、自噬增强，经 TOR 通路延长成年线虫寿命；在已行热量限制的线虫中不再叠加，提示共享同一长寿通路。尚无任何人体剂量或获益证据。",
+     "summary_en": "In worms and cultured cells, the TCA-cycle intermediate alpha-ketoglutarate (AKG) bound the beta subunit of mitochondrial ATP synthase and partially inhibited it, lowering ATP and oxygen consumption, boosting autophagy and extending adult worm lifespan via TOR. It added no benefit in calorie-restricted worms, suggesting a shared pathway. There are no human dosing or benefit data."
+    },
+    {
+     "title_zh": "MOTS-c：线粒体编码肽让老年小鼠体能提升，但人类证据仅止于运动后升高",
+     "title_en": "MOTS-c: a mitochondria-encoded peptide boosts fitness in aged mice, but human evidence stops at exercise-induced rises",
+     "url": "https://biocracked.com/zh/article/mots-c-bang-zhu-laonian-laoshu-yundong-gengjia-de-tai",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2027-01-01",
+     "summary_zh": "2021 年《自然·通讯》研究显示，线粒体 DNA 编码的 MOTS-c 可提升年轻、中年与老年小鼠的体能表现，23.5 月龄老年小鼠每周三次晚期给药仍有效；机制涉及线粒体—细胞核通讯与肌肉稳态。人类中仅观察到运动可提升内源性 MOTS-c，尚无任何人服用试验，属临床前研究。",
+     "summary_en": "A 2021 Nature Communications study found the mitochondria-encoded peptide MOTS-c improved exercise capacity in young, middle-aged and old mice, and remained effective when started late at 23.5 months with three doses weekly. Mechanistically it acts as a mito-nuclear signal on muscle homeostasis. In humans, only exercise has been shown to raise endogenous MOTS-c; no human dosing trial exists."
+    },
+    {
+     "title_zh": "线粒体编码肽 Humanin：延长线虫寿命，百岁老人子女血中水平更高",
+     "title_en": "Mitochondrial peptide Humanin extends worm lifespan; levels are higher in centenarians' offspring",
+     "url": "https://biocracked.com/zh/article/yan-chang-ru-chong-shou-mian-de-xian-li-ti-zhai-humanin",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-31",
+     "summary_zh": "《衰老》2020 年研究显示，过表达 Humanin 可延长秀丽隐杆线虫寿命且依赖 daf-16/FOXO；百岁老人子女血中 Humanin 水平高于同龄对照，阿尔茨海默病与 MELAS 患者中显著偏低。人体数据属观察性关联，不能证明因果，目前仍属研究靶点而非补充剂。",
+     "summary_en": "A 2020 Aging study reported that overexpressing Humanin extended C. elegans lifespan in a daf-16/FOXO-dependent manner. In humans, offspring of centenarians had higher circulating Humanin than age-matched controls, while levels were markedly lower in Alzheimer's disease and MELAS. The human data are observational only, so Humanin remains a research target, not a supplement."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "104 位老人吃一个月「高质量碳水」，生物学年龄最多年轻约 3.5 岁",
+     "title_en": "One month of high-quality carbs in 104 older adults: biological age younger by up to about 3.5 years",
+     "url": "https://news.qq.com/rain/a/20270101A0E65G00",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2027-01-01",
+     "summary_zh": "2026 年 4 月《细胞·衰老》研究将 104 名 65 至 75 岁健康老人分四组，比较动物或植物蛋白与高脂或高碳膳食。一个月后杂食高脂组生物学年龄无明显变化，其余三组下降，其中杂食高碳组降幅最大，约 3.5 岁。作者解释与膳食纤维、多酚及餐后血糖波动有关，样本小、周期短。",
+     "summary_en": "An April 2026 Aging Cell study assigned 104 healthy adults aged 65–75 to four diets crossing animal or plant protein with high-fat or high-carb intake. After one month the omnivorous high-fat group showed little change, while the other three saw biological age fall, most of all the omnivorous high-carb group at about 3.5 years. Fiber, polyphenols and gentler post-meal glucose swings are cited; the sample and duration were small."
+    },
+    {
+     "title_zh": "20 毫克胡椒碱让姜黄素吸收提升 2000%：1998 年经典药代研究再被检视",
+     "title_en": "20 mg piperine raises curcumin bioavailability 2,000%: a 1998 pharmacokinetic classic revisited",
+     "url": "https://biocracked.com/zh/article/20mg-hei-hu-jiao-cheng-fen-jiang-huang-su-2000",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2027-01-01",
+     "summary_zh": "2 克姜黄素单服时血中几乎检测不到，加入 20 毫克黑胡椒活性成分胡椒碱后，人体生物利用度提升 2000%，达峰时间延长、清除率下降，机制为抑制肠肝葡糖醛酸化。大鼠仅提升 154%。该研究只测血药浓度，未证明抗炎等健康获益，胡椒碱还可能影响多种药物代谢。",
+     "summary_en": "With 2 g curcumin alone, blood levels were barely detectable; adding 20 mg piperine, the active principle of black pepper, raised human bioavailability 2,000%, prolonged time to peak and lowered clearance by inhibiting intestinal and hepatic glucuronidation. In rats the gain was only 154%. The study measured pharmacokinetics only, not health outcomes, and piperine may alter metabolism of many drugs."
+    },
+    {
+     "title_zh": "GBD 2023 膳食风险分析：归因死亡 34 年间由 504 万升至 734 万",
+     "title_en": "GBD 2023 diet analysis: attributable deaths rose from 5.04 million to 7.34 million over 34 years",
+     "url": "https://news.qq.com/rain/a/20270101A0BS0T00",
+     "source_zh": "热心肠日报",
+     "source_en": "China Gut Daily (Tencent News)",
+     "date": "2027-01-01",
+     "summary_zh": "《柳叶刀·公共卫生》GBD 2023 系统分析显示，1990 至 2023 年归因于膳食风险的死亡由 504 万增至 734 万，伤残调整生命年由 1.30 亿增至 1.86 亿，分别占 2023 年总死亡的 13.8% 与总 DALYs 的 9.4%，年龄标化率则下降。主要风险为水果、全谷物摄入不足与高钠摄入。",
+     "summary_en": "The Lancet Public Health GBD 2023 analysis found diet-attributable deaths rose from 5.04 million in 1990 to 7.34 million in 2023, and DALYs from 130 million to 186 million — 13.8% of all deaths and 9.4% of total DALYs in 2023 — even as age-standardized rates fell. Low fruit, low whole-grain and high sodium intake were the leading risks, with Western sub-Saharan Africa lowest and Oceania highest."
+    },
+    {
+     "title_zh": "每周吃辣超过 4 至 5 天：双胞胎研究提示表观遗传衰老加速，息肉风险上升",
+     "title_en": "Spicy food more than 4–5 days a week: twin study hints at faster epigenetic aging and higher polyp risk",
+     "url": "https://news.qq.com/rain/a/20261231A02X6000",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-31",
+     "summary_zh": "文章汇总三项研究：414 对双胞胎中几乎天天吃辣者三项表观遗传衰老指标显著加速，每周 2 至 3 天反而最低；浙江 1.49 万高危人群队列显示最高辛辣摄入组结直肠息肉风险升 12%，大息肉升 30%；另有研究关联高频吃辣与更高抑郁评分。均为观察性证据。",
+     "summary_en": "The article rounds up three studies: among 414 twin pairs, near-daily spicy intake was linked to faster epigenetic aging on three measures while 2–3 days a week looked lowest; in a Zhejiang cohort of 14,907 high-risk adults the top spicy-intake group had 12% higher colorectal polyp risk and 30% higher risk for large polyps; another study tied frequent spicy eating to higher depression scores. All observational."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "口服辅酶 Q10 12 周：33 人试验中皱纹与细纹减少，保湿与真皮厚度未变",
+     "title_en": "Oral CoQ10 for 12 weeks: wrinkles and fine lines improved in a 33-person trial, hydration unchanged",
+     "url": "https://biocracked.com/zh/article/coq10-pian-neng-fuping-zhouwen-ma-12-zhou-shiyan-shuo-ke-neng",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2027-01-01",
+     "summary_zh": "双盲安慰剂对照试验纳入 33 名健康受试者，每日口服水溶性辅酶 Q10 50 或 150 毫克，连续 12 周后皱纹与细纹减少、皮肤更平滑，并减缓皮肤黏弹性随季节下降；但皮肤含水量、真皮厚度与紫外线最小红斑量均无显著变化。样本小、配方特殊，需更大规模验证。",
+     "summary_en": "In a double-blind placebo-controlled trial of 33 healthy volunteers, oral water-soluble CoQ10 at 50 or 150 mg daily for 12 weeks reduced wrinkles and fine lines and improved smoothness, while blunting the seasonal decline in skin viscoelasticity. Skin hydration, dermal thickness and minimal erythema dose were unchanged. The sample was small and the formulation specific, so larger studies are needed."
+    },
+    {
+     "title_zh": "缬草改善更年期失眠：100 名女性中 30% 有效，安慰剂组仅 4%",
+     "title_en": "Valerian for menopausal insomnia: 30% responded versus 4% on placebo among 100 women",
+     "url": "https://biocracked.com/zh/article/xiecao-gengnianqi-shi-mian-zuoyong-gaishan",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2027-01-01",
+     "summary_zh": "2011 年《更年期》期刊随机三盲试验纳入 100 名更年期失眠女性，每日两次每次 530 毫克浓缩缬草提取物、连续 4 周，30% 报告睡眠质量改善，安慰剂组仅 4%；但约七成服用者未见改善。缬草有轻度镇静作用，与安眠药或酒精同用可能叠加。",
+     "summary_en": "A 2011 triple-blind randomized trial in Menopause gave 100 women with menopausal insomnia 530 mg of concentrated valerian extract twice daily for four weeks: 30% reported better sleep quality versus 4% on placebo, yet about 70% of valerian users saw no improvement. Valerian has mild sedative effects, and combining it with sleeping pills or alcohol may compound drowsiness."
+    },
+    {
+     "title_zh": "口服谷胱甘肽 6 个月：颊部细胞水平升 260%，停药一个月即回落",
+     "title_en": "Oral glutathione for 6 months: cheek-cell levels rose 260%, returning to baseline one month after stopping",
+     "url": "https://biocracked.com/zh/article/koufu-guguangantai-tingjiao-xibao-260zhanxiao",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-31",
+     "summary_zh": "54 名健康成人随机双盲试验中，每日口服谷胱甘肽 6 个月后，颊部细胞谷胱甘肽最高升 260%，红细胞、血浆与淋巴细胞升约 30% 至 35%，氧化应激指标改善；停药一个月后全部回到基线。高剂量组第 3 个月 NK 细胞毒性为安慰剂两倍以上，属探索性指标。",
+     "summary_en": "In a six-month randomized double-blind trial of 54 healthy adults, daily oral glutathione raised cheek-cell glutathione by up to 260% and red-cell, plasma and lymphocyte levels by roughly 30–35%, with improved oxidative-stress markers; all returned to baseline one month after stopping. At three months, NK-cell cytotoxicity in the higher-dose group was more than double placebo, an exploratory signal."
+    },
+    {
+     "title_zh": "每日 500 毫克胞磷胆碱 12 周：100 名老人情节记忆与综合记忆得分优于安慰剂",
+     "title_en": "500 mg citicoline daily for 12 weeks: episodic and composite memory better than placebo in 100 older adults",
+     "url": "https://biocracked.com/zh/article/500-mg-bao-lin-dan-suan-neng-ti-sheng-lao-nian-ji-yi-ma-100-ren-cheng-shi",
+     "source_zh": "Biocracked（中文版）",
+     "source_en": "Biocracked (Chinese edition)",
+     "date": "2026-12-31",
+     "summary_zh": "2021 年随机安慰剂对照试验纳入 100 名年龄相关记忆减退的 50 岁以上成人，每日 500 毫克胞磷胆碱 12 周，情节记忆提升 0.15 对 0.06，综合记忆得分提升 3.78 对 0.72，但两项均为次要终点，主要终点未显著；99 人完成，安全性良好，作者认为其仅属有潜力的候选而非已证实的记忆改善手段。",
+     "summary_en": "A 2021 randomized placebo-controlled trial gave 100 adults over 50 with age-associated memory decline 500 mg citicoline daily for 12 weeks. Episodic memory improved by 0.15 versus 0.06 and composite memory by 3.78 versus 0.72, but both were secondary endpoints with no significant primary result; 99 participants completed and safety was good, and the authors treat it as a promising candidate rather than proven aid."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "上海发布 2027 年度网络食品安全风险预警清单：AI 数字人带货、「零添加」列入重点",
+     "title_en": "Shanghai publishes 2027 online food safety risk list: AI digital-human livestreams and zero-additive claims flagged",
+     "url": "https://www.jfdaily.com/sgh/detail?id=4122049",
+     "source_zh": "上观新闻",
+     "source_en": "Shanghai Observer",
+     "date": "2026-12-31",
+     "summary_zh": "上海市市场监管局面向平台、入网经营者与直播间发布清单，五类风险包括「零添加」等禁用词未清理、标签仍用「1+4」且未标致敏原、伪进口与虚假背书、燕窝阿胶驼乳粉低价掺假、AI 数字人 24 小时复制保健话术及滤镜改色。2027 年 3 月 16 日食品标签新规实施在即。",
+     "summary_en": "Shanghai's market regulator issued a five-category risk list for platforms, online sellers and livestreamers: uncleared banned wording such as zero-additive claims, labels still using the 1+4 nutrient format without allergens, fake imports and fabricated endorsements, adulterated premium tonics like bird's nest and camel milk powder, and round-the-clock AI digital-human streams recycling health claims or color-filtering food. New labeling rules take effect March 16, 2027."
+    },
+    {
+     "title_zh": "近 46 万人三队列：脂肪肝患者心血管风险高 52%，「生命八要素」高分可抵消超额风险",
+     "title_en": "459,761 people across three cohorts: fatty liver raises CVD risk 52%, high Life's Essential 8 score offsets the excess",
+     "url": "https://news.bioon.com/article/9c259e317409.html",
+     "source_zh": "生物谷",
+     "source_en": "Bioon",
+     "date": "2026-12-31",
+     "summary_zh": "《Med》研究整合英国生物银行、开滦队列与中国慢性病前瞻性研究 459,761 人，中位随访逾 10 年。脂肪肝者心血管病风险升 52%、心血管死亡升 40%、全因死亡升 27%；LE8 高分者风险与无脂肪肝者无显著差异，低分者风险翻倍。高分组仅占 0.8%，血压与血糖控制关联最强。",
+     "summary_en": "Pooling 459,761 participants from UK Biobank, the Kailuan cohort and China Kadoorie Biobank over a median follow-up above 10 years, the Med study found MASLD carried 52% higher cardiovascular disease risk, 40% higher cardiovascular death and 27% higher all-cause mortality. Those with high Life's Essential 8 scores had no significant excess versus people without MASLD, while low scorers more than doubled risk. Only 0.8% reached the high tier; blood pressure and glucose control mattered most."
+    },
+    {
+     "title_zh": "中国多民族队列：午睡超过 1 小时与高血压、糖尿病共病风险升高相关",
+     "title_en": "China multi-ethnic cohort: naps over one hour linked to higher hypertension–diabetes comorbidity",
+     "url": "https://www.cnwomen.com.cn/2026/12/31/991801743.html",
+     "source_zh": "中国妇女网",
+     "source_en": "China Women's News",
+     "date": "2026-12-31",
+     "summary_zh": "基于中国慢性病前瞻性研究多民族队列的分析显示，短时间午睡未见负面关联，而午睡超过 1 小时与高血压和糖尿病共病风险上升显著相关。作者强调这是关联而非因果，血糖血压异常者本身更易日间疲惫；建议成年人午睡控制在 1 小时内，20 至 30 分钟更稳妥。",
+     "summary_en": "An analysis from the China Kadoorie Biobank multi-ethnic cohort found no adverse link for short naps, whereas napping more than one hour was significantly associated with higher comorbidity of hypertension and diabetes. The authors stress this is association, not causation, since people with dysregulated glucose or blood pressure may feel more tired by day; keeping naps under an hour, ideally 20–30 minutes, is advised."
+    },
+    {
+     "title_zh": "《柳叶刀》14 项可改变风险：约 45% 痴呆或可预防，带状疱疹疫苗现新线索",
+     "title_en": "Lancet's 14 modifiable risks: about 45% of dementia may be preventable; shingles vaccine emerges as a new lead",
+     "url": "https://news.qq.com/rain/a/20270101A05FRW00",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2027-01-01",
+     "summary_zh": "文章梳理血管、听力视力、睡眠、运动、饮食与社会交往等可干预因素，全球约 45% 痴呆可归因于可改变风险；提及英国 28 万余人 7 年观察中接种带状疱疹疫苗者新诊断痴呆相对风险低约两成，以及 MIND 饮食与有氧加力量训练。属科普整合，个体风险不能直接换算。",
+     "summary_en": "The article reviews modifiable factors including vascular health, hearing and vision, sleep, exercise, diet and social contact, noting that roughly 45% of dementia globally is attributable to modifiable risks. It cites a UK observational study of more than 280,000 people followed seven years in which shingles vaccination was linked to about 20% lower relative risk of new dementia diagnosis, plus the MIND diet and combined aerobic and strength training. Individual risk cannot be translated directly."
+    }
+   ]
+  }
+ ]
+}
