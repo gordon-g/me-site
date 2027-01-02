@@ -1,0 +1,246 @@
+{
+ "date": "2027-01-02",
+ "title_zh": "全球健康与长寿每日简报",
+ "title_en": "Global Health & Longevity Daily Briefing",
+ "range_zh": "2026年12月27日 — 2027年1月2日（最近 7 天）",
+ "range_en": "Dec 27, 2026 – Jan 2, 2027 (past 7 days)",
+ "intro_zh": "每日汇总功能医学、长寿医学、精准营养、营养补剂与健康管理五大领域的中英文权威资讯，每条附原始出处链接。",
+ "intro_en": "A daily digest of authoritative Chinese and international coverage across functional medicine, longevity medicine, precision nutrition, dietary supplements and health management — every item links to its original source.",
+ "sections": [
+  {
+   "slug": "fm",
+   "name_zh": "功能医学",
+   "name_en": "Functional Medicine",
+   "items": [
+    {
+     "title_zh": "铁蛋白参考下限上调之后：缺铁的判断标准变了，血红蛋白正常也可能已经缺铁",
+     "title_en": "After the ferritin threshold was raised: how the definition of iron deficiency changed",
+     "url": "http://www.fmif.com.cn/h-nd-5140.html",
+     "source_zh": "功能医学研究院（FMIF）",
+     "source_en": "FMIF (Functional Medicine Institute)",
+     "date": "2026-12-31",
+     "summary_zh": "新版指南把成人血清铁蛋白的缺乏阈值上调，目的是提高敏感性，让长期乏力、脱发、注意力下降但血红蛋白仍正常的人不被漏掉。铁蛋白是急性期反应蛋白，感染、炎症、肥胖和肝病都会推高它，此时需结合可溶性转铁蛋白受体与总铁结合力判断。缺铁通常先表现为铁蛋白下降，再是转铁蛋白饱和度下降，最后才出现贫血。",
+     "summary_en": "New guidance raises the adult serum ferritin cut-off to improve sensitivity, so that people with fatigue, hair loss or poor concentration but normal haemoglobin are not missed. Ferritin is an acute-phase protein raised by infection, inflammation, obesity and liver disease, so it must be read alongside soluble transferrin receptor and total iron-binding capacity. Deficiency usually shows up first as falling ferritin, then falling transferrin saturation, and only lastly as anaemia."
+    },
+    {
+     "title_zh": "慢性肾病里被忽视的菌群代谢物：吲哚硫酸盐与对甲酚硫酸盐",
+     "title_en": "The overlooked microbial metabolites in chronic kidney disease: indoxyl sulfate and p-cresyl sulfate",
+     "url": "http://www.fmif.com.cn/h-nd-5139.html",
+     "source_zh": "功能医学研究院（FMIF）",
+     "source_en": "FMIF (Functional Medicine Institute)",
+     "date": "2026-12-31",
+     "summary_zh": "色氨酸经肠道菌生成吲哚、在肝脏硫酸化为吲哚硫酸盐；酪氨酸与苯丙氨酸经菌群生成对甲酚，再转为对甲酚硫酸盐。这两类尿毒症毒素可激活芳香烃受体，诱发氧化应激与内皮损伤，参与肾小管间质纤维化，并与心血管事件和认知障碍相关。其浓度在进食后 6 至 8 小时升高，单次空腹采血可能低估暴露水平。",
+     "summary_en": "Tryptophan is converted by gut bacteria to indole and sulphated in the liver to indoxyl sulfate; tyrosine and phenylalanine are converted to p-cresol and then p-cresyl sulfate. These uraemic toxins activate the aryl hydrocarbon receptor, provoke oxidative stress and endothelial injury, contribute to tubulointerstitial fibrosis and are linked to cardiovascular events and cognitive impairment. Levels rise 6 to 8 hours after a meal, so a single fasting draw may underestimate exposure."
+    },
+    {
+     "title_zh": "氧化三甲胺作为心血管指标，证据比想象中更复杂",
+     "title_en": "TMAO as a cardiovascular marker: the evidence is messier than the marketing",
+     "url": "http://www.fmif.com.cn/h-nd-5138.html",
+     "source_zh": "功能医学研究院（FMIF）",
+     "source_en": "FMIF (Functional Medicine Institute)",
+     "date": "2026-12-31",
+     "summary_zh": "胆碱、左旋肉碱和甜菜碱经肠道菌三甲胺裂解酶转为三甲胺，入肝氧化成氧化三甲胺。观察性研究反复报告其与心血管事件相关，但孟德尔随机化未发现天生水平高者冠心病更多；心梗后采血、合并肾病与糖尿病都会推高数值，同一人相隔数年的两次检测相关性仅中等。目前没有公认切点，也不建议普通人专为此项检测；把红肉换成豆类、坚果与鱼更实际。",
+     "summary_en": "Choline, L-carnitine and betaine are converted by gut microbial TMA lyase to trimethylamine, which is oxidised in the liver to TMAO. Observational studies repeatedly link TMAO to cardiovascular events, yet Mendelian randomisation finds no excess coronary disease in people genetically disposed to higher levels; sampling after a heart attack and coexisting kidney disease or diabetes also inflate readings, and repeat tests years apart correlate only moderately. With no agreed cut-off, routine testing is not advised; swapping red meat for legumes, nuts and fish is more actionable."
+    },
+    {
+     "title_zh": "痛风患者打鼾比例很高：两条看似无关的症状线其实相连",
+     "title_en": "High rates of snoring in gout: two apparently unrelated symptom lines are connected",
+     "url": "http://www.fmif.com.cn/h-nd-5137.html",
+     "source_zh": "功能医学研究院（FMIF）",
+     "source_en": "FMIF (Functional Medicine Institute)",
+     "date": "2026-12-31",
+     "summary_zh": "临床数据显示痛风人群睡眠呼吸暂停年发病率明显高于非痛风者，近半数自报夜间呼吸暂停，三分之二自报白天嗜睡。两者共享超重与代谢异常基础：间歇性缺氧激活交感神经、升高皮质醇、加重胰岛素抵抗，从而减少肾脏尿酸排泄。明显打鼾、憋气或晨起头痛者应做睡眠监测；体重下降 5% 至 10% 往往能同时改善打鼾与血尿酸。",
+     "summary_en": "Clinical data show markedly higher annual incidence of sleep apnoea in people with gout: nearly half report nocturnal breathing pauses and two-thirds report daytime sleepiness. Both conditions share overweight and metabolic dysfunction as a substrate: intermittent hypoxia drives sympathetic activation, raises cortisol and worsens insulin resistance, which in turn reduces renal urate excretion. Loud snoring, gasping or morning headache warrant sleep testing; a 5% to 10% weight loss often improves both snoring and urate."
+    }
+   ]
+  },
+  {
+   "slug": "lm",
+   "name_zh": "长寿医学",
+   "name_en": "Longevity Medicine",
+   "items": [
+    {
+     "title_zh": "衰老细胞为何不肯自杀：线粒体 ATR 钳住 tBID，让受损细胞活到癌变",
+     "title_en": "Why senescent cells refuse to die: mitochondrial ATR restrains tBID, letting damaged cells survive to cancer",
+     "url": "https://m.thepaper.cn/newsDetail_forward_34830679",
+     "source_zh": "澎湃新闻·湃客",
+     "source_en": "The Paper (Paike)",
+     "date": "2027-01-02",
+     "summary_zh": "美国托莱多大学与华盛顿州立大学团队在《自然·衰老》报告：DNA 损伤后 ATR 以线粒体形式（mtATR）与促凋亡蛋白 tBID 形成复合物，让衰老细胞进入「线粒体凋亡休眠」。破坏该复合物可重新激活潜伏的凋亡并选择性清除衰老细胞；残留的亚致死 tBID 活性则促成衰老相关分泌表型与慢性炎症。在 Atr+/S431A 小鼠中，八成至九成出现年龄相关肿瘤。",
+     "summary_en": "Teams at the University of Toledo and Washington State University report in Nature Aging that after DNA damage, mitochondrial ATR (mtATR) forms a complex with the pro-apoptotic protein tBID, placing senescent cells in a state of mitochondrial apoptotic dormancy. Disrupting the complex reactivates latent apoptosis and selectively clears senescent cells, while residual sub-lethal tBID activity drives the senescence-associated secretory phenotype and chronic inflammation. In Atr+/S431A mice, 80% to 90% developed age-associated tumours."
+    },
+    {
+     "title_zh": "中科大团队：EI24 缺失让 CD8 T 细胞提前衰老，补回可减轻多器官老化",
+     "title_en": "USTC team: loss of EI24 ages CD8 T cells prematurely, restoring it eases multi-organ ageing",
+     "url": "https://www.163.com/dy/article/LFKJ4IOO0556K24E.html",
+     "source_zh": "网易（DeepTech 深科技）",
+     "source_en": "NetEase (DeepTech)",
+     "date": "2027-01-02",
+     "summary_zh": "团队发现老年人与衰弱老人的 T 细胞 EI24 表达更低。T 细胞特异性敲除 EI24 后，小鼠 CD8 T 细胞 p16、p21 升高、端粒缩短、PD-1 与干扰素 γ 上升，并出现内质网应激与线粒体损伤，TCR 多样性下降；动物还表现认知受损、脑内 β 淀粉样蛋白 1-42 升高、棕色脂肪产热基因 Ucp1 降低。敲除 Ern1 或用抗氧化剂清除活性氧可部分逆转这些表型。",
+     "summary_en": "The team found lower EI24 expression in T cells from older and frail older adults. T-cell-specific EI24 deletion raised p16 and p21, shortened telomeres and increased PD-1 and interferon gamma in mouse CD8 T cells, with endoplasmic reticulum stress, mitochondrial damage and reduced TCR diversity; the animals also showed cognitive impairment, higher brain amyloid-beta 1-42 and lower Ucp1 in brown fat. Deleting Ern1 or scavenging reactive oxygen species partially reversed these phenotypes."
+    },
+    {
+     "title_zh": "胸腺肽 Thymogen 未延长大鼠平均寿命，但最长寿的个体多活了约 100 天",
+     "title_en": "Thymogen did not extend mean lifespan in rats, but the longest-lived animals lived about 100 days longer",
+     "url": "https://biocracked.com/zh/article/thymogen-wei-yanchang-pingjun-shouming-dan-zuichangshou-de-laoshu-huo-de-geng-jiu",
+     "source_zh": "Biocracked",
+     "source_en": "Biocracked",
+     "date": "2026-12-31",
+     "summary_zh": "一项 2000 年发表的大鼠实验显示，Thymogen 并未提高平均寿命，但生存曲线尾端出现差异：44 只实验鼠中有 6 只超过了对照组的最长寿命记录，最长者多活约 100 天。实验组的 Gompertz 老化速率更低，自发性肿瘤减少，白血病与淋巴瘤下降 3.4 倍。作者强调这是二十多年前的动物数据，所用为鼠剂量，尚无人体验证。",
+     "summary_en": "A rat study published in 2000 found that Thymogen did not raise mean lifespan, but the tail of the survival curve differed: 6 of 44 treated animals exceeded the longest-lived control, the longest living roughly 100 days longer. Treated rats had a lower Gompertz ageing rate, fewer spontaneous tumours and a 3.4-fold reduction in leukaemia and lymphoma. The authors stress this is animal data from more than two decades ago, at rat doses, with no human validation."
+    },
+    {
+     "title_zh": "2027 年线粒体治疗看什么：尿石素 A 的 NIA 试验、KL1333 与 omaveloxolone 读出",
+     "title_en": "Mitochondrial medicine in 2027: the NIA urolithin A trial, plus KL1333 and omaveloxolone readouts",
+     "url": "https://mito.news/articles/2026-12-31-2027-mito",
+     "source_zh": "Mito.news",
+     "source_en": "Mito.news",
+     "date": "2026-12-31",
+     "summary_zh": "按 ClinicalTrials.gov 登记的预计主要完成时间，2027 年 3 月美国国家衰老研究所将读出 180 名 55 岁以上受试者服用尿石素 A 对口服糖后胰岛素分泌的影响；10 月 FALCON 公布 KL1333 在原发性线粒体病中对疲劳与 30 秒坐立测试的结果；11 月 Biogen 公布 omaveloxolone 治疗 Friedreich 共济失调的 III 期结果。作者提醒这些只是预计日期，可能变动。",
+     "summary_en": "Based on estimated primary completion dates registered on ClinicalTrials.gov, in March 2027 the US National Institute on Aging will read out whether urolithin A affects insulin secretion after an oral glucose load in 180 participants aged 55 and over; in October FALCON reports KL1333 against fatigue and the 30-second sit-to-stand test in primary mitochondrial disease; in November Biogen reports phase 3 results for omaveloxolone in Friedreich ataxia. The author cautions these are estimates that may slip."
+    }
+   ]
+  },
+  {
+   "slug": "pn",
+   "name_zh": "精准营养",
+   "name_en": "Precision Nutrition",
+   "items": [
+    {
+     "title_zh": "哈佛 13.3 万人随访最长 43 年：每天两片培根量的加工红肉，痴呆风险高 13%",
+     "title_en": "Harvard cohort of 133,000 followed up to 43 years: two slices of bacon a day linked to 13% higher dementia risk",
+     "url": "https://news.qq.com/rain/a/20261231A0ALVN00",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2026-12-31",
+     "summary_zh": "研究纳入 133,771 名平均 48.9 岁的参与者，每 2 至 4 年用标准化问卷回访。与吃得最少者相比，每天加工红肉超过 21 克者痴呆风险高 13%、主观认知衰退风险高 14%；每天每多吃 85 克，认知衰老加速 1.61 年、言语记忆退化快 1.69 年。新鲜红肉每天超过 85 克，主观认知退化风险也升高 16%。",
+     "summary_en": "The study followed 133,771 participants with a mean age of 48.9 years, resurveyed every two to four years. Compared with the lowest intake, eating more than 21 g of processed red meat a day was linked to 13% higher dementia risk and 14% higher risk of subjective cognitive decline; each additional 85 g daily was associated with 1.61 years faster cognitive ageing and 1.69 years faster decline in verbal memory. Unprocessed red meat above 85 g a day raised subjective decline risk by 16%."
+    },
+    {
+     "title_zh": "36 项研究、2562 人：缓解期 IBD 伴肠易激样症状，低 FODMAP 饮食证据最一致",
+     "title_en": "36 studies, 2,562 patients: low-FODMAP diet has the most consistent evidence in quiescent IBD with IBS-like symptoms",
+     "url": "https://news.qq.com/rain/a/20270101A07RND00",
+     "source_zh": "热心肠日报（腾讯新闻）",
+     "source_en": "China Gut Daily (Tencent News)",
+     "date": "2027-01-01",
+     "summary_zh": "湘雅三院团队系统检索四个数据库至 2026 年 5 月，纳入 19 项随机对照试验与 17 项前后对照研究。低 FODMAP 饮食对整体症状的标准化均数差为 −1.05，对腹痛和腹胀亦有显著改善，克罗恩病与溃疡性结肠炎亚组均获益；但仅限低偏倚风险的随机试验时效应量缩小。药物与行为疗法的证据则薄弱且参差。",
+     "summary_en": "A team at the Third Xiangya Hospital searched four databases to May 2026 and included 19 randomised trials and 17 before-after studies. A low-FODMAP diet achieved a standardised mean difference of -1.05 for overall symptom severity and significantly improved abdominal pain and bloating, with benefit in both Crohn's disease and ulcerative colitis subgroups; restricting the analysis to low-risk randomised trials shrank the effect size. Evidence for drug and behavioural therapies was weak and uneven."
+    },
+    {
+     "title_zh": "833 例结直肠癌与 3158 名对照：蛋白供能每增 1%，动物蛋白升风险、植物蛋白降风险",
+     "title_en": "833 colorectal cancer cases and 3,158 controls: each 1% of energy from animal protein raises risk, plant protein lowers it",
+     "url": "https://dzb.hxnews.com/news/kx/202612/31/2284363.shtml",
+     "source_zh": "海峡网",
+     "source_en": "Strait Net",
+     "date": "2026-12-31",
+     "summary_zh": "研究发表于《营养学杂志》，纳入 833 例结直肠癌患者与 3158 名健康对照。总蛋白供能每增加 1%，结直肠癌风险增加 10%；动物蛋白每增 1% 风险增加 11%，植物蛋白每增 1% 风险降低 7%。若以动物蛋白或脂肪替换植物蛋白，风险分别升至 2.15 倍与 1.39 倍。作者建议减少红肉与加工肉，增加豆类、豆制品、坚果和全谷物。",
+     "summary_en": "Published in The Journal of Nutrition, the study compared 833 colorectal cancer patients with 3,158 healthy controls. Each 1% increase in energy from total protein was associated with a 10% higher risk; animal protein raised risk by 11% per 1%, while plant protein lowered it by 7% per 1%. Substituting plant protein with animal protein or fat raised risk 2.15-fold and 1.39-fold respectively. The authors advise less red and processed meat, more legumes, soy, nuts and whole grains."
+    },
+    {
+     "title_zh": "7738 人队列：常吃树坚果的人肠内某菌更多，这类人后来患 2 型糖尿病更少",
+     "title_en": "7,738-person cohort: tree-nut eaters carry more of one gut species, and carriers developed less type 2 diabetes",
+     "url": "https://news.qq.com/rain/a/20270101A0DL6K00",
+     "source_zh": "腾讯新闻",
+     "source_en": "Tencent News",
+     "date": "2027-01-01",
+     "summary_zh": "《Gut》2026 年 12 月 15 日发表的研究整合数个大型队列的饮食记录、肠道菌检测与血液数据，找到 8 种与坚果摄入相关的菌；其中一种在树坚果摄入较多者肠道中更多，且在两个人群中该菌较多者日后发生 2 型糖尿病的比例更低。花生未见同样关联。同期汇总的 48 项随机试验显示，吃核桃并未明确改善空腹血糖与糖化血红蛋白。",
+     "summary_en": "A Gut study published on 15 December 2026 pooled dietary records, gut microbiome testing and blood data from several large cohorts and identified eight bacterial species associated with nut intake; one was more abundant in heavier tree-nut consumers, and in two populations people carrying more of it later developed less type 2 diabetes. Peanuts showed no such association. A companion pooling of 48 randomised trials found walnuts did not clearly improve fasting glucose or HbA1c."
+    }
+   ]
+  },
+  {
+   "slug": "ds",
+   "name_zh": "营养补剂",
+   "name_en": "Dietary Supplements",
+   "items": [
+    {
+     "title_zh": "2026 年保健食品备案盘点：3371 款获批，功能性原料 53.3% 首次反超营养素补充剂",
+     "title_en": "2026 supplement filings in review: 3,371 approved, functional ingredients overtake nutrient supplements at 53.3%",
+     "url": "https://www.nhnexpo.com/News/View/1491",
+     "source_zh": "NHNE 健康营养博览会",
+     "source_en": "NHNE Health Nutrition Expo",
+     "date": "2026-12-30",
+     "summary_zh": "截至 2026 年 12 月 28 日共 3371 款保健食品获备案，其中国产 3348 款、进口 23 款。功能性原料 1783 款占 53.3%，首次反超营养素补充剂的 1565 款；辅酶 Q10 以 620 款占 18.5% 居首，灵芝孢子粉、鱼油、蛋白粉与褪黑素紧随。山东一省占 35.7%，备案量前十名均为代工厂，剂型新增膏剂、茶剂、合剂等中药形态。",
+     "summary_en": "As of 28 December 2026, 3,371 health foods had been filed, 3,348 domestic and 23 imported. Functional ingredients took 1,783 filings or 53.3%, overtaking nutrient supplements at 1,565 for the first time; coenzyme Q10 led with 620 filings or 18.5%, followed by Ganoderma spore powder, fish oil, protein and melatonin. Shandong accounted for 35.7% of domestic filings, the top ten filers were all contract manufacturers, and paste, tea and mixture dosage forms emerged."
+    },
+    {
+     "title_zh": "海关总署一天连发 5 则风险警示：52 批次雅培治疗用营养品变质召回，跨境 9 品牌检出药物成分",
+     "title_en": "China customs issued five alerts in one day: 52 Abbott therapeutic nutrition batches recalled, nine cross-border brands found with drug substances",
+     "url": "https://www.nhnexpo.com/News/View/1492",
+     "source_zh": "NHNE 健康营养博览会",
+     "source_en": "NHNE Health Nutrition Expo",
+     "date": "2026-12-31",
+     "summary_zh": "12 月 28 日海关总署进出口食品安全局通报，美国 FDA 称 52 批次雅培盒装治疗用营养品存在变质风险，食用可能引起短暂胃肠道症状，企业已自愿召回，婴幼儿配方奶粉不受影响。同日另通报西班牙 2 个、法国 3 个、美国 4 个品牌的跨境产品检出药物成分、非食品原料与污染物。风险集中在跨境电商、携带与代购渠道。",
+     "summary_en": "On 28 December the import and export food safety bureau of China Customs relayed a US FDA notice that 52 batches of boxed Abbott therapeutic nutrition products carried spoilage risk, potentially causing transient gastrointestinal symptoms; the company recalled them voluntarily and infant formula was unaffected. The same day it flagged products from two Spanish, three French and four US brands for drug substances, non-food raw materials and contaminants. Risk was concentrated in cross-border e-commerce, personal carriage and purchasing agents."
+    },
+    {
+     "title_zh": "STEMREGEN 推出 RESET：亚精胺、尿石素 A、小檗碱、PEA 与 OEA 复配，主打自噬",
+     "title_en": "STEMREGEN launches RESET: a spermidine, urolithin A, berberine, PEA and OEA blend built around autophagy",
+     "url": "https://www.prnewswire.com/news-releases/stemregen-announces-reset-expanding-its-scientific-approach-to-cellular-health-and-renewal-302976524.html",
+     "source_zh": "PR Newswire",
+     "source_en": "PR Newswire",
+     "date": "2027-01-01",
+     "summary_zh": "公司称 RESET 复配亚精胺、尿石素 A、小檗碱、棕榈酰乙醇酰胺与油酰乙醇胺，另加自研蝶豆提取物 Eternea，实验室研究显示其可增强自噬流。产品按每月 15 天、每天 3 粒的周期服用，1 月 4 日起直销，零售价 129 美元，订阅价 89.99 美元。上述机制多来自临床前研究，尚无人体结局证据。",
+     "summary_en": "The company says RESET combines spermidine, urolithin A, berberine, palmitoylethanolamide and oleoylethanolamide with its proprietary Clitoria ternatea extract Eternea, which laboratory work suggests strengthens autophagic flux. The regimen is three capsules daily for 15 days each month, sold direct from 4 January at $129 retail or $89.99 on subscription. Most of the mechanistic support is preclinical, with no human outcome data."
+    },
+    {
+     "title_zh": "101 人 12 周：假马齿苋（Bacopa）未提升记忆，压力与疲劳的次要指标反而改善",
+     "title_en": "101 adults, 12 weeks: Bacopa did not improve memory, though secondary stress and fatigue scores improved",
+     "url": "https://biocracked.com/zh/article/bacopa-didnt-boost-memory-but-something-else-surprising-happened",
+     "source_zh": "Biocracked",
+     "source_en": "Biocracked",
+     "date": "2026-12-31",
+     "summary_zh": "40 至 70 岁成人每日服用 300 毫克 Bacumen 提取物 12 周，在言语学习、注意力与工作记忆上并未优于安慰剂。次要的自我报告指标中，服药组在压力反应与认知任务后疲劳感的下降更明显，而包括 BDNF 在内的血液标志物两组无差异。作者提醒这属于次要终点，只能提示一种方向，而非已证实的获益。",
+     "summary_en": "Adults aged 40 to 70 took 300 mg of Bacumen extract daily for 12 weeks and did not outperform placebo on verbal learning, attention or working memory. On secondary self-reported measures, the treated group showed a greater reduction in stress reactivity and in fatigue after cognitive tasks, while blood markers including BDNF did not differ between groups. The authors note these were secondary endpoints that hint at a direction rather than confirm a benefit."
+    }
+   ]
+  },
+  {
+   "slug": "hm",
+   "name_zh": "健康管理",
+   "name_en": "Health Management",
+   "items": [
+    {
+     "title_zh": "新版医保目录 1 月 1 日执行：偏向型 GLP-1 埃诺格鲁肽开出首批医保处方",
+     "title_en": "New reimbursement list takes effect on 1 January: first reimbursed prescriptions for the biased GLP-1 enoglutide",
+     "url": "https://news.qq.com/rain/a/20270101A09DO200",
+     "source_zh": "北京日报（腾讯新闻）",
+     "source_en": "Beijing Daily (Tencent News)",
+     "date": "2027-01-01",
+     "summary_zh": "2027 年 1 月 1 日新版国家医保药品目录执行，新一代偏向型 GLP-1 受体激动剂埃诺格鲁肽注射液进入报销，支付范围与成人 2 型糖尿病适应症一致，覆盖仅靠饮食运动血糖不达标者，以及在二甲双胍基础上仍控制不佳者。北京大学人民医院开出首批处方。我国 20 至 79 岁糖尿病患者约 1.48 亿，多数合并超重或肥胖。",
+     "summary_en": "China's new national reimbursement list took effect on 1 January 2027, adding the biased GLP-1 receptor agonist enoglutide injection for adults with type 2 diabetes whose glucose remains uncontrolled on diet and exercise alone, or on metformin. Peking University People's Hospital wrote the first reimbursed prescriptions. An estimated 148 million Chinese aged 20 to 79 have diabetes, most with coexisting overweight or obesity."
+    },
+    {
+     "title_zh": "人民日报头版谈 2027 年民生实事：从治病到防病，把健康融入各项政策",
+     "title_en": "People's Daily front page on 2027 livelihood priorities: from treating disease to preventing it, embedding health in all policies",
+     "url": "http://cpc.people.com.cn/n1/2027/0102/c64387-40862210.html",
+     "source_zh": "人民日报",
+     "source_en": "People's Daily",
+     "date": "2027-01-02",
+     "summary_zh": "报道称 2199 个县（市、区）正加紧建设运行紧密型县域医共体，90% 以上居民可在 15 分钟内到达医疗服务点。国家卫健委党组会议提出务实开展健康影响评估工作，推动更多投资于人的投入政策。此前印发的《全国心理健康和精神卫生「十五五」规划》要求县级公立医院设置精神科病房或精神心理门诊。",
+     "summary_en": "The report says 2,199 counties are building tightly integrated county medical communities, with more than 90% of residents able to reach a health facility within 15 minutes. A Party group meeting at the National Health Commission called for pragmatic health impact assessments and more investment in people. The recently issued 15th Five-Year Plan for mental health requires county-level public hospitals to run psychiatric wards or clinics."
+    },
+    {
+     "title_zh": "国家卫健委：全国三级公立综合医院均可提供健康体重管理门诊，累计服务 400 多万人次",
+     "title_en": "NHC: every tertiary public general hospital now offers a healthy weight clinic, with over 4 million visits",
+     "url": "https://wsjkw.hebei.gov.cn/xwfb/423613.jhtml",
+     "source_zh": "河北省卫生健康委员会（发布会实录）",
+     "source_en": "Hebei Provincial Health Commission (press briefing transcript)",
+     "date": "2026-12-30",
+     "summary_zh": "截至 2026 年 11 月，全国三级公立综合医院均能提供健康体重管理门诊，服务内容包括膳食、运动、精神心理等生活方式干预以及药物与手术；累计 400 多万人次受益，多学科诊疗 180 万人次。温州医科大学附属第一医院管理的 6000 人中 BMI 平均下降 2.68、腰围缩小 6.31 厘米；临沂市人民医院 6000 人经 3 至 6 个月管理体重降 10% 至 15%。",
+     "summary_en": "By November 2026 all tertiary public general hospitals offered healthy weight clinics covering dietary, exercise and psychological lifestyle interventions plus drug and surgical options, with more than 4 million visits and 1.8 million multidisciplinary consultations. Among 6,000 patients managed at the First Affiliated Hospital of Wenzhou Medical University, BMI fell by a mean 2.68 and waist by 6.31 cm; 6,000 patients at Linyi People's Hospital lost 10% to 15% of body weight over three to six months."
+    },
+    {
+     "title_zh": "2027 年全国卫生与健康工作会议部署 11 项重点：关口前移、强基工程与健康体重",
+     "title_en": "2027 national health conference sets 11 priorities: earlier intervention, grassroots capacity and healthy weight",
+     "url": "https://szyyj.gd.gov.cn/zwyw/gzdt/content/post_5012189.html",
+     "source_zh": "广东省中医药局（转载）",
+     "source_en": "Guangdong Provincial Administration of TCM (reprint)",
+     "date": "2026-12-31",
+     "summary_zh": "会议于 12 月 28 日至 29 日在北京召开，总结 2026 年工作并部署 2027 年 11 项重点：务实开展健康影响评估；推动卫生健康工作关口前移、推进重点慢病高危人群早筛早治；高质量推进医疗卫生强基工程，紧密型医联体基本全覆盖；实施 10 项为民服务实事与医疗卫生服务改善提升年行动；加快全民健康数智化建设。",
+     "summary_en": "Meeting in Beijing on 28-29 December, the conference reviewed 2026 and set 11 priorities for 2027: pragmatic health impact assessment; moving prevention upstream with early screening and treatment for high-risk chronic disease groups; high-quality grassroots capacity building with near-universal tightly integrated medical alliances; ten public service commitments and a service-improvement year; and faster digitalisation of health services."
+    }
+   ]
+  }
+ ]
+}
