@@ -12,6 +12,22 @@
   const MUSIC_SEQ = [NOTE.C5, NOTE.E5, NOTE.G5, NOTE.A5, NOTE.G5, NOTE.E5, NOTE.D5, NOTE.G5];
   const BASS_SEQ = [130.81, 110.00, 87.31, 98.00];
 
+  /** 生成一段极短静音 WAV，供 iOS / 微信内置浏览器解锁音频会话 */
+  function silentWavUrl() {
+    try {
+      const rate = 8000, samples = 64;
+      const buf = new ArrayBuffer(44 + samples * 2);
+      const v = new DataView(buf);
+      const put = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
+      put(0, 'RIFF'); v.setUint32(4, 36 + samples * 2, true); put(8, 'WAVE');
+      put(12, 'fmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true);
+      v.setUint16(22, 1, true); v.setUint32(24, rate, true); v.setUint32(28, rate * 2, true);
+      v.setUint16(32, 2, true); v.setUint16(34, 16, true);
+      put(36, 'data'); v.setUint32(40, samples * 2, true);
+      return URL.createObjectURL(new Blob([buf], { type: 'audio/wav' }));
+    } catch (e) { return ''; }
+  }
+
   const Engine = {
     ctx: null,
     master: null,
@@ -22,6 +38,8 @@
     musicStep: 0,
     gestureSeen: false,
     firstUnlockPlayed: false,
+    warmEl: null,
+    warmUrl: '',
 
     init() {
       if (this.ctx) {
@@ -56,15 +74,41 @@
 
       this.verb = conv;
       this.master.connect(ctx.destination);
+      // iOS Safari 要求音频上下文在手势中真正启动一个节点，否则一直被挂起
+      try {
+        const b = ctx.createBuffer(1, 1, ctx.sampleRate);
+        const s = ctx.createBufferSource();
+        s.buffer = b;
+        s.connect(this.master);
+        s.start(0);
+      } catch (e) { /* 忽略 */ }
       if (ctx.state === 'suspended' && ctx.resume) {
         try { Promise.resolve(ctx.resume()).catch(() => {}); } catch (e) { /* 等首次手势 */ }
       }
       return ctx;
     },
 
-    /** 在用户手势中调用：解锁浏览器音频并启动背景音乐 */
+    /** 在用户手势中同步调用：解锁移动端浏览器音频并启动背景音乐 */
     unlock() {
       if (!this.enabled) return;
+      // iOS / 微信内置浏览器：在手势同步栈里播放一次静音 <audio> 预热音频通道
+      try {
+        if (!this.warmEl) {
+          this.warmUrl = silentWavUrl();
+          if (this.warmUrl) {
+            const el = new Audio(this.warmUrl);
+            el.volume = 0.01;
+            el.preload = 'auto';
+            this.warmEl = el;
+          }
+        }
+        if (this.warmEl) {
+          this.warmEl.currentTime = 0;
+          const p = this.warmEl.play();
+          if (p && p.catch) p.catch(() => {});
+        }
+      } catch (e) { /* 忽略 */ }
+
       const ctx = this.init();
       if (!ctx) return;
       const go = () => {
@@ -79,7 +123,11 @@
       };
       if (ctx.state === 'running') go();
       else if (ctx.resume) {
-        try { Promise.resolve(ctx.resume()).then(go).catch(() => {}); } catch (e) { /* 忽略 */ }
+        try {
+          const p = ctx.resume();
+          if (p && p.then) p.then(go).catch(() => {});
+          else go();
+        } catch (e) { /* 忽略 */ }
       }
     },
 
@@ -243,19 +291,26 @@
     }
   };
 
-  // 浏览器要求用户手势后才能出声：首次点击/触摸/按键时解锁并起音乐
-  ['pointerdown', 'touchstart', 'keydown'].forEach((ev) => {
+  // 移动端必须在 touchstart / touchend / click 等真实手势同步栈内解锁音频
+  ['touchstart', 'touchend', 'pointerdown', 'mousedown', 'click', 'keydown'].forEach((ev) => {
     root.addEventListener(ev, () => {
       Engine.gestureSeen = true;
       if (Engine.enabled) Engine.unlock();
-    }, { passive: true });
+    }, false);
   });
   if (root.document) {
     root.document.addEventListener('visibilitychange', () => {
       if (root.document.hidden) Engine.stopMusic();
-      else if (Engine.enabled) Engine.unlock();
+      else if (Engine.enabled && Engine.gestureSeen) Engine.unlock();
     });
+    root.document.addEventListener('WeixinJSBridgeReady', () => Engine.unlock(), false);
   }
+  if (root.WeixinJSBridge && root.WeixinJSBridge.invoke) {
+    root.WeixinJSBridge.invoke('getNetworkType', () => Engine.unlock());
+  }
+  root.addEventListener('pageshow', () => {
+    if (Engine.enabled && Engine.gestureSeen) Engine.unlock();
+  });
 
   root.Sound = Engine;
 })(window);
