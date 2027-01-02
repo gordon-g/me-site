@@ -19,7 +19,7 @@
   // ---------------- 存储 ----------------
   let store = {};
   try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { store = {}; }
-  store.settings = Object.assign({ sound: true, volume: 0.55, coach: true, welcomed: false, size: 9 }, store.settings || {});
+  store.settings = Object.assign({ sound: true, volume: 0.9, coach: true, welcomed: false, size: 9 }, store.settings || {});
   store.best = store.best || {};
   store.daily = store.daily || {};
   store.stats = store.stats || { games: 0, wins: 0, seconds: 0 };

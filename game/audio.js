@@ -1,5 +1,5 @@
 /* ============================================================
-   音效引擎 · 全部由 Web Audio 实时合成，不加载任何音频文件
+   音效引擎 · 全部由 Web Audio 实时合成（操作音效 + 轻柔背景音乐，无音频文件）
    ============================================================ */
 (function (root) {
   'use strict';
@@ -8,17 +8,25 @@
     C5: 523.25, D5: 587.33, E5: 659.25, G5: 783.99, A5: 880,
     C6: 1046.5, D6: 1174.66, E6: 1318.51, G6: 1567.98
   };
+  // 背景音乐：C 大调五声琶音 + 柔和低音，安静不抢戏
+  const MUSIC_SEQ = [NOTE.C5, NOTE.E5, NOTE.G5, NOTE.A5, NOTE.G5, NOTE.E5, NOTE.D5, NOTE.G5];
+  const BASS_SEQ = [130.81, 110.00, 87.31, 98.00];
 
   const Engine = {
     ctx: null,
     master: null,
     verb: null,
     enabled: true,
-    volume: 0.55,
+    volume: 0.9,
+    musicTimer: null,
+    musicStep: 0,
+    gestureSeen: false,
 
     init() {
       if (this.ctx) {
-        if (this.ctx.state === 'suspended') this.ctx.resume();
+        if (this.ctx.state === 'suspended' && this.ctx.resume) {
+          try { Promise.resolve(this.ctx.resume()).catch(() => {}); } catch (e) { /* 需用户手势 */ }
+        }
         return this.ctx;
       }
       const AC = root.AudioContext || root.webkitAudioContext;
@@ -47,21 +55,63 @@
 
       this.verb = conv;
       this.master.connect(ctx.destination);
+      if (ctx.state === 'suspended' && ctx.resume) {
+        try { Promise.resolve(ctx.resume()).catch(() => {}); } catch (e) { /* 等首次手势 */ }
+      }
       return ctx;
     },
 
-    setEnabled(on) {
-      this.enabled = on;
-      if (this.master) {
-        this.master.gain.cancelScheduledValues(this.ctx.currentTime);
-        this.master.gain.setTargetAtTime(on ? this.volume : 0, this.ctx.currentTime, 0.02);
+    /** 在用户手势中调用：解锁浏览器音频并启动背景音乐 */
+    unlock() {
+      if (!this.enabled) return;
+      const ctx = this.init();
+      if (!ctx) return;
+      const go = () => { if (this.enabled) this.startMusic(); };
+      if (ctx.state === 'running') go();
+      else if (ctx.resume) {
+        try { Promise.resolve(ctx.resume()).then(go).catch(() => {}); } catch (e) { /* 忽略 */ }
       }
-      if (on) this.init();
+    },
+
+    setEnabled(on) {
+      this.enabled = !!on;
+      if (!this.enabled) this.stopMusic();
+      if (this.master && this.ctx) {
+        this.master.gain.cancelScheduledValues(this.ctx.currentTime);
+        this.master.gain.setTargetAtTime(this.enabled ? this.volume : 0, this.ctx.currentTime, 0.02);
+      }
+      if (this.enabled && this.gestureSeen) this.unlock();
     },
 
     setVolume(v) {
       this.volume = Math.max(0, Math.min(1, v));
       if (this.master) this.master.gain.setTargetAtTime(this.enabled ? this.volume : 0, this.ctx.currentTime, 0.02);
+    },
+
+    /** 轻柔背景音乐循环（无音频文件） */
+    startMusic() {
+      if (!this.enabled || !this.ctx || this.musicTimer) return;
+      const step = () => {
+        if (!this.enabled || !this.ctx || this.ctx.state !== 'running') return;
+        if (root.document && root.document.hidden) return;
+        const i = this.musicStep++;
+        const f = MUSIC_SEQ[i % MUSIC_SEQ.length];
+        this.tone(f, { type: 'sine', dur: 0.52, gain: 0.055, attack: 0.025, verb: 0.55 });
+        if (i % 4 === 0) {
+          this.tone(BASS_SEQ[Math.floor(i / 4) % BASS_SEQ.length], {
+            type: 'sine', dur: 1.5, gain: 0.05, attack: 0.12, verb: 0.3
+          });
+        }
+      };
+      step();
+      this.musicTimer = root.setInterval(step, 480);
+    },
+
+    stopMusic() {
+      if (this.musicTimer) {
+        root.clearInterval(this.musicTimer);
+        this.musicTimer = null;
+      }
     },
 
     /** 一个带包络的音 */
@@ -131,52 +181,66 @@
 
     // ---------- 具体音效 ----------
     place() {
-      this.tone(NOTE.E5, { type: 'triangle', dur: 0.09, gain: 0.14, slideTo: NOTE.D5 });
-      this.noise({ dur: 0.045, gain: 0.035, freq: 3200 });
+      this.tone(NOTE.E5, { type: 'triangle', dur: 0.12, gain: 0.24, slideTo: NOTE.D5 });
+      this.noise({ dur: 0.055, gain: 0.06, freq: 3200 });
     },
     note() {
-      this.tone(NOTE.G6, { type: 'sine', dur: 0.05, gain: 0.05 });
-      this.noise({ dur: 0.03, gain: 0.02, freq: 4200 });
+      this.tone(NOTE.G6, { type: 'sine', dur: 0.07, gain: 0.09 });
+      this.noise({ dur: 0.035, gain: 0.03, freq: 4200 });
     },
     select() {
-      this.tone(1200, { type: 'sine', dur: 0.03, gain: 0.03 });
+      this.tone(1200, { type: 'sine', dur: 0.04, gain: 0.06 });
     },
     erase() {
-      this.tone(NOTE.D5, { type: 'triangle', dur: 0.1, gain: 0.09, slideTo: NOTE.C5 * 0.85 });
+      this.tone(NOTE.D5, { type: 'triangle', dur: 0.13, gain: 0.16, slideTo: NOTE.C5 * 0.85 });
     },
     error() {
-      this.tone(146.83, { type: 'triangle', dur: 0.26, gain: 0.19, slideTo: 110 });
-      this.tone(155.56, { type: 'sine', dur: 0.24, gain: 0.1, slideTo: 116 });
-      this.noise({ dur: 0.09, gain: 0.05, freq: 480 });
+      this.tone(146.83, { type: 'triangle', dur: 0.28, gain: 0.28, slideTo: 110 });
+      this.tone(155.56, { type: 'sine', dur: 0.26, gain: 0.16, slideTo: 116 });
+      this.noise({ dur: 0.1, gain: 0.07, freq: 480 });
     },
     unit() {
-      this.tone(NOTE.C6, { type: 'triangle', dur: 0.22, gain: 0.1, verb: 0.5 });
-      this.tone(NOTE.G6, { type: 'sine', dur: 0.3, gain: 0.06, delay: 0.05, verb: 0.7 });
+      this.tone(NOTE.C6, { type: 'triangle', dur: 0.26, gain: 0.18, verb: 0.5 });
+      this.tone(NOTE.G6, { type: 'sine', dur: 0.34, gain: 0.11, delay: 0.06, verb: 0.7 });
     },
     hint() {
-      this.tone(NOTE.A5, { type: 'sine', dur: 0.14, gain: 0.09, slideTo: NOTE.C6 });
-      this.tone(NOTE.E6 || 1318.51, { type: 'sine', dur: 0.2, gain: 0.05, delay: 0.08, verb: 0.4 });
+      this.tone(NOTE.A5, { type: 'sine', dur: 0.18, gain: 0.16, slideTo: NOTE.C6 });
+      this.tone(NOTE.E6, { type: 'sine', dur: 0.24, gain: 0.09, delay: 0.08, verb: 0.4 });
     },
     undo() {
-      this.tone(NOTE.G5, { type: 'triangle', dur: 0.08, gain: 0.08, slideTo: NOTE.E5 });
+      this.tone(NOTE.G5, { type: 'triangle', dur: 0.1, gain: 0.14, slideTo: NOTE.E5 });
     },
     win() {
-      const seq = [NOTE.C5, NOTE.E5, NOTE.G5, NOTE.C6, NOTE.E6 || 1318.51, NOTE.G6];
+      const seq = [NOTE.C5, NOTE.E5, NOTE.G5, NOTE.C6, NOTE.E6, NOTE.G6];
       seq.forEach((f, i) => {
-        this.tone(f, { type: 'triangle', dur: 0.42, gain: 0.13, delay: i * 0.085, verb: 0.7 });
+        this.tone(f, { type: 'triangle', dur: 0.42, gain: 0.2, delay: i * 0.085, verb: 0.7 });
       });
-      this.tone(NOTE.C5 / 2, { type: 'sine', dur: 0.9, gain: 0.1, delay: 0.12, verb: 0.5 });
+      this.tone(NOTE.C5 / 2, { type: 'sine', dur: 0.9, gain: 0.16, delay: 0.12, verb: 0.5 });
     },
     lose() {
       const seq = [NOTE.G5, NOTE.E5, NOTE.D5, NOTE.C5 * 0.75];
       seq.forEach((f, i) => {
-        this.tone(f, { type: 'triangle', dur: 0.3, gain: 0.12, delay: i * 0.11, verb: 0.5 });
+        this.tone(f, { type: 'triangle', dur: 0.3, gain: 0.18, delay: i * 0.11, verb: 0.5 });
       });
     },
     tick() {
-      this.tone(1800, { type: 'sine', dur: 0.02, gain: 0.018 });
+      this.tone(1800, { type: 'sine', dur: 0.03, gain: 0.03 });
     }
   };
+
+  // 浏览器要求用户手势后才能出声：首次点击/触摸/按键时解锁并起音乐
+  ['pointerdown', 'touchstart', 'keydown'].forEach((ev) => {
+    root.addEventListener(ev, () => {
+      Engine.gestureSeen = true;
+      if (Engine.enabled) Engine.unlock();
+    }, { passive: true });
+  });
+  if (root.document) {
+    root.document.addEventListener('visibilitychange', () => {
+      if (root.document.hidden) Engine.stopMusic();
+      else if (Engine.enabled) Engine.unlock();
+    });
+  }
 
   root.Sound = Engine;
 })(window);
