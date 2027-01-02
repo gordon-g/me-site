@@ -21,6 +21,7 @@
     musicTimer: null,
     musicStep: 0,
     gestureSeen: false,
+    firstUnlockPlayed: false,
 
     init() {
       if (this.ctx) {
@@ -66,7 +67,16 @@
       if (!this.enabled) return;
       const ctx = this.init();
       if (!ctx) return;
-      const go = () => { if (this.enabled) this.startMusic(); };
+      const go = () => {
+        if (!this.enabled) return;
+        this.startMusic();
+        // 首次解锁给一声轻提示，确认音频确实已通
+        if (!this.firstUnlockPlayed) {
+          this.firstUnlockPlayed = true;
+          this.tone(NOTE.G5, { type: 'triangle', dur: 0.2, gain: 0.16, verb: 0.4 });
+          this.tone(NOTE.C6, { type: 'triangle', dur: 0.26, gain: 0.16, delay: 0.09, verb: 0.5 });
+        }
+      };
       if (ctx.state === 'running') go();
       else if (ctx.resume) {
         try { Promise.resolve(ctx.resume()).then(go).catch(() => {}); } catch (e) { /* 忽略 */ }
@@ -96,10 +106,10 @@
         if (root.document && root.document.hidden) return;
         const i = this.musicStep++;
         const f = MUSIC_SEQ[i % MUSIC_SEQ.length];
-        this.tone(f, { type: 'sine', dur: 0.52, gain: 0.055, attack: 0.025, verb: 0.55 });
+        this.tone(f, { type: 'sine', dur: 0.52, gain: 0.085, attack: 0.025, verb: 0.55 });
         if (i % 4 === 0) {
           this.tone(BASS_SEQ[Math.floor(i / 4) % BASS_SEQ.length], {
-            type: 'sine', dur: 1.5, gain: 0.05, attack: 0.12, verb: 0.3
+            type: 'sine', dur: 1.5, gain: 0.07, attack: 0.12, verb: 0.3
           });
         }
       };
@@ -189,7 +199,7 @@
       this.noise({ dur: 0.035, gain: 0.03, freq: 4200 });
     },
     select() {
-      this.tone(1200, { type: 'sine', dur: 0.04, gain: 0.06 });
+      this.tone(1200, { type: 'sine', dur: 0.06, gain: 0.13 });
     },
     erase() {
       this.tone(NOTE.D5, { type: 'triangle', dur: 0.13, gain: 0.16, slideTo: NOTE.C5 * 0.85 });
@@ -221,6 +231,11 @@
       const seq = [NOTE.G5, NOTE.E5, NOTE.D5, NOTE.C5 * 0.75];
       seq.forEach((f, i) => {
         this.tone(f, { type: 'triangle', dur: 0.3, gain: 0.18, delay: i * 0.11, verb: 0.5 });
+      });
+    },
+    chime() {
+      [NOTE.C5, NOTE.E5, NOTE.G5].forEach((f, i) => {
+        this.tone(f, { type: 'triangle', dur: 0.28, gain: 0.24, delay: i * 0.09, verb: 0.5 });
       });
     },
     tick() {

@@ -730,7 +730,7 @@
     if (!st || st.done || st.paused) return;
     if (st.revealIdx >= 0 && st.revealIdx !== i) st.revealIdx = -1;
     st.selected = i;
-    if (!st.puzzle[i]) Sound.select();
+    Sound.select();
     render();
     persist();
   }
@@ -1299,7 +1299,8 @@
       Sound.setEnabled(settings.sound);
       renderSoundIcon();
       persist();
-      if (settings.sound) Sound.place();
+      if (settings.sound) Sound.chime();
+      toast(settings.sound ? '音效与背景音乐已开' : '已静音');
     };
 
     UI.btnGuide.onclick = () => {

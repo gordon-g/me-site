@@ -501,6 +501,7 @@
     }
     st.active = target;
     st.cursor = key;
+    if (Sound) Sound.select();
     renderStage();
   }
 
@@ -512,6 +513,7 @@
     st.cursor = focusFirstEmpty !== false
       ? (e.keys.find((k) => !st.puzzle.cells[k].val) || e.keys[0])
       : e.keys[0];
+    if (Sound) Sound.select();
     renderStage();
   }
 
@@ -580,7 +582,7 @@
     const cell = st.puzzle.cells[st.cursor];
     const e = activeEntry();
     if (!cell || !e) return;
-    if (cell.val === cell.sol) { advanceCursor(); renderStage(); return; }
+    if (cell.val === cell.sol) { if (Sound) Sound.select(); advanceCursor(); renderStage(); return; }
     if (letter === cell.sol) {
       cell.val = letter;
       st.fillStack.push({ key: st.cursor, by: e.idx });
@@ -1106,6 +1108,8 @@
       writeLs(SD_KEY, sdStore);
       saveLocal();
       applySound();
+      if (store.settings.sound && Sound) Sound.chime();
+      toast(store.settings.sound ? '音效与背景音乐已开' : '已静音');
     };
     applySound();
 
